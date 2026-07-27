@@ -1,0 +1,6 @@
+interface:
+  display_name: "STM32 ST-LINK Live Debug"
+  short_description: "Safe STM32 ST-LINK live debug workflow"
+  default_prompt: "Use $stm32-stlink-live-debug to inspect STM32 live state over ST-LINK and run a safe firmware-side test."
+policy:
+  allow_implicit_invocation: true

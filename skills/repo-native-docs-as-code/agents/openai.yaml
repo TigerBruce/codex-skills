@@ -1,0 +1,8 @@
+interface:
+  display_name: "Repo-Native Docs as Code"
+  short_description: "Create editor-agnostic docs-as-code workflows."
+  brand_color: "#2563EB"
+  default_prompt: "Use $repo-native-docs-as-code to create an editor-agnostic docs-as-code document and workflow."
+
+policy:
+  allow_implicit_invocation: true

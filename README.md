@@ -1,23 +1,45 @@
 # Codex Skills
 
-个人 Codex 技能仓库，用于在多台电脑之间同步经过验证的工作流。
+个人维护的 Codex 技能源仓库。这里保存可独立安装、需要跨电脑同步的原创工作流；OpenAI 系统技能、插件缓存和第三方技能不在本仓库镜像。
 
-## 可用技能
+## 技能目录
 
-### `readable-engineering-reports`
+### 硬件与选型
 
-面向中文工程报告、测试报告、验证记录、调试复盘和技术插图的写作与审查技能。
+| 技能 | 用途 |
+|---|---|
+| `component-selection-rules` | 元器件选型、BOM、价格、生命周期、二供与法规核查 |
+| `pcb-design-rules` | 原理图、PCB、封装、高频走线、电源时序与硬件审查 |
+| `simulation-rules` | SPICE、IBIS、SI/PI、角落分析及仿真与实测对比 |
 
-主要能力：
+### 固件与工具链
 
-- 区分当前事实、参考资料与历史归档。
-- 强制结论前置，并建立主张、证据和边界条件之间的对应关系。
-- 规范工程插图的阅读引导、可访问性和新旧图片清理流程。
-- 使用只读检查器发现文档结构、链接、插图和归档混杂问题。
+| 技能 | 用途 |
+|---|---|
+| `embedded-firmware-rules` | MCU、ISR、DMA、RTOS、Flash 与嵌入式开发规则 |
+| `ncs-windows-utf8-build` | Windows 下以确定性 UTF-8 构建 Nordic NCS/Zephyr |
+| `stm32-cubeide-workflow` | STM32CubeIDE 构建、下载、调试和运行时验证 |
+| `stm32-stlink-live-debug` | ST-LINK/SWD 在线 RAM 读回与安全硬件测试 |
+| `stm32-zed-clangd` | STM32 工程的 Zed/clangd 跳转与索引配置 |
+
+### 文档与可读性
+
+| 技能 | 用途 |
+|---|---|
+| `frontend-readability-first` | 高密度调试界面、仪表板和参数面板的可读性 |
+| `readable-engineering-reports` | 工程报告、验证记录、证据链和技术插图 |
+| `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
+
+## 仓库边界
+
+- `codex-skills` 是以上个人技能的唯一版本源。
+- 工作站恢复仓库只记录安装来源，不再保存技能副本。
+- 第三方技能从原作者仓库安装并单独记录版本。
+- `.system` 技能和插件技能由 Codex 管理，不提交到这里。
 
 ## 在另一台电脑安装
 
-在 Codex 中提供本仓库及技能路径：
+安装单个技能时，在 Codex 中提供仓库和技能路径：
 
 ```text
 repository: TigerBruce/codex-skills
@@ -28,11 +50,13 @@ path: skills/readable-engineering-reports
 
 ```powershell
 $codexRoot = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path ([Environment]::GetFolderPath('UserProfile')) '.codex' }
-python (Join-Path $codexRoot 'skills\.system\skill-installer\scripts\install-skill-from-github.py') `
+$installer = Join-Path $codexRoot 'skills\.system\skill-installer\scripts\install-skill-from-github.py'
+
+python $installer `
   --repo TigerBruce/codex-skills `
   --path skills/readable-engineering-reports
 ```
 
-私有仓库需要该电脑已有可用的 GitHub 凭据，或者配置 `GITHUB_TOKEN` / `GH_TOKEN`。
+一次安装多个技能时，在同一个 `--path` 后依次列出多个技能路径。私有仓库要求该电脑已有可用的 GitHub 凭据，或者配置 `GITHUB_TOKEN` / `GH_TOKEN`。
 
 安装完成后，新技能将在下一轮 Codex 对话中可用。
