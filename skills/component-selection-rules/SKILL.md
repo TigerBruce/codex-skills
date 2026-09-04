@@ -1,6 +1,6 @@
 ---
 name: component-selection-rules
-description: 元器件 / 物料选型与采购规则集。Use when 选型 / sourcing / picking parts, checking Digikey / Mouser / LCSC / Octopart / 立创 / 嘉立创, lifecycle status (Active / NRND / Obsolete / EOL / LTB), 二供 / second source, 批量价 / pricing / MOQ / lead time / SPQ, 法规认证 (CE / FCC / UL / RoHS / REACH / CCC / 各国无线电频段), datasheet version / Datecode / preliminary. 处理 BOM / 物料清单 / 替代料对比时触发。
+description: Use for hardware component or BOM decisions that require verified lifecycle, datasheet revision, availability, pricing, compliance, or second-source evidence. Do not trigger for general product comparisons or electronics explanations without a concrete part-selection decision.
 ---
 
 # 元器件选型 / 采购规则

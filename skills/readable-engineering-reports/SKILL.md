@@ -1,6 +1,6 @@
 ---
 name: readable-engineering-reports
-description: Write and review human-readable engineering reports, lab notes, validation reports, firmware test reports, experiment summaries, and evidence-backed technical documentation. Use when creating or updating 技术报告, 测试报告, 验证文档, 调试复盘, 固件测试记录, 波形说明, 插图, 中文文档, or intern-friendly explanations.
+description: Write or review evidence-backed engineering reports, validation records, lab notes, firmware test reports, experiment summaries, and technical figures. Do not trigger for generic Chinese writing, ordinary notes, or documents without an engineering evidence chain.
 ---
 
 # 可读工程报告

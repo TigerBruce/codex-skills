@@ -1,6 +1,6 @@
 ---
 name: repo-native-docs-as-code
-description: Build editor-agnostic docs-as-code systems and documents using Markdown, Mermaid/D2 diagram sources, ADRs, lightweight render/check scripts, and GitHub-friendly structure. Use when the user wants elegant long-lived documentation, architecture docs, technical comparison docs, video explainers, repo-native documentation workflows, or documentation that should work equally well in Zed, Cursor, VS Code, GitHub, and browsers.
+description: Build or maintain a repository-native docs-as-code system using Markdown, Mermaid/D2, ADRs, and lightweight validation. Use when the user explicitly wants long-lived documentation architecture or an editor-agnostic documentation workflow; do not trigger for an ordinary one-off document edit.
 ---
 
 # Repo-Native Docs as Code

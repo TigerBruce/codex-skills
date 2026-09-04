@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书工程文档审查"
+  short_description: "审查、重构并验证飞书技术文档、测试报告和图表可读性"
+  default_prompt: "使用 $feishu-engineering-doc-review 审查当前飞书技术文档的事实、证据、结构和图表；仅在获得明确授权后写入，并验证渲染与云端持久化结果。"

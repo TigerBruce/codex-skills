@@ -1,6 +1,6 @@
 ---
 name: frontend-readability-first
-description: Review or build dense operational web UIs with readability, safety, state feedback, and parameter clarity as first-class requirements. Use when working on dashboards, debug tools, hardware upper-computer pages, real-time charts, forms, parameter panels, or when the user asks for readable UI, layout review, usability review, or excellent web interface principles.
+description: Review or build dense operational web UIs such as dashboards, hardware control panels, debug tools, real-time charts, and parameter forms where readability, state feedback, and safe operation are primary requirements. Do not trigger for ordinary marketing pages or generic frontend work.
 ---
 
 # Frontend Readability First

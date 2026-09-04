@@ -1,6 +1,6 @@
 ---
 name: simulation-rules
-description: SPICE / IBIS / 原理验证 / 信号完整性仿真规则集。Use when running SPICE / LTSpice / TINA / PSpice simulation, IBIS modeling, signal integrity (SI), power integrity (PI), corner analysis, Monte Carlo, transient / AC / DC sweep, 收敛问题, 寄生参数建模, 仿真 vs 实测对比. 处理 .asc / .ibis / .ibs / .lib / .cir / .sub / .raw 文件时触发。
+description: Use when running or reviewing SPICE, IBIS, signal-integrity, power-integrity, corner, Monte Carlo, or transient/AC/DC simulations, including convergence and simulation-versus-measurement analysis. Do not trigger for informal hand calculations without a simulation workflow.
 ---
 
 # 仿真 / 原理验证规则

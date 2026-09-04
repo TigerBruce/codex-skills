@@ -1,6 +1,6 @@
 ---
 name: embedded-firmware-rules
-description: 嵌入式 / 固件 / MCU 开发规则集。Use when working with embedded firmware, microcontroller code (STM32 / Nordic nRF / Cortex-M / ESP32), 中断 / ISR / DMA / 外设初始化 / Flash 写入 / volatile / D-Cache / 中断上下文判断 / RTOS 任务优先级 / Zephyr / NCS, 或处理 .c / .h / .ioc / prj.conf / overlay 文件时触发。
+description: Use for MCU firmware where interrupts, DMA, peripherals, Flash, cache coherency, RTOS scheduling, Zephyr/NCS, or hardware-facing concurrency matter. Do not trigger merely because a project contains C/C++ headers or source files.
 ---
 
 # 嵌入式 / 固件开发规则

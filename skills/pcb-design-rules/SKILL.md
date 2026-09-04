@@ -1,6 +1,6 @@
 ---
 name: pcb-design-rules
-description: PCB / 原理图 / 硬件设计规则集。Use when working with PCB design, schematic, footprint cross-check, pin compatible 替代料, 阻抗 / 高频走线 / layer stackup, reference design, lifecycle status (NRND / EOL), 电源时序 / power sequencing. 处理 .sch / .pcb / .kicad_pcb / .step / footprint library / Altium / EasyEDA / 嘉立创原理图时触发。
+description: Use for schematic, PCB, footprint, pin-compatibility, stackup, impedance, high-speed layout, or power-sequencing work, including EDA design files. Do not trigger for component sourcing unless board-level integration is being evaluated.
 ---
 
 # PCB / 硬件设计规则

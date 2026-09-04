@@ -27,15 +27,28 @@
 | 技能 | 用途 |
 |---|---|
 | `frontend-readability-first` | 高密度调试界面、仪表板和参数面板的可读性 |
+| `feishu-engineering-doc-review` | 飞书中的工程文档审阅、修改和落盘验证 |
 | `readable-engineering-reports` | 工程报告、验证记录、证据链和技术插图 |
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
 
 ## 仓库边界
 
 - `codex-skills` 是以上个人技能的唯一版本源。
+- 全局目录只保留 Codex 管理的系统技能；个人技能按项目链接到 `.agents/skills`。
 - 工作站恢复仓库只记录安装来源，不再保存技能副本。
 - 第三方技能从原作者仓库安装并单独记录版本。
 - `.system` 技能和插件技能由 Codex 管理，不提交到这里。
+
+## 项目级使用
+
+每个项目只链接实际需要的技能。例如：
+
+```text
+<project>/.agents/skills/component-selection-rules
+  -> D:/AI-Skills/codex-skills/skills/component-selection-rules
+```
+
+不要把整个技能库链接到项目，也不要把个人技能重新复制到全局目录。这样名称和描述只在相关项目进入路由上下文，减少误触发和冲突。已验证项目需要固定技能版本时，应链接到固定 commit 的 Git worktree，而不是让所有项目共同跟随同一个工作树。
 
 ## 在另一台电脑安装
 
