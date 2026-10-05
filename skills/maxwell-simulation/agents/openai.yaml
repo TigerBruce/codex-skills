@@ -1,0 +1,6 @@
+interface:
+  display_name: "Maxwell 仿真经验"
+  short_description: "复用已验证的建模、续算、资源管理和场图经验，避免新对话重复踩坑"
+  default_prompt: "请使用 $maxwell-simulation，先读取共享经验和当前项目状态，再开展或接续本次 Maxwell 仿真。"
+policy:
+  allow_implicit_invocation: true

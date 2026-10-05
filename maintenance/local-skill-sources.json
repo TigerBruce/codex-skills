@@ -1,0 +1,461 @@
+{
+  "date": "2026-10-05",
+  "canonical_directory": "D:\\AI-Skills\\codex-skills\\skills",
+  "codex_home_entry": "D:\\CodexHome\\skills",
+  "link_type": "NTFS directory junction",
+  "original_repository_skills": [
+    "component-selection-rules",
+    "embedded-firmware-rules",
+    "feishu-engineering-doc-review",
+    "frontend-readability-first",
+    "ncs-windows-utf8-build",
+    "pcb-design-rules",
+    "readable-engineering-reports",
+    "repo-native-docs-as-code",
+    "simulation-rules",
+    "stm32-cubeide-workflow",
+    "stm32-stlink-live-debug",
+    "stm32-zed-clangd"
+  ],
+  "imported_live_skills": [
+    "codex-ssh-dispatch",
+    "file-organizer",
+    "guizang-product-video-skill",
+    "markitdown",
+    "maxwell-simulation",
+    "obsidian-bases",
+    "obsidian-markdown",
+    "pcb-simulation"
+  ],
+  "imported_files": [
+    {
+      "relative_path": "codex-ssh-dispatch/SKILL.md",
+      "sha256": "f901507cfa4de234a92d694b041abd3882617c0e91737311b6614ff47f89104a"
+    },
+    {
+      "relative_path": "codex-ssh-dispatch/references/alexz.md",
+      "sha256": "eb5dd11ba2fab406bd170014179d90687265d95a0565e5fda1cf000c1f7f6fe3"
+    },
+    {
+      "relative_path": "file-organizer/SKILL.md",
+      "sha256": "a8b91952bab7f73511db68149c4a54672b40699903a8e35ed5044c3e3039ded5"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/.gitignore",
+      "sha256": "6e0cb83e04db8cd44c74e9b33cf5c98f61287eb994202e783f91dad23f66b0ce"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/COMMERCIAL_LICENSING.md",
+      "sha256": "ecab914d5192725d0c35b3b3cd1395e4be22654deeb593360a9f36fd41328ecc"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/LICENSE",
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/README.md",
+      "sha256": "f8e75a11233c92039ce20db70e78f549a7415578ccef298d8e4a08f54e94f4a2"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/SKILL.md",
+      "sha256": "9f99beb154f83e1383994e2252f11787cbfd8b0e6f48de410faeb2c004bf6c2d"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/agents/openai.yaml",
+      "sha256": "9935a35fb6f3f56488c89ab6dd74b2eadfe186930219dc441e94f713799de683"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/codepilot-score-example.py",
+      "sha256": "8039091f5aa44c6c9c6f22014a134de2e40785a5d9ff0c5bf9cfd513aa56a00a"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/manifest.json",
+      "sha256": "3da522fab08f4e29239845943497252ba3c894871fdb3106fc78dd3dbcddd6a9"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/SOURCE.md",
+      "sha256": "64ed73a7e503492e4ebebac0d7c0dd86d149ce464bed9d89f1782422ea592925"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/click-alt.wav",
+      "sha256": "7700032cc4caa89af1b41e407bf60e48f07e4d4f69e372ef78df0632666fb527"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/click.wav",
+      "sha256": "8cb3444a4ab4640a7417dcb539a556bd10c697b19869c17c3d4289a4c1eebc13"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/ding-dong.wav",
+      "sha256": "57e3aa7d7001b2320bcdf05eb036b4e320ede132b48703518e46db5933f18399"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/error.wav",
+      "sha256": "2790cb8b5b5283c37f65cdd6d14275dd995062a7f3302680d77d094d8d3132a8"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/pop.wav",
+      "sha256": "ea11b896eb402c995a63f01ff298f0def88deed0ce96d37eb5f52d266b654dc9"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/resolve.wav",
+      "sha256": "10986e5676fd4a404c27463066253a7f0dd1176bdf2e33551430370394e11116"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/SOURCE.txt",
+      "sha256": "93a3a6d5a7610f69c25ef9a0c70afc2678f8b68d41c977e2f5bce21600b912d6"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/success.wav",
+      "sha256": "91522be11e71b96367384523bc578eea1f70d93485647b77a22777eb41969ccc"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/sweep.wav",
+      "sha256": "0314aeff52ddc02f88cdf855d66c579f2b93312709dd9c49b6ea63dc7cbb4078"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/toggle.wav",
+      "sha256": "509be1af88150e4acf3c273ae29ab404027876fb61d705de5f21d7a62b99d6b6"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/typing.wav",
+      "sha256": "e0494ffecdd4a637ac582cbf7407fcbdea62320a5c67d1106c9e12e77324e9d1"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/audio/sfx/whoosh.wav",
+      "sha256": "1e7e24117c5b226510e2e9bb438055f5a84bcb7cc97ca2a5938e8f280937a193"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/LICENSE.CodePilot",
+      "sha256": "e77188ca224977d67c57d8c9cfe595b2bfb4146423cb2c016f8502dd15f8b6cf"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/preview.png",
+      "sha256": "8eea2c9e066df08b9b2783c865b902552f20b8524fa8ee9f770afa9fa632fb7e"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/primitives.jsx",
+      "sha256": "14ca09ff6ef9d15ba6b44b6cb4986494f60161bc894985f5a06f375c7d8f2b31"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/provenance.json",
+      "sha256": "f2ecd397af129bb765a1f3620d49fb00cd12351f5c370e8d9132df2d0ae2f611"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/SOURCE.md",
+      "sha256": "1cf440fa36b321184fdc3da31911207d0b12c759c33f3db8cc0ecc0b7c1ccc5c"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/title-preview.png",
+      "sha256": "d44a7f47a6940a7504f70a35c75dc45b5eaf80b83462a6668c376ddd250beacc"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/fallback/tokens.css",
+      "sha256": "6341c22fe41cae670d8c1adcdab8a4e7182232dfd082f5fbf3a45b13cbca8ca1"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/readme/audio.jpg",
+      "sha256": "3067c17c825a729016e0b6bff9a0f997054cf6ed5b9971ff6cfede162b0dd99a"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/readme/components.jpg",
+      "sha256": "93fa17735d89b18cb44927b5f88b1c6849e4109801be64778bf4044bd4ed72b8"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/readme/hero.jpg",
+      "sha256": "24f8d6156a5794922cf70cfb81e5bb210bc7a8885858aac2bb5d27cecbdfce0b"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/readme/SOURCE.md",
+      "sha256": "d0963fd90cd04207a7d4dad45ec46c6c4b3b59b79b321962f00cfe20d69bd7f0"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/build.mjs",
+      "sha256": "14eed51d5bb25948837a6016f1daa8fa7eb31f26f5448385446c47e081728e14"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/integration.config.mjs",
+      "sha256": "352ebb16395ea32b8648a93d10ff601e1d0e2b2f7b887225bc72eafa6706c77e"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/LICENSE",
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/NOTICE.md",
+      "sha256": "92873ce76c1ec9ef200b82ad0dad5cafed19b0a9e259df32f9d2887171ed63dd"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/package.json",
+      "sha256": "3f6cea066519aa7348c4a47b23bc15a067e227fc3edad3b2d7ecae430bf9ce61"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/preview.mjs",
+      "sha256": "11a73efde349f64b7b9ba5c3b352e58b5dad981110c8b6a6c7433917afaa7330"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/render.mjs",
+      "sha256": "60ecd532a0de2ec1cdac5881e7099bb94208d8197f1b1281f6f4f8bb927c7bd1"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/server.mjs",
+      "sha256": "b2b39155e4824d27d9632c864465cae371bd1dc02c62010cdd6242ed1ceed839"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/src/film.jsx",
+      "sha256": "e39053235ae0069eb82829e0ea137fc227e642b0e8ed7b270e1a8b6490bd7c01"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/src/layout.css",
+      "sha256": "571282abc030b0b7e7684d18f52fb370ea1ade2a31122e9b30568d7e822bc6f9"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/src/presentations.jsx",
+      "sha256": "219be224287da7b21aef8149f143f52c6424d305d81ae9c8c09a7e5ab429407a"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/assets/starter/src/timeline.js",
+      "sha256": "0183147964ea8a1e19635456dbd6993bedab68d26618663570055221fbc860b6"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/audio-and-qa.md",
+      "sha256": "f78180dfad8aee2efbe3295d518f30ebf3aeb5385f68d2a0ea329f3d51b967f6"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/audio-sourcing.md",
+      "sha256": "4e4d3e178c01ec0f1e36e67d1a667f160cb2676f278d17596204c565b218baf1"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/case-study.md",
+      "sha256": "b2c8bd8e3ec2c6599f3bc60b502d43dbfb2b5053c9897dfb05e5345db982d29d"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/component-pipeline.md",
+      "sha256": "79fc3ae2222b1bbe4fbdb67980f22d40222a367cfdef3e04f91788be2daffed1"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/onboarding.md",
+      "sha256": "1be2c5922d7f19b777700c357f76d610bdc7043950f50b07195838dc08582d07"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/repo-and-style.md",
+      "sha256": "305e27c697897cbcc02959d60de328697d88c6da4b82681b7862b656d4fd0f25"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/starter.md",
+      "sha256": "a354cabf656f746b25162c5d9d3e9ad82b4537b18215d4188eed606a5c5f5d22"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/references/story-and-copy.md",
+      "sha256": "7aac91cec6d2919568041d643bdf129e48317bbb7789b55fc095e2c8cf40870b"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/scripts/check_delivery.py",
+      "sha256": "9579b8c11c43b255a5e87b0c18a0e268e7d4aeb4cd55bff41411994b31cc2b78"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/scripts/check_environment.py",
+      "sha256": "726402b7463c5fee1cdb5a6ccfa5f6972b5ffbe62cd67a6d04b8c71cc641a573"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/scripts/init_project.py",
+      "sha256": "07c894d36d33dc32ab64b058c0cea68651ab360002850898fcdc4d0a379ba74c"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/scripts/make_sfx.py",
+      "sha256": "bbbe467ae55b56d09a255b16527c910af0ff914c513b822bd86d446bd271feb9"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/scripts/mix_audio.py",
+      "sha256": "255c29a3f5a564f9caa93fce3f182930c9798f470a84644422e4aa95fe6ea77c"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/tests/integration.mjs",
+      "sha256": "85234a6cb193969833cb2a1881d28dd976976bff6dd17a0e85b5935dee8dc1fc"
+    },
+    {
+      "relative_path": "guizang-product-video-skill/tests/test_regressions.py",
+      "sha256": "0fa25eb8506e2450477df445dd4a94c8a01e10ab904d2b0fb0ec617a281e0b40"
+    },
+    {
+      "relative_path": "markitdown/SKILL.md",
+      "sha256": "8c165c18ceaddc9367dd74f65fd60e42c1c3de9d180828ae1ff09a001af42339"
+    },
+    {
+      "relative_path": "markitdown/references/api_reference.md",
+      "sha256": "79936dc3cc52c3954a1326e995edd43d97d1b03d3bb4d867ca861fe1a31a3f4f"
+    },
+    {
+      "relative_path": "markitdown/references/cloud_and_ocr.md",
+      "sha256": "b6699e835f96e3a6e97d12a1a66871a68c38cbcadf9bf0e28f694d4edfadc319"
+    },
+    {
+      "relative_path": "markitdown/references/file_formats.md",
+      "sha256": "58cc49fa63cff5ea8fd73fc7915a43d2ab822c3b338976758a933919cf0acf7e"
+    },
+    {
+      "relative_path": "markitdown/references/mcp_and_plugins.md",
+      "sha256": "98a97fd541b1abe8edb694d8c6af73797664251d9a89c731a54ef7d216ca8e39"
+    },
+    {
+      "relative_path": "markitdown/references/migration.md",
+      "sha256": "b2966652252d265165809f37d14db136f03ae8469dd604760a08d02f85d11de8"
+    },
+    {
+      "relative_path": "markitdown/references/security.md",
+      "sha256": "42d01ddb6fdf601647b605b485353c8080c2d22fc45429ceb6cc302636a9fd0b"
+    },
+    {
+      "relative_path": "markitdown/references/workflows.md",
+      "sha256": "06f81ea6888626acd667af314f7faa2ee45fd29c7d371049bd3ca9a876e934b6"
+    },
+    {
+      "relative_path": "markitdown/scripts/batch_convert.py",
+      "sha256": "13e64df33ae0c66ebf1ca71e1650de98a4bc4491d429be9067991f1fb7aa9f4f"
+    },
+    {
+      "relative_path": "markitdown/scripts/convert_literature.py",
+      "sha256": "6c28a9b005a252bcfbab4e1a637129f7be30f9f154bb7bb5adb67cf5361b0aed"
+    },
+    {
+      "relative_path": "markitdown/scripts/inspect_installation.py",
+      "sha256": "4b5443c518a7d4f73bc23f0394fe3232581bcfd467f230b6c866212e20e199ce"
+    },
+    {
+      "relative_path": "maxwell-simulation/SKILL.md",
+      "sha256": "f68f61aa8192edf4e69cbdfaab0c1353971da3e1a8e59cbf68ab0463962e3c16"
+    },
+    {
+      "relative_path": "maxwell-simulation/agents/openai.yaml",
+      "sha256": "5a1a58277ddda1b95775435327c829a3b010699920fb673348becde966ec22f3"
+    },
+    {
+      "relative_path": "maxwell-simulation/references/experience-log.md",
+      "sha256": "d56d2d6b58c2498fc18d49a338ff864526906d9ff5e98b9f6189498bf86ce414"
+    },
+    {
+      "relative_path": "maxwell-simulation/references/operations.md",
+      "sha256": "46155ffa53042ae08a94f3222340ab774fd2ab26807835427bf1548a51655431"
+    },
+    {
+      "relative_path": "maxwell-simulation/references/paging-and-ssd.md",
+      "sha256": "8f9e34fecf0c03a0f91a7f1f5d77803181e3e1361492e7587f9c5e7877d99552"
+    },
+    {
+      "relative_path": "maxwell-simulation/scripts/read_nvme_health.py",
+      "sha256": "604087655ee34a3a84a4d7fb51569505a828bc096df9d58a6b39d0dc45a0ff4d"
+    },
+    {
+      "relative_path": "obsidian-bases/SKILL.md",
+      "sha256": "c0037f20926c7d8591cdd040365e4c0e4c0c4146386a506f28f241faee9a27d9"
+    },
+    {
+      "relative_path": "obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+      "sha256": "208fd63aead9bca1975626fea52605e6ab9434dc0529d923feb36b18b8877d3b"
+    },
+    {
+      "relative_path": "obsidian-markdown/SKILL.md",
+      "sha256": "7ad72e1f0a9081ed325e76b6402ad5de50a00e63e2341fd403a92f147234a007"
+    },
+    {
+      "relative_path": "obsidian-markdown/references/CALLOUTS.md",
+      "sha256": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b"
+    },
+    {
+      "relative_path": "obsidian-markdown/references/EMBEDS.md",
+      "sha256": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a"
+    },
+    {
+      "relative_path": "obsidian-markdown/references/PROPERTIES.md",
+      "sha256": "392953b5838c3ab3df135b5a914f100ae7b95e4501b6a2e5c8dc63da3ac7558b"
+    },
+    {
+      "relative_path": "pcb-simulation/SKILL.md",
+      "sha256": "4662685492630abb47bd19e7b225c4e602816b708dd77f220f6e4ed4e7593508"
+    },
+    {
+      "relative_path": "pcb-simulation/agents/openai.yaml",
+      "sha256": "dc9bfda2d697c08e9b1b9d1292fa8a2e32ca83037e899e8e8feed902f7b5af72"
+    },
+    {
+      "relative_path": "pcb-simulation/references/dc-and-thermal.md",
+      "sha256": "b5aab900ec072347e91d90b69b820165ad13c34ec3cdad9898264580af557e97"
+    },
+    {
+      "relative_path": "pcb-simulation/references/evidence-and-maintenance.md",
+      "sha256": "a38436f915346285146d6b5a359d54cc6b07ed523a89669cb73e5b86a9ebd2a9"
+    },
+    {
+      "relative_path": "pcb-simulation/references/fields-and-rf.md",
+      "sha256": "df963f7c279d32711c39e7a9b9a0ac41a2ab379801d46d9db109839c70756597"
+    },
+    {
+      "relative_path": "pcb-simulation/references/jlc-manufacturing-versioning.md",
+      "sha256": "35beb8e685fcbde45cce4f21f8cd16cabf9208e6231f012e01ec520800245f20"
+    },
+    {
+      "relative_path": "pcb-simulation/references/model-and-solver.md",
+      "sha256": "452f574043b5bcda020fc01b86830927be09bac7cfbe8ce08236bde6f1ffc2ed"
+    },
+    {
+      "relative_path": "pcb-simulation/references/odb-import-and-export.md",
+      "sha256": "7ff6a175f7a52998858ddf092dca1f3e073922dd96b31ad6f3474294542ec90d"
+    },
+    {
+      "relative_path": "pcb-simulation/references/official-rf-models.md",
+      "sha256": "67994b85549210a80579429ac2652779a4547d6dcb26253aed0d7e3fbdb683e5"
+    },
+    {
+      "relative_path": "pcb-simulation/references/rf-antenna-validation.md",
+      "sha256": "f878d84301078cea796045bd52122df99dd20259d08b9e9d4a6a7d938c5d26a6"
+    },
+    {
+      "relative_path": "pcb-simulation/references/signal-analysis.md",
+      "sha256": "24f6ea62be638fcdd99a9803e18daa1c89a303640b47350e50b2dc043eaf481b"
+    },
+    {
+      "relative_path": "pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/jlch061211y2-2116a.observed.json",
+      "sha256": "54e79e7831a69a01f62bdbbe8e99dc4b853845436efcd0714fdb7a7904abd6d7"
+    },
+    {
+      "relative_path": "pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/manifest.json",
+      "sha256": "ea80451cbc55ae57301327af1f7e8591087a6fe8124f7cc57ddcaf23fd97bde3"
+    },
+    {
+      "relative_path": "pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+      "sha256": "2a0dda6f842fb29cb9680cd28d2a21e3dc745d57d39dba6bf7c446c9dcccd930"
+    },
+    {
+      "relative_path": "pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+      "sha256": "50ffbd25bfec2c66238556a426711299069764b5c28dd469a5094a8e9713441b"
+    },
+    {
+      "relative_path": "pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+      "sha256": "31ab70c77239d47fa07d4cbe358f50ae147aa6487762696593ac3ee54d0d8d71"
+    },
+    {
+      "relative_path": "pcb-simulation/references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+      "sha256": "587fbafc2b52164a3798c4097843b46cbd9747dcd9ba7616941ecccae0152bbf"
+    }
+  ],
+  "additional_link_roots": [
+    "D:\\.agents\\skills",
+    "C:\\Users\\OS\\.claude\\skills"
+  ],
+  "additional_link_names": [
+    "component-selection-rules",
+    "embedded-firmware-rules",
+    "pcb-design-rules",
+    "simulation-rules"
+  ],
+  "retired_project_override": "D:\\NORDIC_CODE\\NORDIC_Catellect_Test\\.codex\\skills\\ncs-windows-utf8-build",
+  "originals_retained_at": "D:\\AI-Skills\\quarantine\\2026-10-05-skills-consolidation",
+  "system_skills": "skills/.system is Codex-managed and ignored by Git",
+  "plugins": "not migrated; remain managed by Codex",
+  "review": "70 external source trees compared against current skills; current Maxwell and PCB entrypoints/references already include the project update payloads. Older handoff, backup, and Git export trees are historical evidence, not live maintenance sources.",
+  "verification": {
+    "native_codex_skills_list": "20 current local skills enabled in both projects; no errors; system/plugin entries preserved",
+    "imported_files_sha256_matches": 102,
+    "original_repository_skill_bodies": "unchanged",
+    "quick_validator": "19 pass; MarkItDown retains its original compatibility key, which this bundled validator rejects but the native Codex loader accepts. Do not discard that metadata to satisfy the older validator."
+  }
+}

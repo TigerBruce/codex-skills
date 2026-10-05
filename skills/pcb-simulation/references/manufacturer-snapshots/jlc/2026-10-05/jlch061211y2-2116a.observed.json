@@ -1,0 +1,95 @@
+{
+  "local_evidence_version": "jlc-JLCH061211Y2-2116A-2026-10-05-r1",
+  "query_date": "2026-10-05",
+  "recorded_at": "2026-10-05T02:59:08.391751+08:00",
+  "publisher_version": null,
+  "publisher_effective_date": null,
+  "source_url": "https://tools.jlc.com/jlcTools/#/impedanceDefaultTemplate",
+  "observed_detail_link": "https://tools.jlc.com/jlcTools/#/impedanceCalculateNew?isTemplatePage=true&templateAccessId=9952ad91d2bc4d51b5b83999726ff326&plateLayerNumber=6&plateThickness=1.2&innerCopperThickness=1&cuprumThickness=1",
+  "templateAccessId": "9952ad91d2bc4d51b5b83999726ff326",
+  "capture_method": "Transcription of exact-code card observed in official browser DOM; not a raw API payload or complete page snapshot",
+  "filters": {
+    "layers": 6,
+    "nominal_thickness_mm": 1.2,
+    "inner_copper_oz": 1,
+    "outer_copper_oz": 1,
+    "type": "HDI"
+  },
+  "exact_card_title": "13编号：JLCH061211Y2-2116A(成品板厚1.19±10%)",
+  "table_rows": [
+    {
+      "layer": "L1",
+      "material": "外层铜厚1oz",
+      "thickness_mil": 1.38,
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "PP",
+      "material": "2116RC57%5mil",
+      "thickness_mil": 5,
+      "thickness_mm": 0.127
+    },
+    {
+      "layer": "L2",
+      "material": "1oz",
+      "thickness_mil": 1.38,
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "PP",
+      "material": "2116RC57%5mil",
+      "thickness_mil": 4.41,
+      "thickness_mm": 0.112
+    },
+    {
+      "layer": "L3",
+      "material": "内层铜厚",
+      "thickness_mil": 1.18,
+      "thickness_mm": 0.03
+    },
+    {
+      "layer": "芯板",
+      "material": "0.55mm 1/1OZ 不含铜",
+      "thickness_mil": 21.65,
+      "thickness_mm": 0.55
+    },
+    {
+      "layer": "L4",
+      "material": "内层铜厚",
+      "thickness_mil": 1.18,
+      "thickness_mm": 0.03
+    },
+    {
+      "layer": "PP",
+      "material": "2116RC57%5mil",
+      "thickness_mil": 4.41,
+      "thickness_mm": 0.112
+    },
+    {
+      "layer": "L5",
+      "material": "1oz",
+      "thickness_mil": 1.38,
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "PP",
+      "material": "2116RC57%5mil",
+      "thickness_mil": 5,
+      "thickness_mm": 0.127
+    },
+    {
+      "layer": "L6",
+      "material": "外层铜厚1oz",
+      "thickness_mil": 1.38,
+      "thickness_mm": 0.035
+    }
+  ],
+  "row_sum_mm": 1.228,
+  "title_thickness_mm": 1.19,
+  "unresolved": [
+    "Displayed table row sum 1.228 mm differs from title 1.19 mm; PP reference planes/embedded copper convention not verified. Do not directly substitute table values into a nonoverlapping HFSS layer stack.",
+    "Selected HDI code is absent after following its calculator link; destination shows ordinary rigid-board templates. URL templateAccessId alone does not verify calculator parameters.",
+    "Exact card publishes no hole-wall copper, resin dielectric properties, cap typical thickness, Dk/Df measurement conditions or solder-mask material."
+  ],
+  "engineering_fingerprint_sha256": "cff14cd0ae05441605ba3f2fa38070c72354d72a3dcdf4791cdece9b6435d8cc"
+}

@@ -1,0 +1,36 @@
+{
+  "local_version": "SAC305-RF-default-2026-10-05-r1",
+  "verified_date": "2026-10-05",
+  "policy_source": "User requested lead-free solder material and 0.1mm or specified standoff defaults for RF simulation skills on 2026-10-05",
+  "alloy": "SAC305 (Indalloy 256 reference)",
+  "composition_wt_percent": {"Sn": 96.5, "Ag": 3.0, "Cu": 0.5},
+  "source": {
+    "manufacturer": "Indium Corporation",
+    "title": "Indalloy 256 (SAC305) for Preforms Product Data Sheet",
+    "url": "https://www.indium.com/wp-content/uploads/2025/03/Indalloy256-for-Preforms-PDS-100346-A4-R0-1.pdf",
+    "document_id_revision": "Form No. 100346 (A4) R0",
+    "copyright_year": 2024,
+    "exact_publication_date": null,
+    "page": 1,
+    "access_method": "Official PDF retrieved and its text verified through web tool; direct local binary download returned HTTP 403, so this JSON is a parameter transcription, not a saved PDF",
+    "binary_pdf_saved": false
+  },
+  "source_electrical_resistivity_microohm_cm": 13.2,
+  "resistivity_ohm_m": 1.32e-7,
+  "conductivity_S_per_m": 7575757.575757576,
+  "conversion": "13.2 microohm*cm = 13.2e-6 ohm * 1e-2 m = 1.32e-7 ohm*m; conductivity = 1/resistivity",
+  "relative_permeability": {"value": 1, "status": "engineering nonmagnetic approximation, not manufacturer measurement"},
+  "background_relative_permittivity": {"value": 1, "status": "finite-conductivity metal modeling setting, not a measured dielectric Dk"},
+  "resistivity_measurement_temperature_C": null,
+  "simulation_reference_temperature_C": {"value": 25, "status": "room-temperature modeling assumption; no temperature coefficient supplied"},
+  "frequency_model": "constant bulk conductivity engineering approximation; RF skin effect is handled by the chosen conductor solver representation",
+  "standoff_default_mm": 0.1,
+  "standoff_default_scope": "Unspecified surface-mount antenna assembly only; measured/specified/manufacturer-explicit dimensions override; deduct pre-existing model offset; not a universal manufacturing standard",
+  "reflowed_metal_only": true,
+  "actual_order_alloy_confirmed": false,
+  "alternative_source_not_selected": {
+    "url": "https://mgchemicals.com/downloads/tds/tds-4900-4917.pdf",
+    "version": "13 August 2018 / Ver. 3.01",
+    "issue": "Page 2 lists 13 microohm*cm and 16.6% IACS; with page 3 defining 100% IACS as 5.8e7 S/m, these give 7.6923e6 and 9.628e6 S/m respectively. Internally inconsistent; not averaged or mixed into chosen default."
+  }
+}

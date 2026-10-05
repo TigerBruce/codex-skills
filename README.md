@@ -1,6 +1,6 @@
 # Codex Skills
 
-个人维护的 Codex 技能源仓库。这里保存可独立安装、需要跨电脑同步的原创工作流；OpenAI 系统技能、插件缓存和第三方技能不在本仓库镜像。
+本机个人维护和现用本地技能的统一源仓库。原创工作流和已采用的第三方本地技能集中维护；第三方原有署名、许可和配套资源保留。OpenAI 系统技能与插件缓存由 Codex 管理。
 
 ## 技能目录
 
@@ -31,24 +31,54 @@
 | `readable-engineering-reports` | 工程报告、验证记录、证据链和技术插图 |
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
 
+### 仿真、工具与现用第三方技能
+
+| 技能 | 用途 |
+|---|---|
+| `maxwell-simulation` | Maxwell/AEDT 磁场仿真、数值审查和跨对话经验 |
+| `pcb-simulation` | SIwave、HFSS、Q2D/Q3D 和 PCB 建模、验收经验 |
+| `codex-ssh-dispatch` | 两台 Windows 电脑之间的 SSH 任务派发 |
+| `guizang-product-video-skill` | 代码驱动的软件宣传片制作；保留原许可 |
+| `markitdown` | 文档转换与文本提取；保留原署名与许可 |
+| `file-organizer` | 文件整理与重复件分析 |
+| `obsidian-bases` | Obsidian Bases 文件 |
+| `obsidian-markdown` | Obsidian Markdown 文件 |
+
 ## 仓库边界
 
-- `codex-skills` 是以上个人技能的唯一版本源。
-- 全局目录只保留 Codex 管理的系统技能；个人技能按项目链接到 `.agents/skills`。
-- 工作站恢复仓库只记录安装来源，不再保存技能副本。
-- 第三方技能从原作者仓库安装并单独记录版本。
-- `.system` 技能和插件技能由 Codex 管理，不提交到这里。
+- 本仓库的 `skills/` 是以上 20 个本地技能的唯一维护位置。
+- 本机 `D:/CodexHome/skills` 是指向 `D:/AI-Skills/codex-skills/skills` 的目录链接，两条路径访问同一份文件。
+- 根据用户 2026-10-05 的集中更新要求，这 20 个技能通过上述全局入口发现；仅在任务匹配时读取正文。不要再把它们复制到项目安装目录。
+- `skills/.system` 保留 Codex 管理的系统技能，已通过 `.gitignore` 排除，不提交、不人工合并其版本。
+- 插件技能仍由插件管理器维护，不迁入个人技能目录。
+- 工作站恢复仓库只记录当前安装来源；已有导出、备份和交接快照是历史证据，不作为现行编辑入口。
+- 第三方本地技能集中保存的是当前采用版本，不能以文件时间判断上游最新版，也不覆盖其署名与许可。
+
+## Codex 实际调用入口
+
+```text
+D:/CodexHome/skills
+  -> D:/AI-Skills/codex-skills/skills
+     |-- maxwell-simulation/SKILL.md
+     |-- pcb-simulation/SKILL.md
+     |-- ...其余本地技能
+     `-- .system/                 Codex 管理，Git 忽略
+```
+
+本机 Codex 的 `skills/list` 已用于核查加载路径。更新本仓库文件即可更新加载入口；技能选择列表未刷新时，重启 Codex 后核对。Git 提交记录版本，推送后另一台电脑才能取得该提交；Git 本身不会自动更新其他电脑。
+
+其他机器需先克隆仓库，再连接它自己的 Codex 技能目录。实际加载路径随机器的 `CODEX_HOME`、用户目录和项目设置变化，不照抄本机的盘符。官方说明另支持用户的 `~/.agents/skills` 与项目 `.agents/skills`，并跟随技能目录链接：[Where Codex loads local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
 
 ## 项目级使用
 
-每个项目只链接实际需要的技能。例如：
+不使用本机全局入口的项目或其他电脑，可按需链接实际需要的技能。例如：
 
 ```text
 <project>/.agents/skills/component-selection-rules
   -> D:/AI-Skills/codex-skills/skills/component-selection-rules
 ```
 
-不要把整个技能库链接到项目，也不要把个人技能重新复制到全局目录。这样名称和描述只在相关项目进入路由上下文，减少误触发和冲突。已验证项目需要固定技能版本时，应链接到固定 commit 的 Git worktree，而不是让所有项目共同跟随同一个工作树。
+全局入口已经发现同一技能时，无需再创建同名项目入口。已验证项目需要固定技能版本时，应链接到固定 commit 的 Git worktree，避免无意切换项目基线。
 
 ## 在另一台电脑安装
 

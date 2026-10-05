@@ -1,0 +1,3 @@
+interface:
+  display_name: "PCB 仿真与结果审查"
+  short_description: "复用 PCB 信号完整性、场图和电热仿真的建模、数值核验与失败经验"

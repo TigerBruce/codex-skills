@@ -1,0 +1,68 @@
+{
+  "snapshot_version": "jlc-public-reference-2026-10-05-r1",
+  "snapshot_date": "2026-10-05",
+  "scope": "Public manufacturing reference; selected order and stackup-specific parameters not frozen",
+  "selected_project_stackup_code": null,
+  "sources": [
+    {
+      "id": "vippo_announcement",
+      "url": "https://www.jlc.com/portal/t7i38514.html",
+      "title": "重大通知：6层电路板已全部免费升级为“嘉立创盘中孔生产工艺” | 嘉立创",
+      "publisher_version": null,
+      "publisher_version_status": "not explicitly identified",
+      "published_date": "2022-09-27",
+      "retrieved_at": "2026-10-05T02:52:05.634514+08:00",
+      "http_last_modified": null,
+      "http_etag": null,
+      "snapshot_file": "vippo_announcement.source.html",
+      "raw_sha256": "31ab70c77239d47fa07d4cbe358f50ae147aa6487762696593ac3ee54d0d8d71",
+      "verified_engineering_facts": {
+        "hole_wall_average_um": 25,
+        "meaning": "historical public average achievable, not guaranteed minimum nor selected-order confirmation"
+      },
+      "engineering_facts_sha256": "37d9fe327887ad34f81754227e16412cd7f0fb68067744e0962bede2b7b196a8"
+    },
+    {
+      "id": "pcb_capabilities",
+      "url": "https://www.jlc.com/portal/vtechnology.html",
+      "title": "嘉立创PCB、FPC及SMT工艺加工能力总览 | 嘉立创",
+      "publisher_version": null,
+      "publisher_version_status": "not explicitly identified",
+      "published_date": null,
+      "retrieved_at": "2026-10-05T02:52:05.206703+08:00",
+      "http_last_modified": null,
+      "http_etag": null,
+      "snapshot_file": "pcb_capabilities.source.html",
+      "raw_sha256": "2a0dda6f842fb29cb9680cd28d2a21e3dc745d57d39dba6bf7c446c9dcccd930",
+      "verified_engineering_facts": {
+        "cap_copper_minimum_um": 10,
+        "six_plus_layers_public_default": "resin filled and plated cap",
+        "meaning": "public capability as retrieved, not complete order material specification"
+      },
+      "engineering_facts_sha256": "d1a50c74136f11473cb1bb41edaaf80c772e950a65dfe45ed00ee517c02a3dcd"
+    },
+    {
+      "id": "stackup_guide",
+      "url": "https://www.jlc.com/portal/q6i36372.html",
+      "title": "PCB多层板层压结构查询 | 嘉立创帮助文档",
+      "publisher_version": null,
+      "publisher_version_status": "not explicitly identified",
+      "published_date": null,
+      "retrieved_at": "2026-10-05T02:52:05.206703+08:00",
+      "http_last_modified": null,
+      "http_etag": null,
+      "snapshot_file": "stackup_guide.source.html",
+      "raw_sha256": "50ffbd25bfec2c66238556a426711299069764b5c28dd469a5094a8e9713441b",
+      "verified_engineering_facts": {
+        "outer_1oz_reference_mil": 1.6,
+        "inner_half_oz_reference_mil": 0.6,
+        "inner_1oz_reference_mil": 1.2,
+        "pp_thickness_basis": "pressed",
+        "dk_basis": "effective reverse-derived",
+        "meaning": "general impedance references, not the missing selected stackup table"
+      },
+      "engineering_facts_sha256": "41e43ab4ce6d8bb8fb08fd97f3007be788a8082fb7e8f67c6f8519aacf886282"
+    }
+  ],
+  "freshness_rule": "Before freezing a new simulation baseline, revisit original source and compare engineering parameters and applicable process; raw page hash alone does not prove engineering changes. Preserve immutable historical snapshots and record new revision on change."
+}
