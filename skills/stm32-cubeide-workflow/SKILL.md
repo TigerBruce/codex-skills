@@ -28,6 +28,12 @@ Extract only project-specific facts from those files:
 
 Project memory overrides this generic skill. Do not copy private paths, serial numbers, COM ports, or hardware IDs into this skill; keep those in project memory.
 
+## User-Visible Project and Delivery Consistency
+
+When the user works from an existing IDE project, keep the latest intended implementation in that active project as work progresses: sources, feature switches, per-file optimization, linker configuration, post-build packaging, and the associated host UI must agree. A successful experimental build or a Review snapshot does not complete delivery while the user's normal build still produces an older feature set.
+
+Build through the user's ordinary configuration and verify its actual output ELF, emitted flags, enabled features, and packaging before reporting completion. Keep frozen candidates as evidence, not as a substitute for the visible main project. Preserve user changes and identify unfinished experiments explicitly. Record source/build/board identities separately; synchronization never proves flashing or hardware validation. If the IDE must reload externally modified configuration, tell the user explicitly. Keep concrete paths and selected policies in project rules, not this shared skill.
+
 ## Build Workflow
 
 If the project has a build/flash script, read it first and prefer it:
@@ -54,6 +60,27 @@ When invoking CubeIDE's bundled tools manually:
 3. Add the GNU Arm `bin` directory to `PATH` for the process if needed.
 4. Run from the project root.
 5. Verify the build output, exit code, and ELF timestamp.
+
+For measured candidates or frozen test images, bind the artifact to a successful build rather than its mere existence:
+
+- Check each native command's exit status explicitly; PowerShell `$ErrorActionPreference='Stop'` alone does not reliably stop on a native compiler/make failure. A failed build must not freeze or download a leftover ELF.
+- Record the selected configuration, actual per-file compile flags, linker/partition settings, relevant source/configuration hashes, and the output ELF hash in a successful build receipt. Verify those identities again before freezing or flashing. If the user requires O0, inspect emitted commands for overrides rather than trusting the Debug label; translation-unit counts belong to the project.
+- Resolve the intended artifact name from the active configuration/generated makefiles. Renaming a CubeIDE project can change `${ProjName}` output names; verify the exact output rather than silently using an older basename. Linker garbage collection can remove debugger-only records: check required symbols in the final ELF/map and use a deliberate retained section when needed; a source-level `used` attribute alone does not prove linker retention.
+
+For motor timing experiments and multiple algorithms in one image, use the performance reference in `stm32-stlink-live-debug` when that skill is available; its diagnostic profiles do not qualify the ordinary production control path automatically.
+
+## CubeMX Regeneration and Validation Copies
+
+Use this section when checking generated-code preservation or creating a CubeIDE project copy for validation.
+
+- A filesystem copy is not an isolated IDE project. CubeIDE's project-file importer can recursively discover nested `.project` files when the user opens the production `.project` or `.cproject`. Same-named backups inside that tree can therefore trigger a replacement dialog on every open. Check the actual importer behavior/version and project identities; do not infer isolation from a different directory alone.
+- Keep runnable validation projects outside the production project's import tree. Give them a distinct project identity and an explicitly isolated workspace/integration target before invoking full project generation. CubeMX CLI generation can invoke CubeIDE services; `-q` and a separate Java `user.home` do not establish workspace isolation. If integration cannot be isolated, use the supported source-only generation path when sufficient, or perform source-region checks and an isolated build, stating which full-generation checks remain unverified.
+- For generated files, keep custom executable code, includes, declarations, and startup hooks inside matching `USER CODE BEGIN/END` regions. Both numbered IRQ regions can be valid preservation locations. Independently maintained modules need no CubeMX markers. Verify attributes declared in protected headers still affect the built functions, rather than altering an unprotected generated signature.
+- Check the installed CubeMX and firmware-package versions against the `.ioc`. Require successful generation logs and expected output files as well as the exit code: a CLI can exit successfully while reporting generation failure. Compare protected regions and custom modules before/after an actual regeneration when that claim is required.
+- Regeneration must preserve effective build settings too: Debug and Release linker selection, existence of the referenced script, per-file optimization settings, post-build hooks, Flash layout, and startup behavior. Some generator versions normalize a custom linker path differently between configurations; inspect regenerated settings and build them rather than assuming preservation from a selected filename.
+- Immediately clean up completed validation copies before finishing the task. First retain only necessary results, logs, source/configuration hashes, and any specifically needed tested artifact; then remove the task's temporary project trees, generated build intermediates, and isolated caches, preferring recoverable recycling when appropriate. Renaming `.project` or `.launch` files alone is not final cleanup. Keep a full copy only when the user explicitly requests retention or it still has a concrete pending use; record that use and its cleanup point. Check resolved absolute targets and active ownership before removal, skip reparse points, and preserve production files, unique user data, and other tasks' active copies. Verify temporary paths are gone and retained artifacts are intact. If removal is blocked, deactivate discoverable import/launch entries as a temporary containment measure and report the remaining cleanup explicitly.
+- For a duplicate-project popup, compare the dialog's registered and incoming absolute paths. Remove the specific duplicate discovery source or verified pending import request. Keep the production workspace registration intact; replacing the production project, deleting workspace metadata, or making the user repeatedly click No is not a repair. Do not disable a legitimate conflict check merely to conceal duplicate identities.
+- Verification includes the user's real opening workflow and absence of the unwanted import dialog, not just compilation. Scan for remaining nested active duplicate `.project` files and check that production source/configuration/ELF content was preserved. Record project-specific paths, versions, and evidence in project memory; keep this shared skill generic.
 
 ## Flash / Download Workflow
 
@@ -92,6 +119,22 @@ If serial debugging is involved:
 - Confirm the actual USB serial device, baud rate, and protocol mode from project memory.
 - Check TX/RX counters, frame counters, CRC errors, and parser state separately.
 - Do not assume a browser or upper-computer page selected the intended COM port.
+
+For browser/Web Serial delivery or recurring host connection failures, read [references/serial-host-validation.md](references/serial-host-validation.md). It covers validation through the user's actual client, connection-stage evidence, preserving failure records across disconnect, and separating transport timeout from firmware rejection. A CLI probe or raw-frame replay cannot by itself validate the browser's device selection and stream lifecycle.
+
+## Downloaded Firmware Appears Not to Run
+
+Separate debugger state, boot acceptance, main-loop liveness, and peripheral sampling liveness before naming a root cause.
+
+- Inspect the actual launch configuration used, including `doReset`, `setResume`, stop-at-main, image download, and symbol loading. For a fresh download/start workflow, ensure the intended post-download reset and resume occur; attach-only workflows have different requirements. A successful Flash verification does not prove execution started.
+- For BOOT + APP, map the stopped PC against both exact ELFs. A stop at BOOT Reset_Handler with APP-only symbols can show “no debug information” without a fault. Load BOOT symbols separately when needed; loading symbols does not require downloading BOOT.
+- Read main-loop heartbeat and fast-sampling counters separately. A running main loop with frozen sample counters and a latched sampling fault is a stopped acquisition/control path, not necessarily a boot failure.
+- If connecting or halting a debugger reproduces the failure, inspect the trigger timers, ADC queues, DMA events, and DBGMCU freeze configuration. Read the matching live-debug guidance below rather than assuming HotPlug is non-intrusive.
+- Keep BOOT integrity checks intact. Do not bypass CRC or distinguish ST-LINK from UART using an unchecked development flag merely to hide an execution problem.
+- CubeIDE can discover `.launch` backups inside the project as additional configurations. Keep snapshots with a non-launch suffix, refresh the project, close stale configuration dialogs, and select the intended launch again.
+- Verify download, reset, autonomous execution, and sustained sampling separately. Bind captures to the tested ELF; subsequent rebuilds and a user's confirmation of the current IDE Run are separate evidence. A reset test does not prove physical power-cycle behavior.
+
+For motor/ADC/DMA failures specifically induced by debug halts, read the **Debug Halts and Sampling Continuity** section in `stm32-stlink-live-debug/SKILL.md` when that skill is available.
 
 ## Validation
 

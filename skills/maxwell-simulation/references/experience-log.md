@@ -34,9 +34,17 @@ MX-01至MX-09初始来自用户0906两实体磁芯出线孔任务：Windows，�
 
 后续验证要点：更新CAD或端口表示后，先以小模型检查匝数/电流/符号，再扩规模；保存读回与实际场响应不能互相代替。
 
+2026-10-25 v261/PyAEDT 0.26.1 空腔/转子避让补充：`subtract()`原生调用后直接返回True，不能仅凭返回值认证扣除范围。本例用转子内点分类与重复扣除体积不变量核验未检出正体积相交，但用户随后明确从上往下装转子、内部无法引线且中央是轴承；**零交叠与正间隙仍不足以定义可安装域，v1/v2遗漏的实际约束是装配/引线可达性及轴承占位**，不能用布尔检查替代需求修正。v3按该项目用户约束整区排除封闭内部，用SeparateBody移除不连通中央口袋，再以有限宽厚出线实体扣障碍验证通道；这仍不等于完整封装/FPC/支撑认证，也不能推广为所有电机内部均不可用。`Section`对不跨截面的线包生成了空Unclassified显示副本，应先按截面与实体范围筛选，并核新增实体分类；切片还继承源对象Wireframe，需对显示副本显式关闭才能显示实心定子。原实体保持，仅删除本轮确认的失败显示副本。证据：[当前项目交接](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/00_仿真当前交接.md)、[v2分类与布尔核验](D:/ANSYS-MOTO/kth3103_edge_review_20261024/free_placement_20261025/rotor_clearance_v2.json)、[v3可达域与出线核验](D:/ANSYS-MOTO/kth3103_edge_review_20261024/free_placement_20261025/accessible_v3.json)、[当前检查图](D:/ANSYS-MOTO/kth3103_edge_review_20261024/free_placement_20261025/accessible_review_v3.png)。本例0.1mm仅绘图假设，不作为默认制造间隙；未网格/求解。后续用户指出导磁杯外侧不能作为有效感磁点，进一步暴露机械可达域与传感器有效信号域的区别：将外侧降为走线/支撑空间，底部开口仅标信号待验，不因串扰低就判最优。还须固定用户已选转子；另一任务的新参考几何不自动覆盖本任务，用户要求不改转子后以原v3为源只改候选体，读回转子属性不变。用户随后用红框明确整个下端带（含FPC外扩部分）均可探索；v5将下端按转子半径裁断过严，v6已恢复到既定外边界。空间限制须同时保留径向与轴向作用范围，不能把“上方外壁不选”扩大为“所有转子外径之外不选”。当前证据为同目录 signal_domain_v6.json、signal_domain_review_v6.png 和项目交接，不将待探索范围包装成已求解或已验证感磁区。
+
 2026-09-07 ALEXZ/v261 三端口RZ补充：Circle/CoverLines/CloneTo操作历史可重复保存相同ParentPartID，应先确认所有值一致再与Coil Objects绑定，不能要求文本仅出现一次。CopyDesign可调整材料块顺序；本例按材料名称全集、无重复名及逐块全文一致核对后排除了物理变化，不能为通过而忽略材料块内容。二维未持久化UseIterativeSolver/RelativeResidual，故移除未生效的声明，不从三维API推断二维设置。原始准备失败和零调用修复保留于[本次经验](<//Alexz/jiao/MaxwellWorkspace/RUNS/core0907_innerTX_outerRX_v1_3d_20260907_01/2d/verified_experience.md>)。
 
 ### MX-03至MX-05：执行和恢复
+
+#### MX-03／MX-05补充：v261 请求 GPU 不等于 GPU 实际参与（2026-10-25）
+
+Maxwell3D 磁静态旧工况复算：EnableGPU=True、手动4CPU/1GPU原生读回，HPC许可成功，矩阵1,029,466；profile仍为8次Iterative solver且无CUDA设备ID/名称，AllArchitectures设备清单有GTX1080、ExcludeCertainArch为空。此卡不在官方Maxwell支持表；日志未输出具体筛选谓词，不能把支持表推断伪装成明确拒绝错误。AEDT自带CUDA12.9/cuBLAS小型FP64乘法与CPU1024元素逐项一致，排除基本驱动/CUDA不可用，但不证明Maxwell支持、迭代GPU路径或性能。
+
+方法：昂贵复算前分开核硬件支持、具体求解路径、配置、许可、矩阵条件；复算后以原生profile设备记录/筛选诊断确认实际参与，不能只看利用率、勾选框、项目名含GPU或数值一致。该例GPU请求954s与历史CPU655s不能作为GPU减速结论。HFSS/3DLayout的cuDSS beta、Mechanical的ANSGPU_OVERRIDE及二进制内部变量不能直接移植为Maxwell解决办法。证据：[GPU参与核查与原始诊断](D:/ANSYS-MOTO/gpu_bench_20261025/GTX1080_GPU参与核查.md)。不推广此卡/版本限制为所有NVIDIA或所有Maxwell版本禁用GPU。
 
 - [最终恢复执行记录，包含原失败、合法状态、SHA修复及临时防睡眠释放](D:/CodexHome/simulations/user_core_0906_20260906/crash_recovery_173746/恢复执行记录.md)
 - [异常包、Windows事件及不可归因边界](D:/CodexHome/simulations/user_core_0906_20260906/crash_recovery_173746/独立异常摘要.md)
@@ -57,7 +65,15 @@ MX-01至MX-09初始来自用户0906两实体磁芯出线孔任务：Windows，�
 - 适用边界与反证：已证明的是该次正常停止未及时终止矩阵阶段，不是所有版本/求解器普遍失效；约4 GB阈值不能移作其它机器的硬规则。未知根因细节仍未知，不推断为某DLL、某网格数或睡眠引起。
 - 项目详细分析和与网络案例的区别见[0907审查问题记录第3.7节](<C:/Users/OS/Desktop/项目概览与进展/无线电刷方案/仿真/2026-09-07_ALEXZ任务派发/0907仿真安排_独立审查与打样门槛.md>)。
 
+#### MX-03／MX-05补充：1023转子拆除电机扫参停止与备份（v261）
+
+2026-10-23，独占的Windows AEDT 2026 R1/PyAEDT 0.26.1三维非线性静磁场。逐角度自适应扫描完成0/15/30/45度、60度在运行；用户改用公共网格并要求保留结果。先给旧流水线写停止派发标记，并只交接终止已核身份的Python客户端，保留原生Desktop与求解器。`StopSimulations(True)`返回stopped后60度仍正常结束并派发了75度；核对同一Desktop所有者后用False中止新启动的75度，随后原生状态及OS求解进程连续两次确认idle，Save并成功导出0~60的五个收敛场。不能将此次返回字符串视作队列已经清空，也不据此推广为所有版本正常停止失效。
+
+完整结果备份跳过运行时`.semaphore`锁文件；此前直接copytree因锁文件PermissionError失败，部分副本保留。再次Save只因CAD内嵌临时KEY/FILE路径变化导致.aedt原始哈希变化；已比较两份文件，不把任意哈希变化都放行，另建完整备份并逐文件哈希。证据：[停止与提取](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/transition.json)、[正常停止未结束队列的快照](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/clean_stop_attempt.json)、[完整备份清单](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/adaptive_preserved_final/manifest.json)。0~60五个场与后续候选验证状态分开；没有删除旧解。
+
 #### MX-03补充：关闭工程不等于释放同量DDR
+
+2026-10-23本机v261转子拆除电机公共网格验证补充：120度精细对照第三轮运行时，可用物理内存最低约0.68GiB，1GiB监控按约定停止；原生保留前两轮，第三轮Aborted，不当作已通过。独占Desktop且确认idle后，关闭再重开已保存当前工程，工作集8.09降到7.15GiB；备份并保存关闭本任务两个旧工程后降至5.64GiB；再关闭/重开已保存MeshLink源工程，恢复源可用后降至1.86GiB，全机可用内存从约10增至15.78GiB。当前工程、源工程和源完整网格关闭重开前后SHA256一致，未删除解；旧工程保存前版本另行保留。证据D:/ANSYS-MOTO/rotorless_common_mesh_20261023/reference_120_stop_inspection的convergence/profile、cache_release.json、old_project_caches/audit.json、source_cache_release.json。此例证实旧场缓存可占较多RAM，但必须实测释放量，不能按工作集预估必然释放。16:22在新r2运行身份、同物理设置、revert_to_initial_mesh=False下恢复120度对照；此条记录时恢复后的最终收敛和公共网格验收仍待验证。
 
 2026-09-07 ALEXZ/v261原生恢复预检：同一AEDT进程正常保存关闭7个已完成且无活动源依赖的02工程，原定义哈希复核一致。06:18:44至06:21:31的31条采样显示AEDT工作集仅减65.4 MiB、私有提交减311.7 MiB；全机可用物理内存净增86.7 MiB，提交余量净增483.8 MiB，后两者含后台波动。AEDT仍运行、工作集约9.61 GiB，不能把这部分预先计入已释放收益。本项未启动原生重试，也未证明退出/重启AEDT后的收益或最终所需容量。主控核对58份交付哈希、7份原工程与原始计数，证据：[预检核验](<C:/Users/OS/Desktop/项目概览与进展/无线电刷方案/仿真/2026-09-07_ALEXZ任务派发/native3d_preflight_receipt_review.json>)、[从机原始采样与边界](<//Alexz/jiao/MaxwellWorkspace/RETURNS/core0907_parametric_tolerance_20260907_03/native3d_resource_validation_20260907_01/resource_preflight.json>)。可复用结论仅为：关闭后实测收益，不按关闭的工程数量或原工作集承诺可释放RAM；不推广成关闭工程总是无效。
 
@@ -109,6 +125,16 @@ MX-01至MX-09初始来自用户0906两实体磁芯出线孔任务：Windows，�
 
 2026-09-07三端口RZ实证：两个独立几何各六个真实模式、各自P自适应后五个固定网格单pass响应，完整1 A端口、24个单匝。Negative coil对应本例实测Jy=-1 A，未激励为0；能量为27不重叠域`0.5 B·H·2πX`平面SI积分，A字段头为向量`<0,Aphi,0>`，磁链由逐匝`-2π∫rAphi dA/area`求和。不可把另一接口的rA标量再次乘r，源符号仍按实际定义校准。两个模型的完整物理mesh块（节点/单元/边界等）分别一致，仅排除已逐项审查的外层时间/版本/索引偏移；这不是三维完整网格文件SHA要求的替代。两套能量矩阵、DLD、四种P端Lsc及磁链核验通过，仍无独立网格/外边界或小差分精度认证。证据：[A审查](<C:/Users/OS/Desktop/项目概览与进展/无线电刷方案/仿真/2026-09-07_ALEXZ任务派发/A_2d_controller_review.json>)、[B审查](<C:/Users/OS/Desktop/项目概览与进展/无线电刷方案/仿真/2026-09-07_ALEXZ任务派发/B_2d_controller_review.json>)。
 
+#### MX-06／MX-07补充：1023三维公共网格首点与局部误差边界
+
+同日16:49后续验收已完成，覆盖下文“当时待验证”的状态：30/60/120度均保持Hall幅值排序，按各Hall参考0/30/60/120峰值的5%且1uT下限判据通过，已采用公共网格继续扫描。边界必须写清：本次参考是已经从原0.5%放宽到2%能量目标后的继续自适应解，不能说公共网格已对原0.5%更密长度约束模型完成等效证明；逐点相对误差与峰值归一化误差也不能混用。完整三阶段参数及原生证据见[D:/ANSYS-MOTO/rotorless_common_mesh_20261023/00_仿真当前交接.md](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/00_仿真当前交接.md)、[关键角度对照](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/common_mesh_validation.json)。下文首点记录保留其时间边界；截至17:58整圈及动画视觉验收仍未完成。
+
+同日转子拆除电机案例，原扫描每个电角度复用0度网格后仍执行3轮自适应、每轮约8次非线性迭代，约50分钟/点。新副本显式MeshLink到源0度LastAdaptive，源Field_angle固定字面`0deg`，ForceSourceToSolve=false、ApplyMeshOp=false，目标Maximum/MinimumPasses均1，仍独立求非线性场。安装版`add_mesh_link`源码会将同名参数映射为目标变量，因此这里直接写经核对的字面Params；不得只看传给帮助函数的参数就认为源角度固定。
+
+30度首点原生Normal Completion，耗时11:39；源与目标`current.ngmesh`完整SHA256均为`463c9c53c931d6b531397721cc37560829865edee291afea7f7faeeb7aa31994`，768226单元。原生保留“Adaptive Passes did not converge”，因为只允许1 pass；不冒称新自适应收敛。对比原130万单元自适应场：Hall1差0.949079uT（该角度相对9.26255%）、Hall2差0.0063404uT（0.0144068%），该角度幅值排序未变。这只验证首点，60/120关键角度对照及整圈公共网格采用资格当时仍待验证，不能把全局能量误差0.76409%当作Hall1误差小于1%。
+
+保存后读回会增加MeshLink.LinkID、规范化数字并转义Windows路径；预检需保留源角度/数值/单位/路径指向约束，同时区分表示变化。此次30度前两次只因预检差异停止，零FEA，失败记录保留；格式等价正例和修改源角度拒绝负例通过后才求解。复用控制辅助模块时同步重定向其STATUS与RESOURCES；只改ROOT可能把新状态写进旧工程目录（本次误写的是新建状态文件，已核身份移回本轮审计目录，无旧结果被覆盖）。证据：[首点状态与网格哈希](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/fixed_030_r3/status.json)、[首点原生数值](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/fixed_030_r3/result.json)、[旧30度参考](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/adaptive_cases/case_030/result.json)、[保守校验及资源监控实现](D:/ANSYS-MOTO/rotorless_common_mesh_20261023/solve_common_case.py)。这些是本模型实测耗时与误差，不是通用网格或误差阈值。
+
 ### MX-08：场图遮罩
 
 - [原错误点分类与逐面距离](D:/CodexHome/simulations/user_core_0906_20260906/geometry_review/cad_mask_diagnostic/cached_vs_occ_classification.json)
@@ -156,7 +182,23 @@ MX-03/MX-05补充：D1虽然改为单W8端口和PCG，5轮场收敛后Lturn仍�
 
 v3首次下移第二轮网格质量错误与内存保护分开：CAD实体有效，错误点在内磁芯内且距外圆柱面约0.1155mm，未落入线圈；在独立运行中对该面增加0.25mm网格约束，首轮完成，但第二轮由用户暂停，最终修复仍未验证。此为诊断与待验恢复记录，不把0.25mm或SkipMeshChecks策略提升成通用成功方法。见同项目lower_mesh_quality_diagnosis.json与user_pause_verification.json。
 
+#### MX-01／MX-10补充：v261复制叠片、NonModel属性和网格约束删除（2026-10-23）
+
+本机AEDT 2026 R1/PyAEDT 0.26.1，无转子电机未求解审查副本：将35个相接、同材料同方向的均匀化叠片合并为一物理体，原35片仅NonModel显示。原生CAD边界面合计2625→75，体积与包围盒保持；此时没有重新网格或求解，不能声称RAM或场误差已经下降。仅适用于无显式绝缘间隙、相同物理材料/方向的本次磁静态表示，不推广到显式涡流分层。
+
+- `Geometry3DAttributeTab` 的NonModel实体及线圈端面并不提供Material/Solve Inside。先枚举GetProperties，再按实体类型/Model状态要求适用属性；不可用记None，物理实体缺少必需属性仍应失败，不能补默认材料掩盖问题。
+- 全部原分配体改NonModel时，AEDT明确警告并自动删除Core网格操作，后续ReassignOp失败。确认原生操作确已删除后，按原保存参数AssignLengthOp重建；核对尺寸、inside、元素数限制等，不只核对操作名称。本例仅对象分配和内部操作ID变化，原线圈/Hall约束保持。
+- 本例在Photo_Front_XY工作坐标系复制后再把合并体Part CS改Global，体积相同但包围盒显示180度翻转；在Global工作坐标系重新克隆合并后位置恢复。复制前显式设置意图坐标系，不能将Part CS切换当作只改变材料方向；核验位置、包围盒、体积和原物体未变。克隆切层历史可新增坐标系，逐原定义与新增历史核验，不能因块整体变长即判物理定义改变，也不能无检查忽略坐标系差异。
+
+最终未求解模型及逐项证据：[状态、原生预览与拓扑计数](<D:/ANSYS-MOTO/rotorless_merged_core_review_20261023/merged_core_review_state.json>)；失败原始证据：[自动删除网格操作](<D:/ANSYS-MOTO/rotorless_merged_core_review_20261023/native_mesh_operation_deleted_failure.json>)、[坐标系翻转](<D:/ANSYS-MOTO/rotorless_merged_core_review_20261023/coordinate_reinterpretation_failure.json>)。实际脚本为同项目maxwell_geometry_review下prepare_merged_core_review.py、repair_merged_core_coordinates.py、finish_merged_core_review.py；没有把此电机尺寸、材料参数或1GiB阈值提升为通用默认值。
+
 ## 如何增加或更正经验
+
+### MX-05 补充：2026-10-26 跨客户端释放使缓存 Desktop 句柄失效
+
+Windows AEDT 2026 R1 / PyAEDT 0.26.1：父进程完成网格，另一个Python进程附着同一Desktop导出网格并正常释放后，`analyze_setup`在`analysis.py:1808`的`self._desktop.GetRegistryString`报GrpcApiError。只读受控复现：父进程缓存`a._desktop`与实时`a.odesktop`原先均能读取同一配置；子进程仅附着/读取idle/释放后，前者失败而后者仍成功。证据：[四项前后对照](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v6_1A_restart_20261026/connection_diagnostic.json)。不能把此错误解释为网格失败、内存不足或AEDT退出，也不能据此解释另一轮未知进程退出。
+
+本次已核原生idle、无保存场解、批准模型和已通过几何检查的网格；续算使用实时Desktop读取HPC后调用与已安装包装器相同的`oDesign.Analyze(setup,False)`，避免缓存句柄路径。03:49核实原生running和MAXWELLCOMENGINE/3dnms运行，未重建网格、未改精度。证据：[恢复运行](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v6_1A_resume_20261026/run_state.json)。此时只证明启动路径恢复，完整场解/数值验收待完成；并非所有版本或所有gRPC错误都适用。接续优先复用网格并消除失效引用，不原样整轮重跑。
 
 优先更新已有症状对应条目；确有新类别才分配新的稳定ID。至少记录：软件/库版本、可观察现象、证据路径、采取动作及实际结果、适用条件、尚未排除的原因、最小防复发检查、覆盖的旧判断。没有可核验证据的猜测留在项目待查项，不提升成共享规则。
 
@@ -217,3 +259,35 @@ r1误把ExportFieldPlot的True当包含数据，实际只得195字节头、无El
 本例独立审查补充：[原始数据重算与媒体检查](<D:/项目概览与进展/10_项目资料/无线电刷/工程与测试/仿真/2026-10-02_v3磁芯/2026-10-04_24W_100kHz饱和评估/相位动画_90度/独立审查/00_独立审查报告.md>), [机器凭据](<D:/项目概览与进展/10_项目资料/无线电刷/工程与测试/仿真/2026-10-02_v3磁芯/2026-10-04_24W_100kHz饱和评估/相位动画_90度/独立审查/findings.json>). 审查者直接重算全周期体内向量与全部绘图数据，方法一致性通过；仍未证明网格独立或实测。并列峰值措辞和WebP容器时长已据审查修正，原媒体与求解数据未改。Pillow info在load前滞后，实际RIFF ANMF时长与名义fps计算区分；修正导出验收脚本读取容器帧头，保留原QA快照。
 
 独立审查方法提升（2026-10-04）：本次独立实现直接检查矢量重组与全部ElemSolution实际载荷；修订终审又发现finisher中visual_QA、入口通知和经验生成模板残留旧措辞，主报告正确并不足以阻止后续重新导出复发。补齐模板后只抽取webp_durations函数验证、编译整个脚本，未执行编码/求解主流程；修订回执绑定16个最终文件，最终化重新核SHA。已提升为执行手册第7章“用户要求独立审查时”，不要求每个普通小修改都派独立Agent。[原终审及问题历史](<D:/项目概览与进展/10_项目资料/无线电刷/工程与测试/仿真/2026-10-02_v3磁芯/2026-10-04_24W_100kHz饱和评估/相位动画_90度/独立审查/document_revision_review.json>)。本轮只补方法/路由；新的技能文件身份见项目“技能经验补充_20261004”，原数值审查仍绑定其原始数据版本。
+
+#### MX-01补充：v261原生材料表达式静默归零，项目变量恢复（2026-10-25）
+
+AEDT2026R1 / PyAEDT0.26.1，含转子审查副本用DefinitionManager.AddMaterial写入非零magnetic_coercivity，但表达式引用仅存在于设计域的Rotor_Mech_Angle/Mag_Br_Scale。接口未抛错、GetMessages(error)为空，之后Material.GetData读回8块Magnitude=0且方向=(1,0,0)，因此几何ValidateDesign通过也不是永久磁体定义有效的证明。没有网格或求解该缺陷模型。
+
+恢复：先创建项目变量$Rotor_Mech_Angle/$Mag_Br_Scale，材质表达式引用这些项目变量，EditMaterial后8块的Magnitude和三个方向分量逐项原生读回匹配；几何角采用同项目变量的局部别名，并做0→11.25→0°几何包围盒变化及复位检查，8块Part CS仍为Global。该证据支持本版本/写入路径的变量作用域修复，不证明所有材料表达式必须用项目变量，也不替代实际场中磁化极性核查。
+
+防复发：构建脚本在每次材料写入后断言实际Magnitude/方向表达式，不以AddMaterial成功或ValidateDesign通过代替；改源模板而非只修当前工程。证据：[原生读回与项目身份](D:/ANSYS-MOTO/with_rotor_hall_20261025/reference_v3.json)、[恢复日志](D:/ANSYS-MOTO/with_rotor_hall_20261025/fix_v3_materials.log)、[构建脚本](D:/ANSYS-MOTO/with_rotor_hall_20261025/build_reference_v3.py)。本条不推广本项目几何、磁材参数或求解状态。
+
+#### MX-08补充：CAD 内点不等于折面求解网格内点；用 B/H 与原生网格交叉定位（2026-10-25）
+
+2026-10-26依用户要求，将本节与材料表达式、曲面离散、坐标拼图经验整理成[按症状触发的检查表](field-error-checks.md)。后续同磁材第1轮对照显示：曲面/胶层修正后侧壁外四点|B|仅降约1.81%～4.73%，而局部Hall Bz可明显变化；不能用整体峰值小变化证明局部准确，也不能将已修网格缺陷作为实物差异的唯一根因。数值来源见该表的案例证据；两版尚未完成局部收敛，保留边界。
+
+AEDT2026R1、含转子项目的未收敛第1轮保存场：一批名义钢壁内点满足B=μ0H。原生GetBodyNamesByPosition仍返回钢杯，但LastAdaptive的Mesh表面导出与截面射线求交证实，曲面折面边界位于这些点内侧；不能把它们解释成钢材局部μr=1或据此统计饱和。中层点避开边界后，B/H工作点仍落在参考BH高场段，需分开报告“采样域错误”“模型饱和”“实物材料未验证”。相邻曲面独立折面化还会改变薄间距；体网格数量很多、CAD间距正确或整体网格体积接近都不能替代局部间距核查。截面恰好穿过网格顶点/边时须包含ON情形，不能只用严格异号判断交点。
+
+同次只读核查用磁钢内部配对B/H按线性本构B−μ0μrecH反算剩磁矢量，验证实际保存场中的源强度与交替方向；该方法只适用所核的线性回线永久磁体，不泛化到各向异性/非线性退磁模型。无新求解、无物理参数修改。证据：[原生材料与字段](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v4_pilot_20261025/audit_magnet_cup/native_audit.json)、[饱和与采样修正](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v4_pilot_20261025/audit_magnet_cup/analysis.json)、[网格截面](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v4_pilot_20261025/audit_magnet_cup/mesh_gap_checks.json)。本条不推广本项目磁材、厚度、间距或未验证外场数值。
+
+
+同日网格修正反例：原生文件已保存显式Surface Deviation，后续又增加Normal Deviation与TAU高表面优先级，但两次实际网格仍未守住薄壁/间距，故均在场求解前拒绝。必须同时核各边界半径、壁厚及间距，避免两边共同偏移时差值恰好正确。用安装版PyAEDT官方解析器核闭合性，并以独立三维射线算法交叉复现截面异常，可区分网格本体与后处理漏面；不能仅凭网格操作存在宣告修复，也不能据此认定某一网格算法普遍无效。证据：[第二次网格检查](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5b_curvature_20261025/initial_mesh/gap_gate.json)、[独立解析核对](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5b_curvature_20261025/initial_mesh/independent_parser_check.json)。同一CAD与物理参数切换Classic、关闭自动回退后，实际初始网格通过同一采样门槛，证据：[Classic边界和间距检查](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5c_classic_20261025/initial_mesh/gap_gate.json)。这仅验证该次网格的采样几何表示，不证明场收敛或实物一致性；磁场对照结果仍以项目交接为准。
+
+#### MX-03补充：守护状态发布失败不能退出资源监控（2026-10-25）
+
+Windows上的state.tmp→state.json原子替换遇到WinError5短暂占用；旧守护先发布异常再停止的顺序使第二次发布同样失败，跳过停止逻辑，留下仍在计算的所属网格任务。已按PID+创建时间重新附着接管，无重启网格；监控缺口必须保留，不伪称全程有采样。修正为发布有界重试且失败不终止资源监控，资源日志失败亦与保护判断分离；异常停止路径不可依赖成功写状态文件。证据：[运行守护与恢复历史](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5c_classic_20261025/state.json)、[修订守护](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5_curvature.py)。保护阈值、进程名单和恢复身份属于该项目，不作为通用默认。
+
+
+#### MX-08补充：匹配场点导出的坐标舍入与栅格拼图（2026-10-25）
+
+同一XYZ点表的两次FLD导出可能有浮点末位差异。即使坐标allclose通过，直接对另一份坐标轴searchsorted也会把点推入下一格，造成重复覆盖、NaN白线及错误差值图。对已验证逐行一一对应的数据，复用同一基准坐标索引；或采用明确容差的最近点映射并验双射。绘图前断言全部格点唯一、掩膜前完整有限；不能用平滑填洞掩盖映射错误。证据：[配对与绘图脚本](D:/ANSYS-MOTO/with_rotor_hall_20261025/analyze_v5_comparison.py)、[修正后结构场图](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5c_classic_20261025/field_comparison/below_1mm_comparison.png)。原始FLD及点统计未受此次拼图错误影响。
+
+#### MX-08补充：原生剖切后处理与保存场身份（2026-10-25）
+
+v261已保存Maxwell3D场，对NonModel显示副本切去90°，并在延伸到空气的两径向矩形上绘制Mag_B成功。复制对象会继承Display Wireframe，须对需要实心显示的副本关闭。此次绘图改变了临时asol_priv索引，导致将它纳入全部不变哈希的初始断言失败；不能据此宣称物理解改变，也不能仅忽略失败。随后改验aedt、主asol、current.ngmesh、实际fields.blo/hlo前后哈希一致，并以8点B导出精确读回（最大差0）确认保存场未变；临时显示编辑丢弃后重开原工程，零FEA。该发现仅覆盖本次索引变化，不能泛化为任何结果文件变化都安全。证据：[原生脚本](D:/ANSYS-MOTO/with_rotor_hall_20261025/export_v5c_3d_cutaway.py)、[身份与读回核验](D:/ANSYS-MOTO/with_rotor_hall_20261025/run_v5c_classic_20261025/post_3d_cutaway/manifest.json)、同目录attempt1_cache_hash_check.json。几何尺寸、磁材和色标属于本项目，不作为默认。

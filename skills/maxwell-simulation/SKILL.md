@@ -51,6 +51,7 @@ description: Run, resume, review, or improve Ansys Maxwell/AEDT magnetic finite-
 | 续算、网格复用、矩阵失败 | 4–5 | MX-03、MX-05、MX-06 |
 | k、短路电感、微小差值可信度 | 5 | MX-06、MX-07 |
 | 场图异常、单位、材料遮罩 | 6 | MX-08 |
+| 漏磁与实物不符、薄壁/胶层失真、饱和判断或Hall差分异常 | 按[磁场误差条件检查](references/field-error-checks.md)定位；只查被触发项 | MX-01、MX-08、MX-10 |
 | 相位动画、峰值相位、无损/有损媒体 | 6 | MX-08相位动画 |
 | 用户要求独立审查、审查后修订闭环 | 6–7 | MX-08、MX-09 |
 | 纯文字／材料假设措辞澄清（模型不变）、报告修订过慢或重复校验 | 7 | MX-09 |

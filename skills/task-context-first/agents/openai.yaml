@@ -1,0 +1,6 @@
+interface:
+  display_name: "先明确任务目标与场景"
+  short_description: "所有任务与交接先明确目标、场景和用途；信息缺失先查工程资料，仍无法确认再问用户"
+  default_prompt: "使用 $task-context-first，先从工程资料确认本次任务的目标、使用场景和用途，再处理仍需我确认的缺口。"
+policy:
+  allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 ---
 name: stm32-stlink-live-debug
-description: Use for STM32 motor-control firmware debugging through ST-LINK/SWD, especially resource-isolated mailbox control, live RAM readback, firmware-side motion or calibration state machines, capture export, and tests that must prove a safe stop. For non-motor projects, first assess whether the project's transport, timing, ownership, and safe-state model fit this workflow; never apply it automatically.
+description: Use for STM32 motor-control debugging through ST-LINK/SWD, including resource-isolated mailbox tests, RAM capture, fast-loop timing optimization, same-image algorithm benchmarks, dual-axis ADC/PWM timing, and electrical R/L identification with independent validation and safe-stop proof. For non-motor projects, first assess whether the transport, timing, ownership, and safe-state model fit; never apply it automatically.
 ---
 
 # STM32 Motor ST-LINK Live Debug
@@ -24,12 +24,39 @@ For a non-motor project, first read its local architecture and decide whether th
 
 Before touching hardware, read project-local memory and scripts:
 
-- `RULES/memory/MEMORY.md`
+- The project's actual current-context entry, for example `RULES/memory/MEMORY.md` or `Code_X/MEMORY.md`
 - `RULES/memory/*stlink*`, `RULES/memory/*debug*`, `RULES/memory/*station*`, `RULES/memory/*calib*`
 - `tools/*stlink*.ps1`, `tools/*stop*.ps1`, `tools/read_*state*.ps1`, `tools/run_*scan*.ps1`
 - The current `Debug/*.elf` and `.map` after any rebuild
 
 Do not use stale addresses, stale scripts, or stale assumptions from another project.
+
+## Root-Cause Analysis Before Another Fix
+
+- For each fault or proposed fix, rebuild the relevant causal chain from the actual requirement and physical constraints: raw samples and timestamps, scaling and wrap handling, calibration/estimation, control actions, protection trigger, and shutdown/recovery. Re-read the current source and call sites for that chain; do not assume a previous diagnosis or patch is correct. Keep the investigation scoped to the related logic.
+- Separate physical motion/current from sensor changes, numerical errors, and false protection trips. Matching an independent numerical replay proves consistency for those inputs, not their physical truth or the validity of the measurement model. Check sampling, estimation, control, and protection periods separately; a diagnostic speed spike alone does not establish mechanical acceleration.
+- Correct the mechanism producing the fault and reconsider overlapping workarounds instead of stacking new conditions on unexplained behavior. A larger threshold, filter, longer window, or delay is not by itself proof of a root-cause fix. If used as mitigation, state what remains unexplained and validate both normal-operation acceptance and the required fault detection/response. Preserve the original failure and use discriminating evidence to test competing causes.
+
+## Performance and Calibration Modes
+
+Before selecting another calibration run, identify whether the reference is commanded field/time or an independent paired angle. Use the reference-contract section of the SIN/COS guide below to decide what speed stability is actually required, and what existing captures can already distinguish. Do not turn a provisional screening threshold into a universal calibration prerequisite.
+
+Read only the reference needed for the current task:
+
+- For slow dual-motor operation, IRQ deadlines, algorithm selection, or reducing ADC/PWM overhead, read [motor-performance-batch-tests.md](references/motor-performance-batch-tests.md). It covers whole-IRQ and section timing, single-axis same-image shadow comparisons, semantic checks, staged optimization, and real-condition qualification.
+- For current-loop commissioning, measured overshoot, PI gain scaling, fixed-field probes or timer offload, read [current-loop-validation.md](references/current-loop-validation.md). It separates current tracking from angle/current-scale qualification and requires complete CPU/latency accounting.
+- For electrical R/L identification, a rotor that moves during measurement, copying parameters between matching motors, or checking identification accuracy, read [electrical-identification-validation.md](references/electrical-identification-validation.md). It covers execution ownership, waveform-based settling, multi-angle tests, independent holdout validation, and external LCR boundaries.
+- For SIN/COS or analog Hall calibration, loaded forward/reverse sweeps, current/temperature effects, or choosing a faster calibration speed, read [motor-sincos-calibration.md](references/motor-sincos-calibration.md). It covers angle-density bias, geometric fitting, identical-input comparisons, amplitude headroom, and fresh on-board feedback qualification.
+
+For calibration selection, robustness across the intended conditions is a prerequisite; rank unfiltered speed standard deviation only among candidates that pass. A periodic residual that does not reproduce across independent conditions is not, by itself, a calibration failure. Use the robustness and cross-condition error-attribution criteria in the SIN/COS reference; keep local numerical targets in project evidence.
+
+For speed-loop tuning, the user's priority is low-speed velocity stability first: allow necessary Iq modulation within protections; never prefer lower current at the cost of worse speed stability. At high speed, meet stability requirements before minimizing unnecessary current ripple. Keep this objective separate from acoustic-reference qualification; read the priority and measurement rules in [motor-sincos-calibration.md](references/motor-sincos-calibration.md).
+
+For a user-confirmed motor quietness reference, assess both speed STD and measured centered Iq RMS in the same qualified steady window. Report mean/total Iq RMS separately; use the SIN/COS reference for metric definitions and retain numerical acoustic thresholds in the project.
+
+When performance diagnosis is authorized, collect many useful measurements in one bounded target-side run. Keep candidates' state separate and their shadow outputs disconnected from PWM. A lower test frequency or one active motor can provide diagnostic headroom; success must still be established at the user's actual per-axis frequency, compiler settings, load, and control mode.
+
+Use measured cost and required control behavior to choose algorithms. Preserve a requested legacy implementation behind a selector; neither an official library name nor a faster average establishes numerical equivalence, startup safety, or a passing complete IRQ budget. Do not add high-rate instrumentation to unrelated tasks merely because this skill supports it.
 
 ## Preserve Other Debug Resources
 
@@ -148,6 +175,18 @@ After the test:
 - **High-frequency data requested**: buffer in firmware RAM; ST-LINK polling cannot observe 20 kHz control events directly.
 - **Stop field looks stale**: judge the physical state from handshake, owner, commands, references, voltage, enable, current, and speed together; do not infer continued drive from one cached enum.
 - **Power-off proposed for routine readback**: keep the target powered when safe visibility depends on it. Use physical cutoff only for unknown or unconfirmed-safe state.
+
+## Debug Halts and Sampling Continuity
+
+A debug halt may stop the CPU and its DWT cycle counter while hardware triggers, ADC conversions, and DMA continue. Firmware that replenishes injected queues or validates absolute frame timing can then latch a sampling fault on resume even though the main loop remains alive.
+
+- Reproduce the first fault with a bounded hardware breakpoint at the existing fault handler when appropriate, then capture the caller, trigger state, queue context, and DMA flags. Avoid adding high-rate ISR logging solely to catch the event.
+- Audit every timer feeding the sampling pipeline, including slower DMA acquisition. In a verified STM32G4 case, freezing only HRTIM left TIM6-driven DMA accumulating both half-transfer and transfer-complete flags; freezing both addressed that identified mismatch. Timer names and freeze bits are device/project-specific, not a universal recipe.
+- Set supported DBGMCU timer-freeze bits before enabling acquisition when halted-debug operation is intended. Establish the exact MCU behavior from its reference manual and existing LL definitions. Freezing a trigger timer does not imply an already-started ADC conversion or every downstream peripheral freezes atomically.
+- Distinguish a fresh reset/start passing from arbitrary mid-conversion or mid-ISR pause/resume passing. Repeated arbitrary halts still broke absolute frame continuity in the observed case after both timers were frozen. Preserve the protective stop and use a stopped-state reset or explicit acquisition restart; do not relax sync/time guards or automatically re-enable motor output to make the test pass.
+- Timer freezing is not a safe-stop mechanism for an energized motor bridge: hardware may hold an output level during a halt. Prove the project's safe state before intrusive debugging.
+
+Record failures as well as successful download/reset cycles. Do not claim that loading missing BOOT symbols fixed execution, that every “not running” symptom is caused by debug freeze, or that arbitrary halt/resume is supported without a passing test.
 
 ## Reporting Standard
 
