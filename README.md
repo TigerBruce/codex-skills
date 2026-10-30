@@ -28,7 +28,7 @@
 |---|---|
 | `frontend-readability-first` | 高密度调试界面、仪表板和参数面板的可读性 |
 | `feishu-engineering-doc-review` | 飞书中的工程文档审阅、修改和落盘验证 |
-| `readable-engineering-reports` | 工程报告、验证记录、证据链和技术插图 |
+| `readable-engineering-reports` | 所有回答的通用表达：结论优先、依据紧随、通俗解释；附工程报告与技术插图规则 |
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
 
 ### 仿真、工具与现用第三方技能

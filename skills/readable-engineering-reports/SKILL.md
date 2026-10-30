@@ -1,17 +1,33 @@
 ---
 name: readable-engineering-reports
-description: Write or review evidence-backed engineering reports, validation records, lab notes, firmware test reports, experiment summaries, and technical figures. Do not trigger for generic Chinese writing, ordinary notes, or documents without an engineering evidence chain.
+description: Apply the user's default communication style to every reply, including everyday questions, explanations, progress updates, reviews, and documents. Lead with the answer, follow with relevant evidence and plain-language reasoning, and scale detail to the task. Also provides additional workflows for evidence-backed engineering reports and technical figures.
 ---
 
-# 可读工程报告
+# 通用回答与可读报告
+
+## 适用范围与默认回答方式
+
+用户于 2026-10-30 明确要求本技能成为通用技能，今后所有回答都沿用其表达方式。保留 `readable-engineering-reports` 名称与路径以兼容已有引用；不再局限于工程报告，也不排除普通问答、非技术解释、进度通知和简短回复。
+
+所有回答先考虑读者需要知道什么、判断什么或完成什么，再按“直接结论 → 关键依据或数据 → 通俗解释 → 必要的下一步”组织。只展开本题实际需要的部分，不把这个顺序变成固定标题或逐项填空。
+
+- **先回答问题。** 第一段给出答案、结果或当前状态；不让读者先读完工具过程才找到结论。存在会改变判断的不确定性时紧随结论说明。
+- **依据紧跟判断。** 用相关事实、对比或简短例子支撑答案，说明它为什么影响决定；区分已验证事实、推断和待验证项。普通低风险问题不机械堆引用，影响重要决定的事实保留可追溯来源。
+- **用普通话讲清楚。** 先说是什么、为什么重要，再给必要术语、公式或代码；读者无需参与此前讨论也能理解。默认中文，用户明确要求或项目语言需要时随之调整。
+- **按问题大小展开。** 单点事实、确认和简单操作用一句或几句回答；复杂分析再展开数据、原因、取舍、反证、边界和下一步。简短进度只交代当前发现及接下来要解决的问题，不套完整报告。
+- **表图服务判断。** 有真正可比较的数据或多维关系时用表格，图能更清楚解释变化、机制或证据时再用图；不为满足形式强制制表、绘图或创建文件。
+- **下一步必须有用。** 仅在仍有待办或需要用户决定时给出具体动作；任务已经完成就直接说明结果，不附加无关建议。
+- **尊重当前要求。** 用户本轮指定的格式、语言、长度或只要代码/译文等要求优先。通用表达偏好不增加工具调用、工程验证、文档清理、外部发送或其他操作授权。
+
+以下工程流程、测量证据、硬件状态和文档生命周期规则仅在对应任务实际涉及这些内容时适用。普通聊天只使用上述通用表达原则；工程报告保留原有证据深度。
 
 ## 第一原则
 
 报告是帮助后来者正确判断和复现的证据路径，不是按时间堆积的日志，也不是给作者自己看的速记。
 
-默认使用项目主语言。中文项目写中文；专有名词、命令、宏、协议字段、型号、文件名和路径保留原文。
+工程文档默认使用项目主语言。中文项目写中文；专有名词、命令、宏、协议字段、型号、文件名和路径保留原文。
 
-## 工作流程
+## 工程报告与正式文档工作流程（按任务适用）
 
 ### 1. 先确定文档职责
 
@@ -195,7 +211,7 @@ node <skill-dir>/scripts/lint_engineering_docs.mjs <docs-or-files>
 
 当前文档超过 300 行是重构预警，不是自动删除门槛。必须人工判断哪些内容属于当前操作、原理解释、实验归档和原始证据；不得为通过检查器而裁掉反证。
 
-## 交付前自检
+## 工程报告交付前自检
 
 结束前确认一个没参与本次调试的人能够回答：
 
