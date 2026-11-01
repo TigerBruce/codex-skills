@@ -30,6 +30,7 @@
 | `feishu-engineering-doc-review` | 飞书中的工程文档审阅、修改和落盘验证 |
 | `readable-engineering-reports` | 所有回答的通用表达：结论优先、依据紧随、通俗解释；附工程报告与技术插图规则 |
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
+| `task-context-first` | 明确任务目标、约束、原始证据与验证方法 |
 
 ### 仿真、工具与现用第三方技能
 
@@ -37,6 +38,8 @@
 |---|---|
 | `maxwell-simulation` | Maxwell/AEDT 磁场仿真、数值审查和跨对话经验 |
 | `pcb-simulation` | SIwave、HFSS、Q2D/Q3D 和 PCB 建模、验收经验 |
+| `thermal-simulation` | Fluent、Icepak、Mechanical 热仿真的资源评估与结果复用 |
+| `review-agent` | 对指定代码变更进行只读缺陷审查 |
 | `codex-ssh-dispatch` | 两台 Windows 电脑之间的 SSH 任务派发 |
 | `guizang-product-video-skill` | 代码驱动的软件宣传片制作；保留原许可 |
 | `markitdown` | 文档转换与文本提取；保留原署名与许可 |
@@ -44,30 +47,15 @@
 | `obsidian-bases` | Obsidian Bases 文件 |
 | `obsidian-markdown` | Obsidian Markdown 文件 |
 
-## 仓库边界
+## 仓库边界与同步
 
-- 本仓库的 `skills/` 是以上 20 个本地技能的唯一维护位置。
-- 本机 `D:/CodexHome/skills` 是指向 `D:/AI-Skills/codex-skills/skills` 的目录链接，两条路径访问同一份文件。
-- 根据用户 2026-10-05 的集中更新要求，这 20 个技能通过上述全局入口发现；仅在任务匹配时读取正文。不要再把它们复制到项目安装目录。
-- `skills/.system` 保留 Codex 管理的系统技能，已通过 `.gitignore` 排除，不提交、不人工合并其版本。
-- 插件技能仍由插件管理器维护，不迁入个人技能目录。
-- 工作站恢复仓库只记录当前安装来源；已有导出、备份和交接快照是历史证据，不作为现行编辑入口。
-- 第三方本地技能集中保存的是当前采用版本，不能以文件时间判断上游最新版，也不覆盖其署名与许可。
-
-## Codex 实际调用入口
-
-```text
-D:/CodexHome/skills
-  -> D:/AI-Skills/codex-skills/skills
-     |-- maxwell-simulation/SKILL.md
-     |-- pcb-simulation/SKILL.md
-     |-- ...其余本地技能
-     `-- .system/                 Codex 管理，Git 忽略
-```
-
-本机 Codex 的 `skills/list` 已用于核查加载路径。更新本仓库文件即可更新加载入口；技能选择列表未刷新时，重启 Codex 后核对。Git 提交记录版本，推送后另一台电脑才能取得该提交；Git 本身不会自动更新其他电脑。
-
-其他机器需先克隆仓库，再连接它自己的 Codex 技能目录。实际加载路径随机器的 `CODEX_HOME`、用户目录和项目设置变化，不照抄本机的盘符。官方说明另支持用户的 `~/.agents/skills` 与项目 `.agents/skills`，并跟随技能目录链接：[Where Codex loads local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
+- 本仓库保存 23 个本地技能的版本历史；系统技能与插件缓存不在同步范围内，第三方署名、许可和配套资源保留。
+- 当前这台电脑（2026-11-01）的实际技能目录为 `C:/Users/Administrator/.codex/skills`，Git 工作副本为 `C:/Users/Administrator/Documents/ChatGPT/硬件/codex-skills-expert-update`。二者是独立目录，修改技能不会自动进入 Git。
+- 同步时比较实际目录与仓库内容，保留双方有效修改，检查后提交并推送；以远端分支提交号确认上传。仓库工作区干净不代表实际技能目录已经同步。
+- 本轮同步文件、来源字节 SHA-256 和基线提交见 [2026-11-01 同步清单](maintenance/skill-sync-20261101.json)。这次只归档已有技能与经验，没有重新执行或认证其中的仿真实验。
+- [早期目录来源记录](maintenance/local-skill-sources.json)保留 2026-10-05 另一套目录布局：`D:/CodexHome/skills` 链接到 `D:/AI-Skills/codex-skills/skills`。它是历史记录，不能用来判断当前电脑是否自动同步。
+- 经验中的本地工程路径和哈希保留为来源索引；原始工程与求解结果未随技能上传，其他电脑不保证能打开这些路径。未验证结论和失败记录保留原有边界。
+- Git 推送不会自动更新其他电脑的技能安装。其他电脑应先取得该提交，再按实际加载目录安装或合并；不要照抄历史盘符。
 
 ## 项目级使用
 

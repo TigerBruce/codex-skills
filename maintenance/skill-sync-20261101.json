@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-01T12:41:23.606Z",
+  "timezone": "Asia/Singapore",
+  "source_directory": "C:/Users/Administrator/.codex/skills",
+  "repository": "https://github.com/TigerBruce/codex-skills",
+  "branch": "main",
+  "base_commit": "9bf457239eb4c4963baa5e319c91b16c93bb4502",
+  "scope": "Snapshot existing installed local skills and experience; no simulation or scientific revalidation; source installation untouched.",
+  "system_and_plugin_skills_excluded": true,
+  "files": [
+    {
+      "source_relative_path": "maxwell-simulation/references/operations.md",
+      "repository_path": "skills/maxwell-simulation/references/operations.md",
+      "source_sha256": "a86e22267aa48af05f5f7450c17732035c1f65660efc9786ffd256fafd5df548",
+      "source_bytes": 24082
+    },
+    {
+      "source_relative_path": "maxwell-simulation/SKILL.md",
+      "repository_path": "skills/maxwell-simulation/SKILL.md",
+      "source_sha256": "68b3265fa6ebbe4909992ef7431ba0fc689857e7d347afd8be10052e8943d8aa",
+      "source_bytes": 8923
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/evidence-and-maintenance.md",
+      "repository_path": "skills/pcb-simulation/references/evidence-and-maintenance.md",
+      "source_sha256": "f5d68cb705ba1a7825bfa096dfe46282c9ce3c65c6587866f7c2b8840f82f3e1",
+      "source_bytes": 6454
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/frontend-local-audit.md",
+      "repository_path": "skills/pcb-simulation/references/frontend-local-audit.md",
+      "source_sha256": "3b0b2eab67bdde4547341c028f9ee004848fbedeff5754dcb43726a3352ae3b5",
+      "source_bytes": 10413
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/hfss-automation-and-performance.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-automation-and-performance.md",
+      "source_sha256": "3626ba9b30b8dcf99a70e875aa9d227c221eb4793c5c64108e17f7ea6496870e",
+      "source_bytes": 23291
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/hfss-experience-log.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-experience-log.md",
+      "source_sha256": "ca0aaa25db9d26ec38a7d799ff10d691853812e045939f4fa0f4d259ee1d38d5",
+      "source_bytes": 27086
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+      "source_sha256": "50bd0affddd66da15c43525b060f78b593254e333f2a62b4f14813c2d1f42502",
+      "source_bytes": 8449
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/local-matching-coupon-lessons.md",
+      "repository_path": "skills/pcb-simulation/references/local-matching-coupon-lessons.md",
+      "source_sha256": "cdaf89067b3dec441bc93e615a4ecffed3a2080af91e1e00e5358eb2be784d32",
+      "source_bytes": 14569
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/lumped-port-contact-validation.md",
+      "repository_path": "skills/pcb-simulation/references/lumped-port-contact-validation.md",
+      "source_sha256": "30de46762f1be7ab39ee2cf6aa0e907e8e7c915a5f8c416960ea9dc19bea5cbd",
+      "source_bytes": 6421
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/model-and-solver.md",
+      "repository_path": "skills/pcb-simulation/references/model-and-solver.md",
+      "source_sha256": "c3ed816ef437d77620746437c29f85a004bb7fb7fa7f9fb6784908e5921e6011",
+      "source_bytes": 21398
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/native-surface-mesh-export.md",
+      "repository_path": "skills/pcb-simulation/references/native-surface-mesh-export.md",
+      "source_sha256": "3c0430a97e1d66b84b906b3a7127bdac84a4faaa5e5ef7e23b61938a0f3a320b",
+      "source_bytes": 3655
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/odb-import-and-export.md",
+      "repository_path": "skills/pcb-simulation/references/odb-import-and-export.md",
+      "source_sha256": "d01fec98becd87491381148d7052f41cc7647192b1ee9db65a373f3e181295f3",
+      "source_bytes": 17307
+    },
+    {
+      "source_relative_path": "pcb-simulation/references/rf-antenna-validation.md",
+      "repository_path": "skills/pcb-simulation/references/rf-antenna-validation.md",
+      "source_sha256": "3ca564205a4f4afb466842191e55a2b782fcd2074f9cad02cddfdc709caa0722",
+      "source_bytes": 26879
+    },
+    {
+      "source_relative_path": "pcb-simulation/SKILL.md",
+      "repository_path": "skills/pcb-simulation/SKILL.md",
+      "source_sha256": "20bd3d9542d9d0e121e8e32c15ff02f17d0c906799c50ca9ead5062aa251032c",
+      "source_bytes": 15765
+    },
+    {
+      "source_relative_path": "readable-engineering-reports/SKILL.md",
+      "repository_path": "skills/readable-engineering-reports/SKILL.md",
+      "source_sha256": "490e7b7eb5cdb5c6f25fd31d2b0dbc4a86b73cf867ccf5ab69f5508620876812",
+      "source_bytes": 17669
+    },
+    {
+      "source_relative_path": "review-agent/agents/openai.yaml",
+      "repository_path": "skills/review-agent/agents/openai.yaml",
+      "source_sha256": "579774dde24f21ee57d5cb63f69c2fce0da04b81538c636a0e0dd37dc836c811",
+      "source_bytes": 258
+    },
+    {
+      "source_relative_path": "review-agent/SKILL.md",
+      "repository_path": "skills/review-agent/SKILL.md",
+      "source_sha256": "bb46315f6bc4b7051c05f807d19b1689b20418ac6c42590406d805c10fa2fd1a",
+      "source_bytes": 2718
+    },
+    {
+      "source_relative_path": "thermal-simulation/SKILL.md",
+      "repository_path": "skills/thermal-simulation/SKILL.md",
+      "source_sha256": "5038e0df8c05abbfef17a7a943901a095f668544f772fb03ddb326bf733be30b",
+      "source_bytes": 7812
+    }
+  ],
+  "hash_note": "Source hashes bind original bytes. Git may normalize CRLF to LF; compare normalized text when verifying Git objects."
+}
