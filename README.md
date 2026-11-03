@@ -32,6 +32,14 @@
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
 | `task-context-first` | 明确任务目标、约束、原始证据与验证方法 |
 
+### 结构设计
+
+| 技能 | 用途 |
+|---|---|
+| [`creo-flow-thermal`](skills/结构设计/creo-flow-thermal) | Creo Flow Analysis 流动与散热仿真、重算、排障及案例经验 |
+
+安装路径：`skills/结构设计/creo-flow-thermal`。案例中的原工作区资料路径仅供追溯，原始项目与求解文件未随技能上传。
+
 ### 仿真、工具与现用第三方技能
 
 | 技能 | 用途 |
@@ -49,7 +57,7 @@
 
 ## 仓库边界与同步
 
-- 本仓库保存 23 个本地技能的版本历史；系统技能与插件缓存不在同步范围内，第三方署名、许可和配套资源保留。
+- 本仓库保存 24 个本地技能的版本历史；系统技能与插件缓存不在同步范围内，第三方署名、许可和配套资源保留。
 - 当前这台电脑（2026-11-01）的实际技能目录为 `C:/Users/Administrator/.codex/skills`，Git 工作副本为 `C:/Users/Administrator/Documents/ChatGPT/硬件/codex-skills-expert-update`。二者是独立目录，修改技能不会自动进入 Git。
 - 同步时比较实际目录与仓库内容，保留双方有效修改，检查后提交并推送；以远端分支提交号确认上传。仓库工作区干净不代表实际技能目录已经同步。
 - 本轮同步文件、来源字节 SHA-256 和基线提交见 [2026-11-01 同步清单](maintenance/skill-sync-20261101.json)。这次只归档已有技能与经验，没有重新执行或认证其中的仿真实验。
