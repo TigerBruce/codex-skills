@@ -25,6 +25,8 @@
 - `SaveRadFields` 对应仅保存辐射场的选项，不等于额外保存完整近场。需要体域/近场/损耗检查时明确完整场保存，并在原生Sweep对话框及之后获准求解的实际结果中验收；不把两个保存标志都设True就称“所有场均已保存”。
 - 加密工程中，OO、原始 `GetDataModel(-1,1,1)` 和经典 `GetProperties/GetPropertyValue('HfssTab', 'AnalysisSetup:<setup>:<sweep>', ...)` 可能都只暴露首尾频率。普通PyAEDT配置导出仍依赖同一个空props，不能解决隐藏字段。可将少量关键点明确拆成同一setup下的单频sweep并逐点读回；多段Sweep可用原生Edit Frequency Sweep的Preview核对。隐藏的高级收敛/保存/全局网格选项列为人工或后续实际日志待验，不伪造“完整读回”。官方手册里的Layout Editor `GetSetupData` 不得误套到原生HFSS。
 
+新模型首次/变更后的初网格、成功模型方法一致性核查及长时间无进展，先执行[成本预检与停滞诊断](hfss-meshing-cost-and-stall.md)。此检查先于昂贵求解；已有授权不因本引用重复送审。
+
 ## 性能对照必须能归因
 
 1. 冻结几何/材料/端口/激励/频点/收敛条件、网格全配置、软件版本与输入身份。检查 profile 实际 mesher、fallback、Flex、矩阵求解、混合精度和实际线程；请求值、机器总核数、许可证分配数不等于实际执行数。

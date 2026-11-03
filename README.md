@@ -53,6 +53,7 @@
 - 当前这台电脑（2026-11-01）的实际技能目录为 `C:/Users/Administrator/.codex/skills`，Git 工作副本为 `C:/Users/Administrator/Documents/ChatGPT/硬件/codex-skills-expert-update`。二者是独立目录，修改技能不会自动进入 Git。
 - 同步时比较实际目录与仓库内容，保留双方有效修改，检查后提交并推送；以远端分支提交号确认上传。仓库工作区干净不代表实际技能目录已经同步。
 - 本轮同步文件、来源字节 SHA-256 和基线提交见 [2026-11-01 同步清单](maintenance/skill-sync-20261101.json)。这次只归档已有技能与经验，没有重新执行或认证其中的仿真实验。
+- 最新 PCB 仿真技能增量见 [2026-11-03 同步清单](maintenance/skill-sync-20261103-pcb-simulation.json)，包含专家整理后的规则、预检脚本及回归测试；没有重新启动仿真。
 - [早期目录来源记录](maintenance/local-skill-sources.json)保留 2026-10-05 另一套目录布局：`D:/CodexHome/skills` 链接到 `D:/AI-Skills/codex-skills/skills`。它是历史记录，不能用来判断当前电脑是否自动同步。
 - 经验中的本地工程路径和哈希保留为来源索引；原始工程与求解结果未随技能上传，其他电脑不保证能打开这些路径。未验证结论和失败记录保留原有边界。
 - Git 推送不会自动更新其他电脑的技能安装。其他电脑应先取得该提交，再按实际加载目录安装或合并；不要照抄历史盘符。

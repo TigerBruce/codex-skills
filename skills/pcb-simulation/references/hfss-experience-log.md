@@ -43,36 +43,17 @@
 
 R6 原生流程 14,227 s；Flex 已选网格+场作业 3,128+3,884=7,012 s，是记录到的工作流差异。实心铜主 Mesh 2,220→2,014 s，但整网格作业还混有验证缓存差异；计入失败的 API 网格成本约 4,665.6 s，高于对照约 4,385.9 s。不要把更短成功路径当总成本下降；这些值不是新电脑/工程的预算保证。
 
+**更正（2026-11-03，用户要求）：十六边默认不在"未吸收"之列。它是用户 2026-10-05 的明确规则，已写入 SKILL.md 第 1 节 U1，并由预检脚本 C1 检查，必须执行。漏掉这条规则，导致 2026-11-03 官方板仍用了 32 边。下一句中的"十六边默认"作废。**
+
 未吸收为通则：六边/十六边默认、删除“远处”过孔、实心铜替代真实孔工艺、历史审批/资源偏好、旧快照整份覆盖当前 SKILL、当前板的最佳匹配料号，以及没有同条件 RF/实测证明的精度结论。
 
 ## 每次复盘的四问：本次回答
 
-1. **专家补做什么：** 本次补查 getter/setter 的反例、成本归因、参考面修正及导出独立算术。后续依具体工程补齐同条件收敛/边界/端口敏感性、真实材料与器件损耗、全带效率及不确定性预算；本轮没有替这些实验签通过。
-2. **从哪些最原始配置开始：** 本次从保留的 setter 前后配置、原生日志/导出、CSV、Touchstone、原始脚本与哈希清单开始；整理报告只作索引。完整工程复审还缺原 PCB/钻孔/订单叠构/装配 BOM、原厂模型、AEDT 实际端口/边界/网格与实测原件。
-3. **具体方法工具：** 本次使用 Python 标准库 hashlib/json/csv/cmath/math 做身份、文件头和代数复核；未来按任务用原生 AEDT/PyAEDT/PyEDB 读回、HFSS–Circuit 多端口联合优化、独立 S 参数计算、校准 VNA 与 OTA。新求解需遵守当前版本授权，不因经验提炼启动。
-4. **独立证据是什么：** 本次归档清单一致性、原生 CSV/Touchstone 交叉核对及解析几何计算各自支持有限结论。它们不独立于原求解的物理模型；真实匹配/效率仍需同板同装配 VNA+OTA、数值敏感性、适当的异方法或原厂基准和不确定性记录，不能靠助手意见或软件品牌。
+已移至 [案例档案](archive/case-records.md)。
 
 ## 原始证据索引
 
-路径失效时按文件名/哈希定位用户归档；找不到则标无法追溯。下列哈希绑定原文件，不把阅读副本的路径改写视为原始字节。
-
-- [0592_SC_Native_S11_2450.csv](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0592_SC_Native_S11_2450.csv>): SHA-256 `e868c7801f2ce52c6fc121af8ca4613ec18e5309fd44053c2cdd2db2eb081083`。
-- [0593_SC_Native_Antenna_2450.csv](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0593_SC_Native_Antenna_2450.csv>): SHA-256 `52dc831e6748a0f5ece0c6b7a8d4b0e31ce01fd154f70e55977b8d58a8e9340a`。
-- [0629_results.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0629_results.json>): SHA-256 `11976a4191c6cdf1da887c138fb408236fdb024fc22dd10e3bfdc00b4b57cf45`。
-- [0667_surface_api_timing.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0667_surface_api_timing.json>): SHA-256 `0c14af69aea7f6b8ea9b25ccb69be1cd642402ce825b157b58c9f45edee4f3ca`。
-- [0681_native_S11_2450MHz.s1p](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0681_native_S11_2450MHz.s1p>): SHA-256 `654110b2bb5a013e55daf7575c8a8037be46e6a3a959bcf22f3120e3122c422a`。
-- [0685_native-surface-mesh-export_skill_snapshot.md](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0685_native-surface-mesh-export_skill_snapshot.md>): SHA-256 `502ee69f305e16ec3cb7a326efbc8aedb1cfde2b0e7bf99d2458ee3a53a55743`。
-- [0705_group_trial8.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0705_group_trial8.json>): SHA-256 `1a7e5deda26ff4277fdc670e6fe561e25ff0d8d10c67419fb91e5171387a3932`。
-- [0713_completed_rf_verification.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0713_completed_rf_verification.json>): SHA-256 `5b6b405ffa16e4d382468d647684500c8f8a89dafe600517ef1f9c675c387317`。
-- [0714_completed_mesh_comparison.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0714_completed_mesh_comparison.json>): SHA-256 `613c6deea548e640ff89444ec4ee1749e6565fc12080d9aba866f2be8d05a5c6`。
-- [0741_accounted_task_costs.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/02_实心铜对照与表面网格/0741_accounted_task_costs.json>): SHA-256 `bd714443cc141569c8a5242dec460de2e1737e7f6fa2cb2ad8ddcef004133111`。
-- [0895_selected_flex_total_timing.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/0895_selected_flex_total_timing.json>): SHA-256 `023e00b6dfa22a865c283af5743d59013e9ebe1de70dc60a80f4105e3e58acbb`。
-- [0905_field_vs_frozen_baseline.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/0905_field_vs_frozen_baseline.json>): SHA-256 `422578db496ae4c7c12e8156aac6012a65efc06169f8abdb4d1ce1be627f89b6`。
-- [0920_芯片匹配与VNA验证说明.md](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/03_R6基线与官方匹配/0920_芯片匹配与VNA验证说明.md>): SHA-256 `3896f8cb9b843b0e4a56f2462f54c3651abde88c7ff61511ceb854419b636182`。
-- [0937_quick6_results.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/03_R6基线与官方匹配/0937_quick6_results.json>): SHA-256 `128100abdc966c7f93d5c2f19271479b80ad664194ad282ec8b356a6654b8335`。
-- [1493_skill_网格读取与setter复验建议.md](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1493_skill_网格读取与setter复验建议.md>): SHA-256 `0fbc7f6c8f4c8375c15c0f98c0447104ff489b617f1adea8cdea876590e4008b`。
-- [1501_minimal_native_setter_probe.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1501_minimal_native_setter_probe.json>): SHA-256 `0f63d68833d3f370b293b32cdc3f76dc533e2d03ef99bf5d1b2a7cba191bf0af`。
-- [1524_audit_r2_factory_reader_failure.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1524_audit_r2_factory_reader_failure.json>): SHA-256 `cdc97ae83743a1e7bdf50136459059bf810ea9e6189f1e44b3d943c2ea9a1ca1`。
+已移至 [案例档案](archive/case-records.md)。
 
 ## 同网格求解器对照案例
 

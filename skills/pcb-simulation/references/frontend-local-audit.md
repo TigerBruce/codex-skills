@@ -42,7 +42,7 @@
 
 ## 本次证据边界
 
-2026-10-31 前级案例已完成坐标/接触审计、实际原生预览、保存重开、历史压缩不变量检查及网络消元代数对照。写入本条时初始网格仍在运行；端口/RLC 等效、裁切敏感性和 A/B 性能尚未得到场解验证，不能从本经验条目推定通过。项目记录见 E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/F1_NOTES.md、F1_AUDIT.md、history_compaction.json、post_compaction_boundaries.json、network_implementation_check.json；扩大裁切证据位于相邻 NRF54_FRONTEND_LOCAL_EXPANDED_R1。
+已移至 [案例档案](archive/case-records.md)。
 
 ## 2026-10-31 后续实证：RLC 单位与端口失效分支
 

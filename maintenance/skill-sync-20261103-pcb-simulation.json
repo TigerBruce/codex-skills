@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-03T04:36:27.965Z",
+  "timezone": "Asia/Singapore",
+  "source_directory": "C:/Users/Administrator/.codex/skills/pcb-simulation",
+  "repository": "https://github.com/TigerBruce/codex-skills",
+  "branch": "main",
+  "base_commit": "a492f0ef9583013aefd3958b5db9ea4aed6a3862",
+  "scope": "Upload the latest pcb-simulation skill, scripts, tests and references. Installed skill and simulation projects are untouched. No simulations run or conclusions recertified.",
+  "changed_files": [
+    "references/archive/case-records.md",
+    "references/frontend-local-audit.md",
+    "references/hfss-automation-and-performance.md",
+    "references/hfss-experience-log.md",
+    "references/hfss-meshing-cost-and-stall.md",
+    "references/hfss-preflight-and-warning-gates.md",
+    "references/lumped-port-contact-validation.md",
+    "references/model-and-solver.md",
+    "scripts/aedt_preflight_audit.py",
+    "scripts/tests/test_preflight.py",
+    "SKILL.md"
+  ],
+  "target_only_files_preserved": [],
+  "files": [
+    {
+      "source_relative_path": "agents/openai.yaml",
+      "repository_path": "skills/pcb-simulation/agents/openai.yaml",
+      "source_sha256": "dc9bfda2d697c08e9b1b9d1292fa8a2e32ca83037e899e8e8feed902f7b5af72",
+      "source_bytes": 169,
+      "repository_working_copy_sha256": "753abbb21684bbc45089f31791c589bf8bd8139413530f410e5e270435cc85e1"
+    },
+    {
+      "source_relative_path": "references/archive/case-records.md",
+      "repository_path": "skills/pcb-simulation/references/archive/case-records.md",
+      "source_sha256": "0fb36f24cbfc2ebcbe6652042169cc6a8538f9418e5f01d9657c257ed37083b2",
+      "source_bytes": 13201,
+      "repository_working_copy_sha256": "8bf8fc7de402cdf23c27d39f2cbb8fa14334ff61ddd5bff623165b6a5c845a65"
+    },
+    {
+      "source_relative_path": "references/dc-and-thermal.md",
+      "repository_path": "skills/pcb-simulation/references/dc-and-thermal.md",
+      "source_sha256": "b5aab900ec072347e91d90b69b820165ad13c34ec3cdad9898264580af557e97",
+      "source_bytes": 2155,
+      "repository_working_copy_sha256": "b5aab900ec072347e91d90b69b820165ad13c34ec3cdad9898264580af557e97"
+    },
+    {
+      "source_relative_path": "references/evidence-and-maintenance.md",
+      "repository_path": "skills/pcb-simulation/references/evidence-and-maintenance.md",
+      "source_sha256": "f5d68cb705ba1a7825bfa096dfe46282c9ce3c65c6587866f7c2b8840f82f3e1",
+      "source_bytes": 6454,
+      "repository_working_copy_sha256": "f5d68cb705ba1a7825bfa096dfe46282c9ce3c65c6587866f7c2b8840f82f3e1"
+    },
+    {
+      "source_relative_path": "references/fields-and-rf.md",
+      "repository_path": "skills/pcb-simulation/references/fields-and-rf.md",
+      "source_sha256": "df963f7c279d32711c39e7a9b9a0ac41a2ab379801d46d9db109839c70756597",
+      "source_bytes": 2941,
+      "repository_working_copy_sha256": "df963f7c279d32711c39e7a9b9a0ac41a2ab379801d46d9db109839c70756597"
+    },
+    {
+      "source_relative_path": "references/frontend-local-audit.md",
+      "repository_path": "skills/pcb-simulation/references/frontend-local-audit.md",
+      "source_sha256": "5e038a072f664f4f87edae961b2c1c3bacb422fd2c80d7523c6dc3656b20fad5",
+      "source_bytes": 9974,
+      "repository_working_copy_sha256": "5e038a072f664f4f87edae961b2c1c3bacb422fd2c80d7523c6dc3656b20fad5"
+    },
+    {
+      "source_relative_path": "references/hfss-automation-and-performance.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-automation-and-performance.md",
+      "source_sha256": "c30dab68f7a9296a5fccfa2a326ed399157a83294108710c0f7d106fe37944d7",
+      "source_bytes": 23535,
+      "repository_working_copy_sha256": "c30dab68f7a9296a5fccfa2a326ed399157a83294108710c0f7d106fe37944d7"
+    },
+    {
+      "source_relative_path": "references/hfss-experience-log.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-experience-log.md",
+      "source_sha256": "9c669e467ffb746a9349adc1c1c07920d13900797a9f631eb6d6e836c7d24415",
+      "source_bytes": 21494,
+      "repository_working_copy_sha256": "9c669e467ffb746a9349adc1c1c07920d13900797a9f631eb6d6e836c7d24415"
+    },
+    {
+      "source_relative_path": "references/hfss-meshing-cost-and-stall.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-meshing-cost-and-stall.md",
+      "source_sha256": "529621f735df9a64635e9f7dbc672c9f8126464b3fd55da0e6b890e78e17734e",
+      "source_bytes": 14399,
+      "repository_working_copy_sha256": "80f1708e29853d42516aaaa7595407cbc0c3cda9d7038515e25976923f1376b4"
+    },
+    {
+      "source_relative_path": "references/hfss-preflight-and-warning-gates.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+      "source_sha256": "17a3817ef84d97b92fb5f48204b91e022a8de3e3b378288a14644c2a1d9abd8a",
+      "source_bytes": 7997,
+      "repository_working_copy_sha256": "a85c3fd7abf458879e9ccd256cee0cb1804b9ff4cc108be581575f7e5da437e9"
+    },
+    {
+      "source_relative_path": "references/jlc-manufacturing-versioning.md",
+      "repository_path": "skills/pcb-simulation/references/jlc-manufacturing-versioning.md",
+      "source_sha256": "35beb8e685fcbde45cce4f21f8cd16cabf9208e6231f012e01ec520800245f20",
+      "source_bytes": 5838,
+      "repository_working_copy_sha256": "e42aabd5dcc8dc2d41ce05a5830819987c0efdf0877c90e3326dd71907eda109"
+    },
+    {
+      "source_relative_path": "references/local-matching-coupon-lessons.md",
+      "repository_path": "skills/pcb-simulation/references/local-matching-coupon-lessons.md",
+      "source_sha256": "cdaf89067b3dec441bc93e615a4ecffed3a2080af91e1e00e5358eb2be784d32",
+      "source_bytes": 14569,
+      "repository_working_copy_sha256": "cdaf89067b3dec441bc93e615a4ecffed3a2080af91e1e00e5358eb2be784d32"
+    },
+    {
+      "source_relative_path": "references/lumped-port-contact-validation.md",
+      "repository_path": "skills/pcb-simulation/references/lumped-port-contact-validation.md",
+      "source_sha256": "4235b1c5d9b8b6bd3d14658468d0c5c0d8fc235bed341dfca99567ecdccdec73",
+      "source_bytes": 5664,
+      "repository_working_copy_sha256": "0f4d0ba8b5fb39f78dd697ea6412dd0e5e0d178e1b6cb0075dd9da86f38f0c89"
+    },
+    {
+      "source_relative_path": "references/manufacturer-snapshots/jlc/2026-10-05/jlch061211y2-2116a.observed.json",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/jlch061211y2-2116a.observed.json",
+      "source_sha256": "54e79e7831a69a01f62bdbbe8e99dc4b853845436efcd0714fdb7a7904abd6d7",
+      "source_bytes": 3162,
+      "repository_working_copy_sha256": "54e79e7831a69a01f62bdbbe8e99dc4b853845436efcd0714fdb7a7904abd6d7"
+    },
+    {
+      "source_relative_path": "references/manufacturer-snapshots/jlc/2026-10-05/manifest.json",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/manifest.json",
+      "source_sha256": "ea80451cbc55ae57301327af1f7e8591087a6fe8124f7cc57ddcaf23fd97bde3",
+      "source_bytes": 3453,
+      "repository_working_copy_sha256": "ea80451cbc55ae57301327af1f7e8591087a6fe8124f7cc57ddcaf23fd97bde3"
+    },
+    {
+      "source_relative_path": "references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+      "source_sha256": "2a0dda6f842fb29cb9680cd28d2a21e3dc745d57d39dba6bf7c446c9dcccd930",
+      "source_bytes": 158765,
+      "repository_working_copy_sha256": "1644af4cb2f0cbfb72581bf3aee46db164f20ebb5d83ab6a06ee22f40a9c57a2"
+    },
+    {
+      "source_relative_path": "references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+      "source_sha256": "50ffbd25bfec2c66238556a426711299069764b5c28dd469a5094a8e9713441b",
+      "source_bytes": 117915,
+      "repository_working_copy_sha256": "3bbb8aa0f739a8f207b949b713a76b79225c7a0364575ac0d57efe66fc642b77"
+    },
+    {
+      "source_relative_path": "references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+      "source_sha256": "31ab70c77239d47fa07d4cbe358f50ae147aa6487762696593ac3ee54d0d8d71",
+      "source_bytes": 179644,
+      "repository_working_copy_sha256": "b0f581a566f5ba52a5f2ee51774a15260705887172fa9218da3bf855ee1845fc"
+    },
+    {
+      "source_relative_path": "references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+      "repository_path": "skills/pcb-simulation/references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+      "source_sha256": "587fbafc2b52164a3798c4097843b46cbd9747dcd9ba7616941ecccae0152bbf",
+      "source_bytes": 2478,
+      "repository_working_copy_sha256": "b7cc9ec89eabd5384a22cd1eee6f2622d4dedc248a8e9f1da611c8e12a187c42"
+    },
+    {
+      "source_relative_path": "references/model-and-solver.md",
+      "repository_path": "skills/pcb-simulation/references/model-and-solver.md",
+      "source_sha256": "c249f025d6cdf59309bd84264aca0faf26452a82fdf2bc447c85862339606d02",
+      "source_bytes": 22423,
+      "repository_working_copy_sha256": "c249f025d6cdf59309bd84264aca0faf26452a82fdf2bc447c85862339606d02"
+    },
+    {
+      "source_relative_path": "references/native-surface-mesh-export.md",
+      "repository_path": "skills/pcb-simulation/references/native-surface-mesh-export.md",
+      "source_sha256": "3c0430a97e1d66b84b906b3a7127bdac84a4faaa5e5ef7e23b61938a0f3a320b",
+      "source_bytes": 3655,
+      "repository_working_copy_sha256": "3c0430a97e1d66b84b906b3a7127bdac84a4faaa5e5ef7e23b61938a0f3a320b"
+    },
+    {
+      "source_relative_path": "references/odb-import-and-export.md",
+      "repository_path": "skills/pcb-simulation/references/odb-import-and-export.md",
+      "source_sha256": "d01fec98becd87491381148d7052f41cc7647192b1ee9db65a373f3e181295f3",
+      "source_bytes": 17307,
+      "repository_working_copy_sha256": "d01fec98becd87491381148d7052f41cc7647192b1ee9db65a373f3e181295f3"
+    },
+    {
+      "source_relative_path": "references/official-rf-models.md",
+      "repository_path": "skills/pcb-simulation/references/official-rf-models.md",
+      "source_sha256": "67994b85549210a80579429ac2652779a4547d6dcb26253aed0d7e3fbdb683e5",
+      "source_bytes": 3649,
+      "repository_working_copy_sha256": "67994b85549210a80579429ac2652779a4547d6dcb26253aed0d7e3fbdb683e5"
+    },
+    {
+      "source_relative_path": "references/rf-antenna-validation.md",
+      "repository_path": "skills/pcb-simulation/references/rf-antenna-validation.md",
+      "source_sha256": "3ca564205a4f4afb466842191e55a2b782fcd2074f9cad02cddfdc709caa0722",
+      "source_bytes": 26879,
+      "repository_working_copy_sha256": "3ca564205a4f4afb466842191e55a2b782fcd2074f9cad02cddfdc709caa0722"
+    },
+    {
+      "source_relative_path": "references/signal-analysis.md",
+      "repository_path": "skills/pcb-simulation/references/signal-analysis.md",
+      "source_sha256": "24f6ea62be638fcdd99a9803e18daa1c89a303640b47350e50b2dc043eaf481b",
+      "source_bytes": 3515,
+      "repository_working_copy_sha256": "24f6ea62be638fcdd99a9803e18daa1c89a303640b47350e50b2dc043eaf481b"
+    },
+    {
+      "source_relative_path": "scripts/aedt_preflight_audit.py",
+      "repository_path": "skills/pcb-simulation/scripts/aedt_preflight_audit.py",
+      "source_sha256": "17f23518d78bc37daff220023ab8e61a524256ce27ea5d622b9b1524b441c64e",
+      "source_bytes": 21373,
+      "repository_working_copy_sha256": "17f23518d78bc37daff220023ab8e61a524256ce27ea5d622b9b1524b441c64e"
+    },
+    {
+      "source_relative_path": "scripts/tests/test_preflight.py",
+      "repository_path": "skills/pcb-simulation/scripts/tests/test_preflight.py",
+      "source_sha256": "1dcd10817121bf8366b53cad2378ba924710534bb9661503ed4ecb89b40841cc",
+      "source_bytes": 13358,
+      "repository_working_copy_sha256": "1dcd10817121bf8366b53cad2378ba924710534bb9661503ed4ecb89b40841cc"
+    },
+    {
+      "source_relative_path": "SKILL.md",
+      "repository_path": "skills/pcb-simulation/SKILL.md",
+      "source_sha256": "41187cd5ab0aa0a6b71ebab39edd2978a4e6bd95374085421c41527cc7f2bde3",
+      "source_bytes": 12127,
+      "repository_working_copy_sha256": "41187cd5ab0aa0a6b71ebab39edd2978a4e6bd95374085421c41527cc7f2bde3"
+    }
+  ],
+  "hash_note": "Source hashes use exact installed-file bytes. Git applies the existing text/eol attributes.",
+  "repository_only_normalization": {
+    "files": [
+      "references/hfss-preflight-and-warning-gates.md",
+      "references/lumped-port-contact-validation.md",
+      "references/archive/case-records.md",
+      "references/hfss-meshing-cost-and-stall.md"
+    ],
+    "change": "Remove excess blank lines at EOF; installed source untouched."
+  },
+  "validation": {
+    "preflight_regression_tests": {
+      "total": 43,
+      "failed": 0,
+      "skipped": 0,
+      "field_solver_started": false
+    },
+    "relative_links_checked": 81,
+    "broken_relative_links": [],
+    "installed_source_unchanged": true
+  }
+}
