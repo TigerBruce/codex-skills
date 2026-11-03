@@ -2,6 +2,12 @@
 
 适用于真实电机的模拟 Hall/SIN/COS 校准及 ST-LINK 验证。具体电流、温度、极对数、采样率、行程和验收阈值来自当前项目与用户最新要求；下文现场数字是案例，不是跨项目默认值。
 
+## User tuning priorities (moved from SKILL.md, 2026-11-03)
+
+- Calibration selection: robustness across the intended conditions is a prerequisite; rank unfiltered speed standard deviation only among candidates that pass. A periodic residual that does not reproduce across independent conditions is not, by itself, a calibration failure. Keep local numerical targets in project evidence.
+- Speed-loop tuning: low-speed velocity stability first; allow necessary Iq modulation within protections; never prefer lower current at the cost of worse speed stability. At high speed, meet stability requirements before minimizing unnecessary current ripple. Keep this separate from acoustic-reference qualification.
+- User-confirmed quietness reference: assess both speed STD and measured centered Iq RMS in the same qualified steady window. Report mean/total Iq RMS separately; keep numerical acoustic thresholds in the project.
+
 ## 先确定参考基准，不把匀速设成所有校准的前提
 
 先区分本轮在判断实际转速平稳性，还是传感器相对角度误差。以时间/命令场角作为真实转角代理，或以等时间采样密度学习补偿时，实际非匀速会污染校准；整圈平均转速跟随不能证明该假设成立。只有独立、时间配对且机械传动关系可信的角度参考，才允许直接比较 Hall 角度与参考角度；这条路径不要求瞬时匀速，但仍须检查覆盖、时间偏差、动态延迟、间隙与参考本身的不确定性。未达到稳速筛选线的数据不自动作废，按其能回答的问题使用。

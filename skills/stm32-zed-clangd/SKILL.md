@@ -29,22 +29,22 @@ powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.codex\skills\stm32-z
    - The script emits a clangd-friendly database, not an exact CubeIDE build command.
    - It uses absolute include paths so Zed can parse from any source subdirectory.
 
-4. Add or update `.clangd`.
+4. Add or update `.clangd`. Take the MCU family, device macro and other `-D` defines from the project's `.cproject` or `Debug/**/subdir.mk`, not from this example. `xx`/`<FAMILY>`/`<DEVICE>` are placeholders, e.g. `G4xx` / `STM32G474xx`.
 
 ```yaml
 CompileFlags:
   CompilationDatabase: .
   Add:
     - -ICore/Inc
-    - -IDrivers/STM32G4xx_HAL_Driver/Inc
-    - -IDrivers/STM32G4xx_HAL_Driver/Inc/Legacy
-    - -IDrivers/CMSIS/Device/ST/STM32G4xx/Include
+    - -IDrivers/STM32<FAMILY>_HAL_Driver/Inc
+    - -IDrivers/STM32<FAMILY>_HAL_Driver/Inc/Legacy
+    - -IDrivers/CMSIS/Device/ST/STM32<FAMILY>/Include
     - -IDrivers/CMSIS/Include
     - -DUSE_HAL_DRIVER
-    - -DSTM32G474xx
-    - -DUSE_FULL_LL_DRIVER
+    - -D<DEVICE>
     - --target=arm-none-eabi
 ```
+Add `-DUSE_FULL_LL_DRIVER` and other defines only if the project's build flags contain them.
 
 5. Do not commit machine-specific `compile_commands.json`.
    - Add `compile_commands.json` to `.gitignore`.
@@ -59,8 +59,10 @@ CompileFlags:
 Run these checks after configuration:
 
 ```powershell
-node -e "const fs=require('fs'); const db=JSON.parse(fs.readFileSync('compile_commands.json','utf8')); console.log(db.length); const it=db.find(e=>e.file.endsWith('stm32g4xx_it.c')); console.log(!!it); console.log(it?.arguments?.some(a=>a.includes('Core')&&a.includes('Inc')));"
-rg -n "M2_STEP_OUTER_ERR_DEADBAND" Core\Inc Core\Src
+$db = Get-Content compile_commands.json -Raw | ConvertFrom-Json; $db.Count
+$it = $db | Where-Object { $_.file -like '*_it.c' } | Select-Object -First 1; [bool]$it
+[bool]($it.arguments | Where-Object { $_ -like '*Core*Inc*' })
+rg -n "<A_SYMBOL_THAT_FAILED_TO_JUMP>" Core\Inc Core\Src
 ```
 
 Expected result:
