@@ -68,6 +68,12 @@ Create a better folder structure for my [work/projects/photos/etc]
 
 ## Instructions
 
+### User delivery and cleanup rules
+
+When organizing generated deliverables, follow [文件交付位置与版本清理](../readable-engineering-reports/SKILL.md#文件交付位置与版本清理): the user-designated directory is the single delivery location; do not create an extra `outputs` copy for chat links. After verification, clean superseded task-generated versions and temporary files in all locations created by the task, while preserving unique source material and still-needed evidence.
+
+For the workflow below, an explicit user instruction to delete old versions or verified duplicates is already authorization within that scope. Do not ask for the same permission again; ask only when a target is ambiguous or the action would exceed the authorized scope.
+
 When a user requests file organization help:
 
 1. **Understand the Scope**
@@ -145,7 +151,7 @@ When a user requests file organization help:
    - Show all file paths
    - Display sizes and modification dates
    - Recommend which to keep (usually newest or best-named)
-   - **Important**: Always ask for confirmation before deleting
+   - Confirm deletion scope when it is not already authorized; verify the surviving copy before deleting a duplicate.
 
 5. **Propose Organization Plan**
    
@@ -210,7 +216,7 @@ When a user requests file organization help:
    ```
    
    **Important Rules**:
-   - Always confirm before deleting anything
+   - Use existing explicit deletion authorization; ask only for unclear targets or an expanded scope.
    - Log all moves for potential undo
    - Preserve original modification dates
    - Handle filename conflicts gracefully
