@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-14T19:11:53.071534",
+  "deliverable": "E:\\ANSYS_Project\\RF\\CAT_COLLAR_SIM_R2\\antenna_type_study\\LIT_TWS耳机.md",
+  "sha256": "8e4f8a537f84384494000adb5d565a762586d8aa6d0e793c5b5955a495d26a7b",
+  "tables_data_rows": [
+    15,
+    12,
+    9
+  ],
+  "pdf_downloads_verified": 6,
+  "reused_files_verified": 4,
+  "manifest_append_count": 29,
+  "existing_manifest_entries_preserved": 47,
+  "index_and_jsonl_original_byte_prefix_preserved": true,
+  "markdown_reference_targets": "passed",
+  "engineering_doc_lint": {
+    "errors": 0,
+    "warnings": 0,
+    "after_line_ending_fix": true
+  },
+  "write_scope": "仅07子目录、库索引/清单/日志追加、指定交付文件；未删文件",
+  "supersedes_validation": "以本文件为交付版验收；前序验收文件保留过程记录",
+  "report_lines": 131,
+  "line_ending": "LF",
+  "status": "完成"
+}

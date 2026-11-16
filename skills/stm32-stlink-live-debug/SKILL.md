@@ -76,6 +76,7 @@ Before touching hardware read: the project's current memory entry (e.g. `RULES/m
 | Task | Read |
 |---|---|
 | Dual-motor timing, IRQ deadlines, algorithm selection, ADC/PWM overhead | [motor-performance-batch-tests.md](references/motor-performance-batch-tests.md) |
+| Fast loop vs slow-path masking, multi-writer snapshots, PRIMASK/BASEPRI, worst-case latency | [hard-realtime-fast-loop.md](references/hard-realtime-fast-loop.md) |
 | Current-loop commissioning, overshoot, PI scaling, fixed-field probes | [current-loop-validation.md](references/current-loop-validation.md) |
 | Electrical R/L identification and its validation | [electrical-identification-validation.md](references/electrical-identification-validation.md) |
 | SIN/COS / analog Hall calibration, speed-loop and quietness priorities | [motor-sincos-calibration.md](references/motor-sincos-calibration.md) |

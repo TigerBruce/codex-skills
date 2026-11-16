@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ANT3-01",
+    "url": "https://arxiv.org/pdf/2510.17361",
+    "date": "2026-11-14T18:53:41.116751+08:00",
+    "status": "downloaded",
+    "file": "07_TWS耳机天线/2025_Liu_Dual_Feed.pdf",
+    "bytes": 998032,
+    "sha256": "add035af24faf7601e5263fdececbf5b3aa1ea9b6e72511abec133736d4d967b",
+    "pages": 5,
+    "final_url": "https://arxiv.org/pdf/2510.17361",
+    "content_type": "application/pdf"
+  },
+  {
+    "id": "ANT3-02",
+    "url": "https://www.jstage.jst.go.jp/article/comex/14/11/14_2025XBL0094/_pdf/-char/ja",
+    "date": "2026-11-14T18:53:41.116751+08:00",
+    "status": "downloaded",
+    "file": "07_TWS耳机天线/2025_Kishi_In_Ear_Dipole.pdf",
+    "bytes": 1127781,
+    "sha256": "faef2f126c9d24c5bbf3bbbc2aa172297057ca0d3b43c9d8f278d71790a74a24",
+    "pages": 4,
+    "final_url": "https://www.jstage.jst.go.jp/article/comex/14/11/14_2025XBL0094/_pdf/-char/ja",
+    "content_type": "application/pdf;charset=UTF-8"
+  },
+  {
+    "id": "ANT3-03",
+    "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/123397882/07426721.pdf",
+    "date": "2026-11-14T18:53:41.116751+08:00",
+    "status": "downloaded",
+    "file": "07_TWS耳机天线/2016_Kammersgaard_Balanced_Inverted_A.pdf",
+    "bytes": 2227019,
+    "sha256": "c856552e0304b42e32cab8ce4dd121941c780fd647f34e8dc37c3383aec72607",
+    "pages": 6,
+    "final_url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/123397882/07426721.pdf",
+    "content_type": "application/pdf"
+  },
+  {
+    "id": "ANT3-04",
+    "url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-03969/article_deploy/sensors-22-03969.pdf",
+    "date": "2026-11-14T18:53:41.117746+08:00",
+    "status": "downloaded",
+    "file": "07_TWS耳机天线/2022_Seo_Chip_Earphone.pdf",
+    "bytes": 7288255,
+    "sha256": "2cd0558aa7481905497991bb4ad2609aab2d4d5da3cd5f716950075de56cdfa0",
+    "pages": 22,
+    "final_url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-03969/article_deploy/sensors-22-03969.pdf",
+    "content_type": "application/pdf"
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-07",
+  "download_count": 11,
+  "pdf_count": 9,
+  "html_count": 2,
+  "link_only_count": 7,
+  "download_bytes": 47210162,
+  "files": [
+    {
+      "id": "A1",
+      "file": "01_贴身设备实测/2021_Zhekov_Commercial_Earbuds_OTA.pdf",
+      "bytes": 3074226,
+      "sha256_verified": true,
+      "pages": 11
+    },
+    {
+      "id": "A3",
+      "file": "01_贴身设备实测/2016_Ruaro_Hearing_Aid_Antennas_Thesis.pdf",
+      "bytes": 20849589,
+      "sha256_verified": true,
+      "pages": 138
+    },
+    {
+      "id": "B1",
+      "file": "02_组织吸收与隔离/2022_Seo_On_Film_AMC_Earbuds.pdf",
+      "bytes": 4296658,
+      "sha256_verified": true,
+      "pages": 18
+    },
+    {
+      "id": "B2",
+      "file": "02_组织吸收与隔离/2023_Jocque_Wearable_SIW_Energy_Harvesting.pdf",
+      "bytes": 4091034,
+      "sha256_verified": true,
+      "pages": 13
+    },
+    {
+      "id": "B3",
+      "file": "02_组织吸收与隔离/2023_Ejaz_Textile_EBG_Wristband.pdf",
+      "bytes": 3803372,
+      "sha256_verified": true,
+      "pages": 15
+    },
+    {
+      "id": "B4",
+      "file": "02_组织吸收与隔离/2025_Chung_DGS_Common_Mode_Filter.pdf",
+      "bytes": 6715520,
+      "sha256_verified": true,
+      "pages": 13
+    },
+    {
+      "id": "C1",
+      "file": "03_小地板与天线增强器/2021_Ignion_RUN_Smartwatch.pdf",
+      "bytes": 1032065,
+      "sha256_verified": true,
+      "pages": 13
+    },
+    {
+      "id": "C2",
+      "file": "03_小地板与天线增强器/年份未知_Ignion_Ground_Plane_FAQ.html",
+      "bytes": 108230,
+      "sha256_verified": true
+    },
+    {
+      "id": "D3",
+      "file": "04_射频扼流与GHz磁珠/年份未知_Coilcraft_RF_Inductor_Fundamentals.pdf",
+      "bytes": 1946410,
+      "sha256_verified": true,
+      "pages": 18
+    },
+    {
+      "id": "D4",
+      "file": "04_射频扼流与GHz磁珠/年份未知_Murata_LTE_Noise_Filter_Selection.html",
+      "bytes": 69806,
+      "sha256_verified": true
+    },
+    {
+      "id": "E1",
+      "file": "05_Nordic与Ignion布局指南/2025_Ignion_NN02_101_User_Manual.pdf",
+      "bytes": 1223252,
+      "sha256_verified": true,
+      "pages": 18
+    }
+  ],
+  "experience_append": {
+    "original_bytes": 29818,
+    "prefix_sha256_verified": true,
+    "appended_bytes": 3040,
+    "all_links_resolve": true
+  },
+  "table_columns_verified": 10,
+  "downloaded_originals_unchanged": true,
+  "visual_checks": [
+    "C1 p11 Table5",
+    "B2 p8 Table1",
+    "A3 p136 Fig3",
+    "B1 p13 section3.2"
+  ],
+  "catalog_scope": "Only 18 curated entries; failed supplementary download attempts are recorded but excluded from counts.",
+  "delivery_append": "Final operation: append at most six lines to CAT_MODEL dialogue; original-prefix and exact suffix are read back and verified in the final tool result.",
+  "markdown_lint": {
+    "files": 2,
+    "errors": 0,
+    "warnings": 0,
+    "unreferenced_image_candidates": 0
+  },
+  "library_total_bytes": 48840821
+}

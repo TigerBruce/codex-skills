@@ -135,3 +135,12 @@ RF4 R4 首轮原生 profile 为 Normal Completion，ReportSetup 可读取实际�
 结果证据：[固定网格混合对照run.json](E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/DIAGNOSTIC_HYBRID_PORT_RLC/run.json)。本次未启动任何新片实验或后台监控。
 
 原始证据入口（只读）：[同网格RLC修复记录](E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/DIAGNOSTIC_RLC_ON_PASS3/unit_fix/run.json)、[C4重建](E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/DIAGNOSTIC_C4_REBUILT/run.json)、[原生几何对照](E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/PORT_MODEL_REVIEW_R2/RF3_native_geometry_and_impedance_audit.json)、[专家混合诊断脚本](E:/ANSYS_Project/RF/NRF54_FRONTEND_LOCAL_R1/diagnose_hybrid_port_rlc.py)。这些只作历史证据，不能代替工程当前状态。
+
+
+## 2026-11-06 Q7B R5 成网失败：一块 0.39 µm 布尔残片
+
+现象：TAU 和 Classic 都失败，ValidateDesign、C9、C10、H2 全部通过，错误文件无定位。元凶 `PCB_L1_N3_1`（减 `mask_feed` 留下的 RF6 残片），只删它就 TAU 8m17s 成网，124.1 万四面体。
+
+错在哪：只扫了改动过的对象，主板铜被排除，漏掉元凶；把 48 地柱 coupon 的 65 s 当完整主板基准；先后猜切猫、J5、弦差、晶振，都被实验否定。全模型后来扫出的微米级碎面还包括外壳、支架、FPC、MIC 介质、电池包膜（最窄 3.8 nm）。
+
+已固化：`references/geometry-cleanliness-gate.md`、`scripts/aedt_sliver_check.py`。证据：`E:\ANSYS_Project\RF\CAT_COLLAR_SIM_R2\evidence\S3c1`。

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-14T19:10:42.967268+08:00",
+  "pdf_sha256": "6/6 passed",
+  "reused_sha256": "4/4 calculated",
+  "index_prefix_preserved": true,
+  "jsonl_prefix_preserved": true,
+  "old_manifest_entries_preserved": 47,
+  "manifest_added": 29,
+  "local_reference_targets": "all passed",
+  "report_lines": 131,
+  "report_sha256": "195cf78aef24e8f5b164dd4800bff956db229e9982f2c123e9ea64add4177cb1",
+  "notes": "工程文档lint另行运行；不检查未授权目录"
+}

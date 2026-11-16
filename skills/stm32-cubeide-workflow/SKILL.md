@@ -32,9 +32,11 @@ Read `RULES/memory/MEMORY.md`, `RULES/memory/*flash*|*build*|*stm32*|*debug*`, `
 - Custom code stays inside matching `USER CODE BEGIN/END` regions (or in independent modules).
 - Check CubeMX and firmware-package versions against the `.ioc`; require generation logs and expected outputs, not just exit code 0.
 - Regeneration must keep linker selection, per-file optimization, post-build hooks, Flash layout and startup — rebuild and inspect, don't assume.
-- Validation copies go **outside** the production import tree with a distinct project identity, and are cleaned up before the task ends (keep only needed results, logs and hashes).
+- Validation copies go **outside** the production import tree with a distinct project identity, and are cleaned up before the task ends (keep only needed results, logs and hashes). This in-task cleanup is pre-authorized by the user; no extra confirmation needed.
 
 Details (importer behaviour, duplicate-project popups, cleanup procedure): [cubemx-regeneration-and-copies.md](references/cubemx-regeneration-and-copies.md).
+
+Adding, regenerating or enabling interrupts (IRQ handler placement in `stm32xxxx_it.c`, LL flag clearing, DMA HT/TC, Fault handling): read [stm32-interrupt-handlers.md](references/stm32-interrupt-handlers.md).
 
 ## 5. Flash
 

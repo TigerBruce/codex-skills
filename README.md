@@ -28,9 +28,11 @@
 |---|---|
 | `frontend-readability-first` | 高密度调试界面、仪表板和参数面板的可读性 |
 | `feishu-engineering-doc-review` | 飞书中的工程文档审阅、修改和落盘验证 |
-| `readable-engineering-reports` | 所有回答的通用表达：结论优先、依据紧随、通俗解释；附工程报告与技术插图规则 |
+| `readable-engineering-reports` | 正式工程报告、现行文档和技术插图的写作与验收 |
 | `repo-native-docs-as-code` | Markdown、Mermaid/D2、ADR 和仓库原生文档系统 |
 | `task-context-first` | 明确任务目标、约束、原始证据与验证方法 |
+
+| [`engineering-progress-communication`](skills/engineering-progress-communication) | 工程进度、阻塞与审查反馈的详细表达范例 |
 
 ### 结构设计
 
@@ -55,9 +57,15 @@
 | `obsidian-bases` | Obsidian Bases 文件 |
 | `obsidian-markdown` | Obsidian Markdown 文件 |
 
+## Claude 技能与射频经验
+
+- [`claude-skills/hfss-preflight-review`](claude-skills/hfss-preflight-review/)：Claude 侧 HFSS 预检与专家审查经验。
+- [`knowledge/rf/RF匹配与天线经验库.md`](knowledge/rf/RF匹配与天线经验库.md)：射频匹配与天线历史经验，包含 GF 第 5 轮结果及适用范围。
+- [`knowledge/rf/穿戴天线资料库`](knowledge/rf/穿戴天线资料库/)：自写索引、核验摘要和验收笔记；第三方 PDF、原文提取、图片和二进制依赖不上传，原文链接和本地证据路径可能只在来源电脑有效。
+
 ## 仓库边界与同步
 
-- 本仓库保存 24 个本地技能的版本历史；系统技能与插件缓存不在同步范围内，第三方署名、许可和配套资源保留。
+- 本仓库保存本地技能的版本历史；系统技能与插件缓存不在同步范围内，第三方署名、许可和配套资源保留。
 - 当前这台电脑（2026-11-01）的实际技能目录为 `C:/Users/Administrator/.codex/skills`，Git 工作副本为 `C:/Users/Administrator/Documents/ChatGPT/硬件/codex-skills-expert-update`。二者是独立目录，修改技能不会自动进入 Git。
 - 同步时比较实际目录与仓库内容，保留双方有效修改，检查后提交并推送；以远端分支提交号确认上传。仓库工作区干净不代表实际技能目录已经同步。
 - 本轮同步文件、来源字节 SHA-256 和基线提交见 [2026-11-01 同步清单](maintenance/skill-sync-20261101.json)。这次只归档已有技能与经验，没有重新执行或认证其中的仿真实验。
@@ -66,6 +74,8 @@
 - [早期目录来源记录](maintenance/local-skill-sources.json)保留 2026-10-05 另一套目录布局：`D:/CodexHome/skills` 链接到 `D:/AI-Skills/codex-skills/skills`。它是历史记录，不能用来判断当前电脑是否自动同步。
 - 经验中的本地工程路径和哈希保留为来源索引；原始工程与求解结果未随技能上传，其他电脑不保证能打开这些路径。未验证结论和失败记录保留原有边界。
 - Git 推送不会自动更新其他电脑的技能安装。其他电脑应先取得该提交，再按实际加载目录安装或合并；不要照抄历史盘符。
+
+- 2026-11-16 同步工作副本为 `D:/skill_sync/codex-skills`，按 SHA-256 逐文件比较，只复制差异，保留仓库独有文件；清单及未上传原因见 [GF 经验同步清单](maintenance/skill-sync-20261116.json)。本次只整理已有记录，未运行仿真。
 
 ## 项目级使用
 

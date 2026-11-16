@@ -138,10 +138,20 @@ def main():
     case("renamed 36-sided via still caught", [write("ren36.aedt", model(good_bodies + [tube("pin_9", 36)])), "--setup", "S1", "--reference", good], 1, ["C1_unnamed_tubes"])
     case("over-faceted body fails", [write("big.aedt", model(good_bodies + [part("Mask", 31136, 90000, 31136)])), "--setup", "S1", "--reference", good], 1, ["C2_body_faces", "C3_face_ratio"])
     case("Classic vs Auto fails", [write("cl.aedt", model(good_bodies, "AnsoftClassic")), "--setup", "S1", "--reference", good], 1, ["C4_mesh_method"])
+    case("forced mesher on a diagnostic copy passes with a reason",
+         [tmp / "cl.aedt", "--setup", "S1", "--reference", good, "--diagnostic-mesh-method", "AnsoftClassic", "--diagnostic-reason", "fixture"], 0)
+    case("forced mesher without a reason fails",
+         [tmp / "cl.aedt", "--setup", "S1", "--reference", good, "--diagnostic-mesh-method", "AnsoftClassic"], 1, ["C4_mesh_method"])
     case("no reference and no reason fails", [good, "--setup", "S1"], 1, ["C3_face_ratio"])
     case("missing residual fails", [write("nr.aedt", model(good_bodies, residual="")), "--setup", "S1", "--reference", good], 1, ["C8_iterative_residual"])
     case("loose residual fails", [write("lr.aedt", model(good_bodies, residual="1e-3")), "--setup", "S1", "--reference", good], 1, ["C8_iterative_residual"])
     case("no open boundary fails", [write("nb.aedt", model(good_bodies, radiation=False)), "--setup", "S1", "--reference", good], 1, ["C7_open_boundary"])
+    # 2026-11-11: a pure-IE linked target has an IE hybrid region and no radiation boundary
+    ie = "$begin 'IE1'\nBoundType='Hybrid Region'\nType='IE'\n$end 'IE1'\n"
+    po = "$begin 'PO1'\nBoundType='Hybrid Region'\nType='PO'\n$end 'PO1'\n"
+    nb_text = model(good_bodies, radiation=False)
+    case("IE hybrid region counts as open boundary", [write("ie.aedt", nb_text.replace("$begin 'BoundarySetup'\n", "$begin 'BoundarySetup'\n" + ie)), "--setup", "S1", "--reference", good], 0)
+    case("PO hybrid region alone is not an open boundary", [write("po.aedt", nb_text.replace("$begin 'BoundarySetup'\n", "$begin 'BoundarySetup'\n" + po)), "--setup", "S1", "--reference", good], 1, ["C7_open_boundary"])
     # 2026-11-03: a band-edge setup created through the API fell back to Direct
     direct = write("direct.aedt", model(good_bodies).replace("DrivenSolverType='Iterative Solver'", "DrivenSolverType='Direct Solver'"))
     case("setup silently on Direct fails when Iterative approved", [direct, "--setup", "S1", "--reference", good, "--expect-solver", "Iterative"], 1, ["C8_solver_type"])

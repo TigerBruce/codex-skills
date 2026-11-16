@@ -78,3 +78,5 @@
 - [1493_skill_网格读取与setter复验建议.md](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1493_skill_网格读取与setter复验建议.md>): SHA-256 `0fbc7f6c8f4c8375c15c0f98c0447104ff489b617f1adea8cdea876590e4008b`。
 - [1501_minimal_native_setter_probe.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1501_minimal_native_setter_probe.json>): SHA-256 `0f63d68833d3f370b293b32cdc3f76dc533e2d03ef99bf5d1b2a7cba191bf0af`。
 - [1524_audit_r2_factory_reader_failure.json](<E:/ANSYS_Project/RF/HFSS全机经验与结果_不含原始工程_20261028/原始资料/01_过孔与网格提速/1524_audit_r2_factory_reader_failure.json>): SHA-256 `cdc97ae83743a1e7bdf50136459059bf810ea9e6189f1e44b3d943c2ea9a1ca1`。
+
+

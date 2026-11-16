@@ -70,6 +70,7 @@ def parse(path):
     part = box = setup = None
     d = designs[NO_DESIGN]
     pending = None  # HFSSModel block opened, name not read yet
+    bound_type = None  # (depth, BoundType) of the boundary block being read
     with open(path, encoding="utf-8", errors="replace") as fh:
         for line in fh:
             m = BEGIN.match(line)
@@ -133,6 +134,10 @@ def parse(path):
                 setup.setdefault(key, val)
             elif key == "BoundType":
                 d["bounds"][val] += 1
+                bound_type = (len(stack), val)
+            elif key == "Type" and val == "IE" and bound_type == (len(stack), "Hybrid Region"):
+                # 2026-11-11: an IE hybrid region is an open-region formulation (pure-IE linked target)
+                d["bounds"]["IE Region"] += 1
     out = {}
     for name, x in designs.items():
         if name == NO_DESIGN and not (x["bodies"] or x["setups"] or x["mesh"]):
@@ -292,7 +297,11 @@ def audit(a):
 
     # C4/C5: mesh method and settings
     mm = cand["mesh"].get("MeshMethod")
-    if ref is not None:
+    if a.diagnostic_mesh_method:
+        # H4 (revised 2026-11-11): a diagnostic copy may force a mesher; its results are never formal values
+        add("C4_mesh_method", mm == a.diagnostic_mesh_method and bool(a.diagnostic_reason),
+            f"DIAGNOSTIC ONLY: MeshMethod={mm}, forced {a.diagnostic_mesh_method}; reason: {a.diagnostic_reason!r}")
+    elif ref is not None:
         add("C4_mesh_method", mm == ref["mesh"].get("MeshMethod"),
             f"candidate {mm} / reference {ref['mesh'].get('MeshMethod')}")
         keys = set(cand["mesh"]) | set(ref["mesh"])
@@ -312,9 +321,10 @@ def audit(a):
         add("C6_oblique_faces", True, "no g3derr given (first mesh); rerun with --g3derr after any mesh attempt", hard=False)
 
     # C7: open boundary must exist; padding is judged by the reviewer from the box size
-    rad = cand["boundaries"].get("Radiation", 0) + cand["boundaries"].get("PML", 0)
+    rad = sum(cand["boundaries"].get(k, 0) for k in ("Radiation", "PML", "FE-BI", "IE Region"))
     add("C7_open_boundary", rad > 0 and cand["region_boxes"],
-        f"Radiation/PML boundaries {rad}; region boxes {cand['region_boxes']}")
+        f"Radiation/PML/FE-BI/IE-region boundaries {rad} (IE regions {cand['boundaries'].get('IE Region', 0)}: "
+        f"reviewer confirms no closed FEM region remains); region boxes {cand['region_boxes']}")
     add("C7_airbox_padding", True,
         f"padding not computable from .aedt text; reviewer compares box {cand['region_boxes']} "
         f"with the reference rule", hard=False)
@@ -345,7 +355,8 @@ def audit(a):
         "reference": a.reference, "reference_sha256": sha256(a.reference) if a.reference else None,
         "parameters": {k: getattr(a, k) for k in (
             "via_sides", "expect_vias", "max_body_faces", "max_face_ratio",
-            "max_iterative_residual", "no_reference_reason", "g3derr", "not_via")},
+            "max_iterative_residual", "no_reference_reason", "g3derr", "not_via",
+            "diagnostic_mesh_method", "diagnostic_reason")},
         "manual_items_required_at_gate": list(MANUAL_ITEMS),
         "checks": checks, "failed": failed, "result": "FAIL" if failed else "PASS",
         "candidate_summary": {k: v for k, v in cand.items() if k != "vias"},
@@ -422,6 +433,9 @@ def main():
                     help="bodies proven not to be vias (e.g. layer plates); listed in the report")
     ap.add_argument("--reference")
     ap.add_argument("--no-reference-reason", default="")
+    ap.add_argument("--diagnostic-mesh-method", default="",
+                    help="diagnostic copies only: forced MeshMethod (e.g. AnsoftTAU); needs --diagnostic-reason")
+    ap.add_argument("--diagnostic-reason", default="")
     ap.add_argument("--g3derr", nargs="*", default=[])
     ap.add_argument("--out")
     ap.add_argument("--via-sides", type=int, default=16)

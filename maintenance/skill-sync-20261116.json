@@ -1,0 +1,3633 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-16T12:03:37.371704+00:00",
+  "timezone": "Asia/Singapore",
+  "repository": "https://github.com/TigerBruce/codex-skills",
+  "branch": "main",
+  "base_commit": "836ad9c01bb6d4dfe45bfddd6de522a16922210f",
+  "git_executable": "C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe",
+  "scope": "本地技能与 RF 自写知识；仅差异复制，不删除仓库独有文件，不运行仿真",
+  "changed_files": [
+    "skills/component-selection-rules/SKILL.md",
+    "skills/embedded-firmware-rules/SKILL.md",
+    "skills/engineering-progress-communication/SKILL.md",
+    "skills/frontend-readability-first/references/user-style-preferences.md",
+    "skills/frontend-readability-first/SKILL.md",
+    "skills/guizang-product-video-skill/.gitignore",
+    "skills/guizang-product-video-skill/assets/audio/manifest.json",
+    "skills/guizang-product-video-skill/assets/audio/sfx/SOURCE.txt",
+    "skills/guizang-product-video-skill/assets/fallback/LICENSE.CodePilot",
+    "skills/guizang-product-video-skill/assets/fallback/primitives.jsx",
+    "skills/guizang-product-video-skill/assets/fallback/provenance.json",
+    "skills/guizang-product-video-skill/assets/fallback/tokens.css",
+    "skills/guizang-product-video-skill/assets/starter/LICENSE",
+    "skills/guizang-product-video-skill/assets/starter/package.json",
+    "skills/guizang-product-video-skill/assets/starter/src/film.jsx",
+    "skills/guizang-product-video-skill/assets/starter/src/layout.css",
+    "skills/guizang-product-video-skill/assets/starter/src/presentations.jsx",
+    "skills/guizang-product-video-skill/assets/starter/src/timeline.js",
+    "skills/guizang-product-video-skill/LICENSE",
+    "skills/maxwell-simulation/references/experience-log.md",
+    "skills/maxwell-simulation/references/field-plot-style.md",
+    "skills/maxwell-simulation/references/operations.md",
+    "skills/maxwell-simulation/references/paging-and-ssd.md",
+    "skills/maxwell-simulation/SKILL.md",
+    "skills/pcb-design-rules/SKILL.md",
+    "skills/pcb-simulation/agents/openai.yaml",
+    "skills/pcb-simulation/references/archive/case-records.md",
+    "skills/pcb-simulation/references/cat-collar-pitfalls.md",
+    "skills/pcb-simulation/references/evidence-and-maintenance.md",
+    "skills/pcb-simulation/references/frontend-local-audit.md",
+    "skills/pcb-simulation/references/geometry-cleanliness-gate.md",
+    "skills/pcb-simulation/references/hfss-experience-log.md",
+    "skills/pcb-simulation/references/hfss-meshing-cost-and-stall.md",
+    "skills/pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+    "skills/pcb-simulation/references/jlc-manufacturing-versioning.md",
+    "skills/pcb-simulation/references/lumped-port-contact-validation.md",
+    "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+    "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+    "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+    "skills/pcb-simulation/references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+    "skills/pcb-simulation/scripts/aedt_preflight_audit.py",
+    "skills/pcb-simulation/scripts/aedt_sliver_check.py",
+    "skills/pcb-simulation/scripts/tests/test_preflight.py",
+    "skills/pcb-simulation/scripts/tests/test_sliver_check.py",
+    "skills/pcb-simulation/SKILL.md",
+    "skills/readable-engineering-reports/references/complex-diagnosis-communication.md",
+    "skills/readable-engineering-reports/references/hardware-firmware-reports.md",
+    "skills/readable-engineering-reports/SKILL.md",
+    "skills/review-agent/agents/openai.yaml",
+    "skills/review-agent/SKILL.md",
+    "skills/simulation-rules/SKILL.md",
+    "skills/stm32-cubeide-workflow/references/stm32-interrupt-handlers.md",
+    "skills/stm32-cubeide-workflow/SKILL.md",
+    "skills/stm32-stlink-live-debug/references/current-loop-validation.md",
+    "skills/stm32-stlink-live-debug/references/hard-realtime-fast-loop.md",
+    "skills/stm32-stlink-live-debug/references/motor-sincos-calibration.md",
+    "skills/stm32-stlink-live-debug/SKILL.md",
+    "skills/task-context-first/SKILL.md",
+    "claude-skills/hfss-preflight-review/SKILL.md",
+    "knowledge/rf/RF匹配与天线经验库.md",
+    "knowledge/rf/穿戴天线资料库/06_天线类型对比/ANT1_核验摘要.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_下载批次01.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_交付验收.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_最终验收.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_核验摘要.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_离线验收.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json.结果.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json",
+    "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json.结果.json",
+    "knowledge/rf/穿戴天线资料库/核验/经验库追加内容.md",
+    "knowledge/rf/穿戴天线资料库/核验/追加前校验.json",
+    "knowledge/rf/穿戴天线资料库/核验/验收记录.json",
+    "knowledge/rf/穿戴天线资料库/索引.md",
+    "knowledge/rf/穿戴天线资料库/资料清单.json",
+    "README.md"
+  ],
+  "target_only_files_preserved": [
+    {
+      "repository_path": "skills/file-organizer/SKILL.md",
+      "sha256": "4cc1ff8543e0335e9999422544c9d0a415f2375c6a2475382dd9f77ca1739aa4",
+      "bytes": 12195
+    },
+    {
+      "repository_path": "skills/结构设计/creo-flow-thermal/SKILL.md",
+      "sha256": "fd44f51180628da34bda2876a3f8ca7a73c86af178f609d3443b8ecf458e35a0",
+      "bytes": 5200
+    },
+    {
+      "repository_path": "skills/结构设计/creo-flow-thermal/references/case-202610.md",
+      "sha256": "15e5d2ff9bf62a56746a536848b188f33071de01984a81d42993e480ab3c657f",
+      "bytes": 6460
+    }
+  ],
+  "files": [
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\codex-ssh-dispatch\\references\\alexz.md",
+      "repository_path": "skills/codex-ssh-dispatch/references/alexz.md",
+      "source_sha256": "eb5dd11ba2fab406bd170014179d90687265d95a0565e5fda1cf000c1f7f6fe3",
+      "source_bytes": 5050,
+      "repository_working_copy_sha256": "eb5dd11ba2fab406bd170014179d90687265d95a0565e5fda1cf000c1f7f6fe3",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\codex-ssh-dispatch\\SKILL.md",
+      "repository_path": "skills/codex-ssh-dispatch/SKILL.md",
+      "source_sha256": "f901507cfa4de234a92d694b041abd3882617c0e91737311b6614ff47f89104a",
+      "source_bytes": 5115,
+      "repository_working_copy_sha256": "f901507cfa4de234a92d694b041abd3882617c0e91737311b6614ff47f89104a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\component-selection-rules\\SKILL.md",
+      "repository_path": "skills/component-selection-rules/SKILL.md",
+      "source_sha256": "26543b52a6374f4010355508e5012e74a66b0fda53ac12018201060c3c57a3e1",
+      "source_bytes": 5310,
+      "repository_working_copy_sha256": "26543b52a6374f4010355508e5012e74a66b0fda53ac12018201060c3c57a3e1",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\embedded-firmware-rules\\SKILL.md",
+      "repository_path": "skills/embedded-firmware-rules/SKILL.md",
+      "source_sha256": "1b2173b88792f696102f01d286fc61486ce590a676a335ab77a8240a74c44889",
+      "source_bytes": 11011,
+      "repository_working_copy_sha256": "1b2173b88792f696102f01d286fc61486ce590a676a335ab77a8240a74c44889",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\engineering-progress-communication\\SKILL.md",
+      "repository_path": "skills/engineering-progress-communication/SKILL.md",
+      "source_sha256": "19f5ce9b8f3b0b96e70530e372444c4ea423f99b8358e90e98313d8d19faecf0",
+      "source_bytes": 5282,
+      "repository_working_copy_sha256": "19f5ce9b8f3b0b96e70530e372444c4ea423f99b8358e90e98313d8d19faecf0",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\feishu-engineering-doc-review\\agents\\openai.yaml",
+      "repository_path": "skills/feishu-engineering-doc-review/agents/openai.yaml",
+      "source_sha256": "70975fc358aa286f706686d3cb1b83c8674c62dcf0df5f4023284578b767aca9",
+      "source_bytes": 359,
+      "repository_working_copy_sha256": "70975fc358aa286f706686d3cb1b83c8674c62dcf0df5f4023284578b767aca9",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\feishu-engineering-doc-review\\references\\document-quality.md",
+      "repository_path": "skills/feishu-engineering-doc-review/references/document-quality.md",
+      "source_sha256": "011e485aed5a50e6e039c72539cc9390fdcae727818e4603e14bf5f1623f76a8",
+      "source_bytes": 8323,
+      "repository_working_copy_sha256": "011e485aed5a50e6e039c72539cc9390fdcae727818e4603e14bf5f1623f76a8",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\feishu-engineering-doc-review\\SKILL.md",
+      "repository_path": "skills/feishu-engineering-doc-review/SKILL.md",
+      "source_sha256": "f48f067770f4b3658d5541bfde159c37d0a78f13e61cbf262db991729aa80d83",
+      "source_bytes": 10921,
+      "repository_working_copy_sha256": "f48f067770f4b3658d5541bfde159c37d0a78f13e61cbf262db991729aa80d83",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\frontend-readability-first\\references\\realtime-waveforms.md",
+      "repository_path": "skills/frontend-readability-first/references/realtime-waveforms.md",
+      "source_sha256": "136bee2d6cbd36de2047e85860bc4df906af7f860c2279cef18fab09ed04916b",
+      "source_bytes": 6336,
+      "repository_working_copy_sha256": "136bee2d6cbd36de2047e85860bc4df906af7f860c2279cef18fab09ed04916b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\frontend-readability-first\\references\\user-style-preferences.md",
+      "repository_path": "skills/frontend-readability-first/references/user-style-preferences.md",
+      "source_sha256": "b20ae777ae8a56d48e2ddb141fed989741bd300ff73ef661201587853b53e395",
+      "source_bytes": 2172,
+      "repository_working_copy_sha256": "b20ae777ae8a56d48e2ddb141fed989741bd300ff73ef661201587853b53e395",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\frontend-readability-first\\SKILL.md",
+      "repository_path": "skills/frontend-readability-first/SKILL.md",
+      "source_sha256": "01534192fbaec01798f337e065aa72cb64faa32c18d53a5a49562ccd888680ce",
+      "source_bytes": 6375,
+      "repository_working_copy_sha256": "01534192fbaec01798f337e065aa72cb64faa32c18d53a5a49562ccd888680ce",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\.gitignore",
+      "repository_path": "skills/guizang-product-video-skill/.gitignore",
+      "source_sha256": "6e0cb83e04db8cd44c74e9b33cf5c98f61287eb994202e783f91dad23f66b0ce",
+      "source_bytes": 64,
+      "repository_working_copy_sha256": "6e0cb83e04db8cd44c74e9b33cf5c98f61287eb994202e783f91dad23f66b0ce",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\agents\\openai.yaml",
+      "repository_path": "skills/guizang-product-video-skill/agents/openai.yaml",
+      "source_sha256": "9935a35fb6f3f56488c89ab6dd74b2eadfe186930219dc441e94f713799de683",
+      "source_bytes": 349,
+      "repository_working_copy_sha256": "9935a35fb6f3f56488c89ab6dd74b2eadfe186930219dc441e94f713799de683",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\codepilot-score-example.py",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/codepilot-score-example.py",
+      "source_sha256": "8039091f5aa44c6c9c6f22014a134de2e40785a5d9ff0c5bf9cfd513aa56a00a",
+      "source_bytes": 4204,
+      "repository_working_copy_sha256": "8039091f5aa44c6c9c6f22014a134de2e40785a5d9ff0c5bf9cfd513aa56a00a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\manifest.json",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/manifest.json",
+      "source_sha256": "3da522fab08f4e29239845943497252ba3c894871fdb3106fc78dd3dbcddd6a9",
+      "source_bytes": 3623,
+      "repository_working_copy_sha256": "3da522fab08f4e29239845943497252ba3c894871fdb3106fc78dd3dbcddd6a9",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\click-alt.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/click-alt.wav",
+      "source_sha256": "7700032cc4caa89af1b41e407bf60e48f07e4d4f69e372ef78df0632666fb527",
+      "source_bytes": 11564,
+      "repository_working_copy_sha256": "7700032cc4caa89af1b41e407bf60e48f07e4d4f69e372ef78df0632666fb527",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\click.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/click.wav",
+      "source_sha256": "8cb3444a4ab4640a7417dcb539a556bd10c697b19869c17c3d4289a4c1eebc13",
+      "source_bytes": 15404,
+      "repository_working_copy_sha256": "8cb3444a4ab4640a7417dcb539a556bd10c697b19869c17c3d4289a4c1eebc13",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\ding-dong.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/ding-dong.wav",
+      "source_sha256": "57e3aa7d7001b2320bcdf05eb036b4e320ede132b48703518e46db5933f18399",
+      "source_bytes": 110444,
+      "repository_working_copy_sha256": "57e3aa7d7001b2320bcdf05eb036b4e320ede132b48703518e46db5933f18399",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\error.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/error.wav",
+      "source_sha256": "2790cb8b5b5283c37f65cdd6d14275dd995062a7f3302680d77d094d8d3132a8",
+      "source_bytes": 67244,
+      "repository_working_copy_sha256": "2790cb8b5b5283c37f65cdd6d14275dd995062a7f3302680d77d094d8d3132a8",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\pop.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/pop.wav",
+      "source_sha256": "ea11b896eb402c995a63f01ff298f0def88deed0ce96d37eb5f52d266b654dc9",
+      "source_bytes": 21164,
+      "repository_working_copy_sha256": "ea11b896eb402c995a63f01ff298f0def88deed0ce96d37eb5f52d266b654dc9",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\resolve.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/resolve.wav",
+      "source_sha256": "10986e5676fd4a404c27463066253a7f0dd1176bdf2e33551430370394e11116",
+      "source_bytes": 148844,
+      "repository_working_copy_sha256": "10986e5676fd4a404c27463066253a7f0dd1176bdf2e33551430370394e11116",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\SOURCE.txt",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/SOURCE.txt",
+      "source_sha256": "93a3a6d5a7610f69c25ef9a0c70afc2678f8b68d41c977e2f5bce21600b912d6",
+      "source_bytes": 191,
+      "repository_working_copy_sha256": "93a3a6d5a7610f69c25ef9a0c70afc2678f8b68d41c977e2f5bce21600b912d6",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\success.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/success.wav",
+      "source_sha256": "91522be11e71b96367384523bc578eea1f70d93485647b77a22777eb41969ccc",
+      "source_bytes": 81644,
+      "repository_working_copy_sha256": "91522be11e71b96367384523bc578eea1f70d93485647b77a22777eb41969ccc",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\sweep.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/sweep.wav",
+      "source_sha256": "0314aeff52ddc02f88cdf855d66c579f2b93312709dd9c49b6ea63dc7cbb4078",
+      "source_bytes": 62444,
+      "repository_working_copy_sha256": "0314aeff52ddc02f88cdf855d66c579f2b93312709dd9c49b6ea63dc7cbb4078",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\toggle.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/toggle.wav",
+      "source_sha256": "509be1af88150e4acf3c273ae29ab404027876fb61d705de5f21d7a62b99d6b6",
+      "source_bytes": 24044,
+      "repository_working_copy_sha256": "509be1af88150e4acf3c273ae29ab404027876fb61d705de5f21d7a62b99d6b6",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\typing.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/typing.wav",
+      "source_sha256": "e0494ffecdd4a637ac582cbf7407fcbdea62320a5c67d1106c9e12e77324e9d1",
+      "source_bytes": 62444,
+      "repository_working_copy_sha256": "e0494ffecdd4a637ac582cbf7407fcbdea62320a5c67d1106c9e12e77324e9d1",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\sfx\\whoosh.wav",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/sfx/whoosh.wav",
+      "source_sha256": "1e7e24117c5b226510e2e9bb438055f5a84bcb7cc97ca2a5938e8f280937a193",
+      "source_bytes": 36524,
+      "repository_working_copy_sha256": "1e7e24117c5b226510e2e9bb438055f5a84bcb7cc97ca2a5938e8f280937a193",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\audio\\SOURCE.md",
+      "repository_path": "skills/guizang-product-video-skill/assets/audio/SOURCE.md",
+      "source_sha256": "64ed73a7e503492e4ebebac0d7c0dd86d149ce464bed9d89f1782422ea592925",
+      "source_bytes": 1491,
+      "repository_working_copy_sha256": "64ed73a7e503492e4ebebac0d7c0dd86d149ce464bed9d89f1782422ea592925",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\LICENSE.CodePilot",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/LICENSE.CodePilot",
+      "source_sha256": "e77188ca224977d67c57d8c9cfe595b2bfb4146423cb2c016f8502dd15f8b6cf",
+      "source_bytes": 3681,
+      "repository_working_copy_sha256": "e77188ca224977d67c57d8c9cfe595b2bfb4146423cb2c016f8502dd15f8b6cf",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\preview.png",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/preview.png",
+      "source_sha256": "8eea2c9e066df08b9b2783c865b902552f20b8524fa8ee9f770afa9fa632fb7e",
+      "source_bytes": 97776,
+      "repository_working_copy_sha256": "8eea2c9e066df08b9b2783c865b902552f20b8524fa8ee9f770afa9fa632fb7e",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\primitives.jsx",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/primitives.jsx",
+      "source_sha256": "14ca09ff6ef9d15ba6b44b6cb4986494f60161bc894985f5a06f375c7d8f2b31",
+      "source_bytes": 863,
+      "repository_working_copy_sha256": "14ca09ff6ef9d15ba6b44b6cb4986494f60161bc894985f5a06f375c7d8f2b31",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\provenance.json",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/provenance.json",
+      "source_sha256": "f2ecd397af129bb765a1f3620d49fb00cd12351f5c370e8d9132df2d0ae2f611",
+      "source_bytes": 848,
+      "repository_working_copy_sha256": "f2ecd397af129bb765a1f3620d49fb00cd12351f5c370e8d9132df2d0ae2f611",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\SOURCE.md",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/SOURCE.md",
+      "source_sha256": "1cf440fa36b321184fdc3da31911207d0b12c759c33f3db8cc0ecc0b7c1ccc5c",
+      "source_bytes": 1495,
+      "repository_working_copy_sha256": "1cf440fa36b321184fdc3da31911207d0b12c759c33f3db8cc0ecc0b7c1ccc5c",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\title-preview.png",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/title-preview.png",
+      "source_sha256": "d44a7f47a6940a7504f70a35c75dc45b5eaf80b83462a6668c376ddd250beacc",
+      "source_bytes": 69437,
+      "repository_working_copy_sha256": "d44a7f47a6940a7504f70a35c75dc45b5eaf80b83462a6668c376ddd250beacc",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\fallback\\tokens.css",
+      "repository_path": "skills/guizang-product-video-skill/assets/fallback/tokens.css",
+      "source_sha256": "6341c22fe41cae670d8c1adcdab8a4e7182232dfd082f5fbf3a45b13cbca8ca1",
+      "source_bytes": 1882,
+      "repository_working_copy_sha256": "6341c22fe41cae670d8c1adcdab8a4e7182232dfd082f5fbf3a45b13cbca8ca1",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\readme\\audio.jpg",
+      "repository_path": "skills/guizang-product-video-skill/assets/readme/audio.jpg",
+      "source_sha256": "3067c17c825a729016e0b6bff9a0f997054cf6ed5b9971ff6cfede162b0dd99a",
+      "source_bytes": 106965,
+      "repository_working_copy_sha256": "3067c17c825a729016e0b6bff9a0f997054cf6ed5b9971ff6cfede162b0dd99a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\readme\\components.jpg",
+      "repository_path": "skills/guizang-product-video-skill/assets/readme/components.jpg",
+      "source_sha256": "93fa17735d89b18cb44927b5f88b1c6849e4109801be64778bf4044bd4ed72b8",
+      "source_bytes": 98175,
+      "repository_working_copy_sha256": "93fa17735d89b18cb44927b5f88b1c6849e4109801be64778bf4044bd4ed72b8",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\readme\\hero.jpg",
+      "repository_path": "skills/guizang-product-video-skill/assets/readme/hero.jpg",
+      "source_sha256": "24f8d6156a5794922cf70cfb81e5bb210bc7a8885858aac2bb5d27cecbdfce0b",
+      "source_bytes": 99489,
+      "repository_working_copy_sha256": "24f8d6156a5794922cf70cfb81e5bb210bc7a8885858aac2bb5d27cecbdfce0b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\readme\\SOURCE.md",
+      "repository_path": "skills/guizang-product-video-skill/assets/readme/SOURCE.md",
+      "source_sha256": "d0963fd90cd04207a7d4dad45ec46c6c4b3b59b79b321962f00cfe20d69bd7f0",
+      "source_bytes": 471,
+      "repository_working_copy_sha256": "d0963fd90cd04207a7d4dad45ec46c6c4b3b59b79b321962f00cfe20d69bd7f0",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\build.mjs",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/build.mjs",
+      "source_sha256": "14eed51d5bb25948837a6016f1daa8fa7eb31f26f5448385446c47e081728e14",
+      "source_bytes": 2862,
+      "repository_working_copy_sha256": "14eed51d5bb25948837a6016f1daa8fa7eb31f26f5448385446c47e081728e14",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\integration.config.mjs",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/integration.config.mjs",
+      "source_sha256": "352ebb16395ea32b8648a93d10ff601e1d0e2b2f7b887225bc72eafa6706c77e",
+      "source_bytes": 832,
+      "repository_working_copy_sha256": "352ebb16395ea32b8648a93d10ff601e1d0e2b2f7b887225bc72eafa6706c77e",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\LICENSE",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/LICENSE",
+      "source_sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed",
+      "source_bytes": 34524,
+      "repository_working_copy_sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\NOTICE.md",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/NOTICE.md",
+      "source_sha256": "92873ce76c1ec9ef200b82ad0dad5cafed19b0a9e259df32f9d2887171ed63dd",
+      "source_bytes": 817,
+      "repository_working_copy_sha256": "92873ce76c1ec9ef200b82ad0dad5cafed19b0a9e259df32f9d2887171ed63dd",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\package.json",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/package.json",
+      "source_sha256": "3f6cea066519aa7348c4a47b23bc15a067e227fc3edad3b2d7ecae430bf9ce61",
+      "source_bytes": 288,
+      "repository_working_copy_sha256": "3f6cea066519aa7348c4a47b23bc15a067e227fc3edad3b2d7ecae430bf9ce61",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\preview.mjs",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/preview.mjs",
+      "source_sha256": "11a73efde349f64b7b9ba5c3b352e58b5dad981110c8b6a6c7433917afaa7330",
+      "source_bytes": 194,
+      "repository_working_copy_sha256": "11a73efde349f64b7b9ba5c3b352e58b5dad981110c8b6a6c7433917afaa7330",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\render.mjs",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/render.mjs",
+      "source_sha256": "60ecd532a0de2ec1cdac5881e7099bb94208d8197f1b1281f6f4f8bb927c7bd1",
+      "source_bytes": 3685,
+      "repository_working_copy_sha256": "60ecd532a0de2ec1cdac5881e7099bb94208d8197f1b1281f6f4f8bb927c7bd1",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\server.mjs",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/server.mjs",
+      "source_sha256": "b2b39155e4824d27d9632c864465cae371bd1dc02c62010cdd6242ed1ceed839",
+      "source_bytes": 1076,
+      "repository_working_copy_sha256": "b2b39155e4824d27d9632c864465cae371bd1dc02c62010cdd6242ed1ceed839",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\src\\film.jsx",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/src/film.jsx",
+      "source_sha256": "e39053235ae0069eb82829e0ea137fc227e642b0e8ed7b270e1a8b6490bd7c01",
+      "source_bytes": 1174,
+      "repository_working_copy_sha256": "e39053235ae0069eb82829e0ea137fc227e642b0e8ed7b270e1a8b6490bd7c01",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\src\\layout.css",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/src/layout.css",
+      "source_sha256": "571282abc030b0b7e7684d18f52fb370ea1ade2a31122e9b30568d7e822bc6f9",
+      "source_bytes": 2405,
+      "repository_working_copy_sha256": "571282abc030b0b7e7684d18f52fb370ea1ade2a31122e9b30568d7e822bc6f9",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\src\\presentations.jsx",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/src/presentations.jsx",
+      "source_sha256": "219be224287da7b21aef8149f143f52c6424d305d81ae9c8c09a7e5ab429407a",
+      "source_bytes": 674,
+      "repository_working_copy_sha256": "219be224287da7b21aef8149f143f52c6424d305d81ae9c8c09a7e5ab429407a",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\assets\\starter\\src\\timeline.js",
+      "repository_path": "skills/guizang-product-video-skill/assets/starter/src/timeline.js",
+      "source_sha256": "0183147964ea8a1e19635456dbd6993bedab68d26618663570055221fbc860b6",
+      "source_bytes": 1437,
+      "repository_working_copy_sha256": "0183147964ea8a1e19635456dbd6993bedab68d26618663570055221fbc860b6",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\COMMERCIAL_LICENSING.md",
+      "repository_path": "skills/guizang-product-video-skill/COMMERCIAL_LICENSING.md",
+      "source_sha256": "ecab914d5192725d0c35b3b3cd1395e4be22654deeb593360a9f36fd41328ecc",
+      "source_bytes": 1767,
+      "repository_working_copy_sha256": "ecab914d5192725d0c35b3b3cd1395e4be22654deeb593360a9f36fd41328ecc",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\LICENSE",
+      "repository_path": "skills/guizang-product-video-skill/LICENSE",
+      "source_sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed",
+      "source_bytes": 34524,
+      "repository_working_copy_sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\README.md",
+      "repository_path": "skills/guizang-product-video-skill/README.md",
+      "source_sha256": "f8e75a11233c92039ce20db70e78f549a7415578ccef298d8e4a08f54e94f4a2",
+      "source_bytes": 13736,
+      "repository_working_copy_sha256": "f8e75a11233c92039ce20db70e78f549a7415578ccef298d8e4a08f54e94f4a2",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\audio-and-qa.md",
+      "repository_path": "skills/guizang-product-video-skill/references/audio-and-qa.md",
+      "source_sha256": "f78180dfad8aee2efbe3295d518f30ebf3aeb5385f68d2a0ea329f3d51b967f6",
+      "source_bytes": 10089,
+      "repository_working_copy_sha256": "f78180dfad8aee2efbe3295d518f30ebf3aeb5385f68d2a0ea329f3d51b967f6",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\audio-sourcing.md",
+      "repository_path": "skills/guizang-product-video-skill/references/audio-sourcing.md",
+      "source_sha256": "4e4d3e178c01ec0f1e36e67d1a667f160cb2676f278d17596204c565b218baf1",
+      "source_bytes": 6729,
+      "repository_working_copy_sha256": "4e4d3e178c01ec0f1e36e67d1a667f160cb2676f278d17596204c565b218baf1",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\case-study.md",
+      "repository_path": "skills/guizang-product-video-skill/references/case-study.md",
+      "source_sha256": "b2c8bd8e3ec2c6599f3bc60b502d43dbfb2b5053c9897dfb05e5345db982d29d",
+      "source_bytes": 2829,
+      "repository_working_copy_sha256": "b2c8bd8e3ec2c6599f3bc60b502d43dbfb2b5053c9897dfb05e5345db982d29d",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\component-pipeline.md",
+      "repository_path": "skills/guizang-product-video-skill/references/component-pipeline.md",
+      "source_sha256": "79fc3ae2222b1bbe4fbdb67980f22d40222a367cfdef3e04f91788be2daffed1",
+      "source_bytes": 6851,
+      "repository_working_copy_sha256": "79fc3ae2222b1bbe4fbdb67980f22d40222a367cfdef3e04f91788be2daffed1",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\onboarding.md",
+      "repository_path": "skills/guizang-product-video-skill/references/onboarding.md",
+      "source_sha256": "1be2c5922d7f19b777700c357f76d610bdc7043950f50b07195838dc08582d07",
+      "source_bytes": 5501,
+      "repository_working_copy_sha256": "1be2c5922d7f19b777700c357f76d610bdc7043950f50b07195838dc08582d07",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\repo-and-style.md",
+      "repository_path": "skills/guizang-product-video-skill/references/repo-and-style.md",
+      "source_sha256": "305e27c697897cbcc02959d60de328697d88c6da4b82681b7862b656d4fd0f25",
+      "source_bytes": 2826,
+      "repository_working_copy_sha256": "305e27c697897cbcc02959d60de328697d88c6da4b82681b7862b656d4fd0f25",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\starter.md",
+      "repository_path": "skills/guizang-product-video-skill/references/starter.md",
+      "source_sha256": "a354cabf656f746b25162c5d9d3e9ad82b4537b18215d4188eed606a5c5f5d22",
+      "source_bytes": 11829,
+      "repository_working_copy_sha256": "a354cabf656f746b25162c5d9d3e9ad82b4537b18215d4188eed606a5c5f5d22",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\references\\story-and-copy.md",
+      "repository_path": "skills/guizang-product-video-skill/references/story-and-copy.md",
+      "source_sha256": "7aac91cec6d2919568041d643bdf129e48317bbb7789b55fc095e2c8cf40870b",
+      "source_bytes": 6745,
+      "repository_working_copy_sha256": "7aac91cec6d2919568041d643bdf129e48317bbb7789b55fc095e2c8cf40870b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\scripts\\check_delivery.py",
+      "repository_path": "skills/guizang-product-video-skill/scripts/check_delivery.py",
+      "source_sha256": "9579b8c11c43b255a5e87b0c18a0e268e7d4aeb4cd55bff41411994b31cc2b78",
+      "source_bytes": 15653,
+      "repository_working_copy_sha256": "9579b8c11c43b255a5e87b0c18a0e268e7d4aeb4cd55bff41411994b31cc2b78",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\scripts\\check_environment.py",
+      "repository_path": "skills/guizang-product-video-skill/scripts/check_environment.py",
+      "source_sha256": "726402b7463c5fee1cdb5a6ccfa5f6972b5ffbe62cd67a6d04b8c71cc641a573",
+      "source_bytes": 7146,
+      "repository_working_copy_sha256": "726402b7463c5fee1cdb5a6ccfa5f6972b5ffbe62cd67a6d04b8c71cc641a573",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\scripts\\init_project.py",
+      "repository_path": "skills/guizang-product-video-skill/scripts/init_project.py",
+      "source_sha256": "07c894d36d33dc32ab64b058c0cea68651ab360002850898fcdc4d0a379ba74c",
+      "source_bytes": 5497,
+      "repository_working_copy_sha256": "07c894d36d33dc32ab64b058c0cea68651ab360002850898fcdc4d0a379ba74c",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\scripts\\make_sfx.py",
+      "repository_path": "skills/guizang-product-video-skill/scripts/make_sfx.py",
+      "source_sha256": "bbbe467ae55b56d09a255b16527c910af0ff914c513b822bd86d446bd271feb9",
+      "source_bytes": 3540,
+      "repository_working_copy_sha256": "bbbe467ae55b56d09a255b16527c910af0ff914c513b822bd86d446bd271feb9",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\scripts\\mix_audio.py",
+      "repository_path": "skills/guizang-product-video-skill/scripts/mix_audio.py",
+      "source_sha256": "255c29a3f5a564f9caa93fce3f182930c9798f470a84644422e4aa95fe6ea77c",
+      "source_bytes": 10586,
+      "repository_working_copy_sha256": "255c29a3f5a564f9caa93fce3f182930c9798f470a84644422e4aa95fe6ea77c",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\SKILL.md",
+      "repository_path": "skills/guizang-product-video-skill/SKILL.md",
+      "source_sha256": "9f99beb154f83e1383994e2252f11787cbfd8b0e6f48de410faeb2c004bf6c2d",
+      "source_bytes": 6725,
+      "repository_working_copy_sha256": "9f99beb154f83e1383994e2252f11787cbfd8b0e6f48de410faeb2c004bf6c2d",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\tests\\integration.mjs",
+      "repository_path": "skills/guizang-product-video-skill/tests/integration.mjs",
+      "source_sha256": "85234a6cb193969833cb2a1881d28dd976976bff6dd17a0e85b5935dee8dc1fc",
+      "source_bytes": 5847,
+      "repository_working_copy_sha256": "85234a6cb193969833cb2a1881d28dd976976bff6dd17a0e85b5935dee8dc1fc",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\guizang-product-video-skill\\tests\\test_regressions.py",
+      "repository_path": "skills/guizang-product-video-skill/tests/test_regressions.py",
+      "source_sha256": "0fa25eb8506e2450477df445dd4a94c8a01e10ab904d2b0fb0ec617a281e0b40",
+      "source_bytes": 7845,
+      "repository_working_copy_sha256": "0fa25eb8506e2450477df445dd4a94c8a01e10ab904d2b0fb0ec617a281e0b40",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\api_reference.md",
+      "repository_path": "skills/markitdown/references/api_reference.md",
+      "source_sha256": "79936dc3cc52c3954a1326e995edd43d97d1b03d3bb4d867ca861fe1a31a3f4f",
+      "source_bytes": 11907,
+      "repository_working_copy_sha256": "79936dc3cc52c3954a1326e995edd43d97d1b03d3bb4d867ca861fe1a31a3f4f",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\cloud_and_ocr.md",
+      "repository_path": "skills/markitdown/references/cloud_and_ocr.md",
+      "source_sha256": "b6699e835f96e3a6e97d12a1a66871a68c38cbcadf9bf0e28f694d4edfadc319",
+      "source_bytes": 14148,
+      "repository_working_copy_sha256": "b6699e835f96e3a6e97d12a1a66871a68c38cbcadf9bf0e28f694d4edfadc319",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\file_formats.md",
+      "repository_path": "skills/markitdown/references/file_formats.md",
+      "source_sha256": "58cc49fa63cff5ea8fd73fc7915a43d2ab822c3b338976758a933919cf0acf7e",
+      "source_bytes": 11736,
+      "repository_working_copy_sha256": "58cc49fa63cff5ea8fd73fc7915a43d2ab822c3b338976758a933919cf0acf7e",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\mcp_and_plugins.md",
+      "repository_path": "skills/markitdown/references/mcp_and_plugins.md",
+      "source_sha256": "98a97fd541b1abe8edb694d8c6af73797664251d9a89c731a54ef7d216ca8e39",
+      "source_bytes": 7267,
+      "repository_working_copy_sha256": "98a97fd541b1abe8edb694d8c6af73797664251d9a89c731a54ef7d216ca8e39",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\migration.md",
+      "repository_path": "skills/markitdown/references/migration.md",
+      "source_sha256": "b2966652252d265165809f37d14db136f03ae8469dd604760a08d02f85d11de8",
+      "source_bytes": 9252,
+      "repository_working_copy_sha256": "b2966652252d265165809f37d14db136f03ae8469dd604760a08d02f85d11de8",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\security.md",
+      "repository_path": "skills/markitdown/references/security.md",
+      "source_sha256": "42d01ddb6fdf601647b605b485353c8080c2d22fc45429ceb6cc302636a9fd0b",
+      "source_bytes": 10459,
+      "repository_working_copy_sha256": "42d01ddb6fdf601647b605b485353c8080c2d22fc45429ceb6cc302636a9fd0b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\references\\workflows.md",
+      "repository_path": "skills/markitdown/references/workflows.md",
+      "source_sha256": "06f81ea6888626acd667af314f7faa2ee45fd29c7d371049bd3ca9a876e934b6",
+      "source_bytes": 8230,
+      "repository_working_copy_sha256": "06f81ea6888626acd667af314f7faa2ee45fd29c7d371049bd3ca9a876e934b6",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\scripts\\batch_convert.py",
+      "repository_path": "skills/markitdown/scripts/batch_convert.py",
+      "source_sha256": "13e64df33ae0c66ebf1ca71e1650de98a4bc4491d429be9067991f1fb7aa9f4f",
+      "source_bytes": 10522,
+      "repository_working_copy_sha256": "13e64df33ae0c66ebf1ca71e1650de98a4bc4491d429be9067991f1fb7aa9f4f",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\scripts\\convert_literature.py",
+      "repository_path": "skills/markitdown/scripts/convert_literature.py",
+      "source_sha256": "6c28a9b005a252bcfbab4e1a637129f7be30f9f154bb7bb5adb67cf5361b0aed",
+      "source_bytes": 12069,
+      "repository_working_copy_sha256": "6c28a9b005a252bcfbab4e1a637129f7be30f9f154bb7bb5adb67cf5361b0aed",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\scripts\\inspect_installation.py",
+      "repository_path": "skills/markitdown/scripts/inspect_installation.py",
+      "source_sha256": "4b5443c518a7d4f73bc23f0394fe3232581bcfd467f230b6c866212e20e199ce",
+      "source_bytes": 4889,
+      "repository_working_copy_sha256": "4b5443c518a7d4f73bc23f0394fe3232581bcfd467f230b6c866212e20e199ce",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\markitdown\\SKILL.md",
+      "repository_path": "skills/markitdown/SKILL.md",
+      "source_sha256": "8c165c18ceaddc9367dd74f65fd60e42c1c3de9d180828ae1ff09a001af42339",
+      "source_bytes": 12202,
+      "repository_working_copy_sha256": "8c165c18ceaddc9367dd74f65fd60e42c1c3de9d180828ae1ff09a001af42339",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\agents\\openai.yaml",
+      "repository_path": "skills/maxwell-simulation/agents/openai.yaml",
+      "source_sha256": "5a1a58277ddda1b95775435327c829a3b010699920fb673348becde966ec22f3",
+      "source_bytes": 349,
+      "repository_working_copy_sha256": "5a1a58277ddda1b95775435327c829a3b010699920fb673348becde966ec22f3",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\references\\experience-log.md",
+      "repository_path": "skills/maxwell-simulation/references/experience-log.md",
+      "source_sha256": "bdfcc0b5591069c2f20b844c57264017a0c644b241c69705569588c27b85dda5",
+      "source_bytes": 66996,
+      "repository_working_copy_sha256": "bdfcc0b5591069c2f20b844c57264017a0c644b241c69705569588c27b85dda5",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\references\\field-error-checks.md",
+      "repository_path": "skills/maxwell-simulation/references/field-error-checks.md",
+      "source_sha256": "c4427f3ab310bb790194c001f44934f35ad056dcaebd22006859c474de279a8d",
+      "source_bytes": 7998,
+      "repository_working_copy_sha256": "c4427f3ab310bb790194c001f44934f35ad056dcaebd22006859c474de279a8d",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\references\\field-plot-style.md",
+      "repository_path": "skills/maxwell-simulation/references/field-plot-style.md",
+      "source_sha256": "ad00fd00a313de42b127c090a2c4ab617d2125675ef9739f9995390fb364e8df",
+      "source_bytes": 1177,
+      "repository_working_copy_sha256": "ad00fd00a313de42b127c090a2c4ab617d2125675ef9739f9995390fb364e8df",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\references\\operations.md",
+      "repository_path": "skills/maxwell-simulation/references/operations.md",
+      "source_sha256": "a86e22267aa48af05f5f7450c17732035c1f65660efc9786ffd256fafd5df548",
+      "source_bytes": 24082,
+      "repository_working_copy_sha256": "a86e22267aa48af05f5f7450c17732035c1f65660efc9786ffd256fafd5df548",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\references\\paging-and-ssd.md",
+      "repository_path": "skills/maxwell-simulation/references/paging-and-ssd.md",
+      "source_sha256": "8f9e34fecf0c03a0f91a7f1f5d77803181e3e1361492e7587f9c5e7877d99552",
+      "source_bytes": 3666,
+      "repository_working_copy_sha256": "8f9e34fecf0c03a0f91a7f1f5d77803181e3e1361492e7587f9c5e7877d99552",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\scripts\\read_nvme_health.py",
+      "repository_path": "skills/maxwell-simulation/scripts/read_nvme_health.py",
+      "source_sha256": "604087655ee34a3a84a4d7fb51569505a828bc096df9d58a6b39d0dc45a0ff4d",
+      "source_bytes": 3306,
+      "repository_working_copy_sha256": "604087655ee34a3a84a4d7fb51569505a828bc096df9d58a6b39d0dc45a0ff4d",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\maxwell-simulation\\SKILL.md",
+      "repository_path": "skills/maxwell-simulation/SKILL.md",
+      "source_sha256": "f8d246c166a0a59d69c5bdcf485876ffef409e7c17eaa2af150b0d52838f0c54",
+      "source_bytes": 8018,
+      "repository_working_copy_sha256": "f8d246c166a0a59d69c5bdcf485876ffef409e7c17eaa2af150b0d52838f0c54",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\ncs-windows-utf8-build\\scripts\\invoke-west-utf8.ps1",
+      "repository_path": "skills/ncs-windows-utf8-build/scripts/invoke-west-utf8.ps1",
+      "source_sha256": "d6168b6464efb94b9b752cf41ea934cb3ea773e99e0ee50ee072b0fff6af6248",
+      "source_bytes": 2120,
+      "repository_working_copy_sha256": "d6168b6464efb94b9b752cf41ea934cb3ea773e99e0ee50ee072b0fff6af6248",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\ncs-windows-utf8-build\\scripts\\ncs_west_utf8.py",
+      "repository_path": "skills/ncs-windows-utf8-build/scripts/ncs_west_utf8.py",
+      "source_sha256": "9667aa5fb6907abc7c6d521212b66c4dee13e1a1d621b9b4dcfdc33563df710b",
+      "source_bytes": 3319,
+      "repository_working_copy_sha256": "9667aa5fb6907abc7c6d521212b66c4dee13e1a1d621b9b4dcfdc33563df710b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\ncs-windows-utf8-build\\SKILL.md",
+      "repository_path": "skills/ncs-windows-utf8-build/SKILL.md",
+      "source_sha256": "bffd6fdf8d470fd489fc06356798353ff2a8957aa20c25543a13d586cffb8963",
+      "source_bytes": 4606,
+      "repository_working_copy_sha256": "bffd6fdf8d470fd489fc06356798353ff2a8957aa20c25543a13d586cffb8963",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-bases\\references\\FUNCTIONS_REFERENCE.md",
+      "repository_path": "skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+      "source_sha256": "208fd63aead9bca1975626fea52605e6ab9434dc0529d923feb36b18b8877d3b",
+      "source_bytes": 7538,
+      "repository_working_copy_sha256": "208fd63aead9bca1975626fea52605e6ab9434dc0529d923feb36b18b8877d3b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-bases\\SKILL.md",
+      "repository_path": "skills/obsidian-bases/SKILL.md",
+      "source_sha256": "c0037f20926c7d8591cdd040365e4c0e4c0c4146386a506f28f241faee9a27d9",
+      "source_bytes": 13027,
+      "repository_working_copy_sha256": "c0037f20926c7d8591cdd040365e4c0e4c0c4146386a506f28f241faee9a27d9",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-markdown\\references\\CALLOUTS.md",
+      "repository_path": "skills/obsidian-markdown/references/CALLOUTS.md",
+      "source_sha256": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+      "source_bytes": 1238,
+      "repository_working_copy_sha256": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-markdown\\references\\EMBEDS.md",
+      "repository_path": "skills/obsidian-markdown/references/EMBEDS.md",
+      "source_sha256": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+      "source_bytes": 861,
+      "repository_working_copy_sha256": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-markdown\\references\\PROPERTIES.md",
+      "repository_path": "skills/obsidian-markdown/references/PROPERTIES.md",
+      "source_sha256": "392953b5838c3ab3df135b5a914f100ae7b95e4501b6a2e5c8dc63da3ac7558b",
+      "source_bytes": 1149,
+      "repository_working_copy_sha256": "392953b5838c3ab3df135b5a914f100ae7b95e4501b6a2e5c8dc63da3ac7558b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\obsidian-markdown\\SKILL.md",
+      "repository_path": "skills/obsidian-markdown/SKILL.md",
+      "source_sha256": "7ad72e1f0a9081ed325e76b6402ad5de50a00e63e2341fd403a92f147234a007",
+      "source_bytes": 5367,
+      "repository_working_copy_sha256": "7ad72e1f0a9081ed325e76b6402ad5de50a00e63e2341fd403a92f147234a007",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-design-rules\\SKILL.md",
+      "repository_path": "skills/pcb-design-rules/SKILL.md",
+      "source_sha256": "bbc79335904d1f26902a98c2f17f1a0a81ff45e75ee59dd9b1a6c5f85185c3dd",
+      "source_bytes": 2493,
+      "repository_working_copy_sha256": "bbc79335904d1f26902a98c2f17f1a0a81ff45e75ee59dd9b1a6c5f85185c3dd",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\agents\\openai.yaml",
+      "repository_path": "skills/pcb-simulation/agents/openai.yaml",
+      "source_sha256": "dc9bfda2d697c08e9b1b9d1292fa8a2e32ca83037e899e8e8feed902f7b5af72",
+      "source_bytes": 169,
+      "repository_working_copy_sha256": "dc9bfda2d697c08e9b1b9d1292fa8a2e32ca83037e899e8e8feed902f7b5af72",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\archive\\case-records.md",
+      "repository_path": "skills/pcb-simulation/references/archive/case-records.md",
+      "source_sha256": "0fb36f24cbfc2ebcbe6652042169cc6a8538f9418e5f01d9657c257ed37083b2",
+      "source_bytes": 13201,
+      "repository_working_copy_sha256": "0fb36f24cbfc2ebcbe6652042169cc6a8538f9418e5f01d9657c257ed37083b2",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\cat-collar-pitfalls.md",
+      "repository_path": "skills/pcb-simulation/references/cat-collar-pitfalls.md",
+      "source_sha256": "1ce55a911253659c6908f55fdb10481a2843be4f9d991f0ab3bc81b94e516c57",
+      "source_bytes": 25631,
+      "repository_working_copy_sha256": "1ce55a911253659c6908f55fdb10481a2843be4f9d991f0ab3bc81b94e516c57",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\dc-and-thermal.md",
+      "repository_path": "skills/pcb-simulation/references/dc-and-thermal.md",
+      "source_sha256": "b5aab900ec072347e91d90b69b820165ad13c34ec3cdad9898264580af557e97",
+      "source_bytes": 2155,
+      "repository_working_copy_sha256": "b5aab900ec072347e91d90b69b820165ad13c34ec3cdad9898264580af557e97",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\evidence-and-maintenance.md",
+      "repository_path": "skills/pcb-simulation/references/evidence-and-maintenance.md",
+      "source_sha256": "bddeb6a9ceae8874178338436ed9bfed33f86b21febe6150ca31f49a9298b2e3",
+      "source_bytes": 6553,
+      "repository_working_copy_sha256": "bddeb6a9ceae8874178338436ed9bfed33f86b21febe6150ca31f49a9298b2e3",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\fields-and-rf.md",
+      "repository_path": "skills/pcb-simulation/references/fields-and-rf.md",
+      "source_sha256": "df963f7c279d32711c39e7a9b9a0ac41a2ab379801d46d9db109839c70756597",
+      "source_bytes": 2941,
+      "repository_working_copy_sha256": "df963f7c279d32711c39e7a9b9a0ac41a2ab379801d46d9db109839c70756597",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\frontend-local-audit.md",
+      "repository_path": "skills/pcb-simulation/references/frontend-local-audit.md",
+      "source_sha256": "5e038a072f664f4f87edae961b2c1c3bacb422fd2c80d7523c6dc3656b20fad5",
+      "source_bytes": 9974,
+      "repository_working_copy_sha256": "5e038a072f664f4f87edae961b2c1c3bacb422fd2c80d7523c6dc3656b20fad5",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\geometry-cleanliness-gate.md",
+      "repository_path": "skills/pcb-simulation/references/geometry-cleanliness-gate.md",
+      "source_sha256": "ed6ab4b3edc3e066bad6da366d0af1ec0ebbba3acd17da45e82311ba7acf87b6",
+      "source_bytes": 4941,
+      "repository_working_copy_sha256": "ed6ab4b3edc3e066bad6da366d0af1ec0ebbba3acd17da45e82311ba7acf87b6",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\hfss-automation-and-performance.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-automation-and-performance.md",
+      "source_sha256": "c30dab68f7a9296a5fccfa2a326ed399157a83294108710c0f7d106fe37944d7",
+      "source_bytes": 23535,
+      "repository_working_copy_sha256": "c30dab68f7a9296a5fccfa2a326ed399157a83294108710c0f7d106fe37944d7",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\hfss-experience-log.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-experience-log.md",
+      "source_sha256": "ae66bf032a6d2b957602291cfad29db8cd24252028e11720e8e789a2bf1697b6",
+      "source_bytes": 22258,
+      "repository_working_copy_sha256": "ae66bf032a6d2b957602291cfad29db8cd24252028e11720e8e789a2bf1697b6",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\hfss-meshing-cost-and-stall.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-meshing-cost-and-stall.md",
+      "source_sha256": "529621f735df9a64635e9f7dbc672c9f8126464b3fd55da0e6b890e78e17734e",
+      "source_bytes": 14399,
+      "repository_working_copy_sha256": "529621f735df9a64635e9f7dbc672c9f8126464b3fd55da0e6b890e78e17734e",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\hfss-preflight-and-warning-gates.md",
+      "repository_path": "skills/pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+      "source_sha256": "17a3817ef84d97b92fb5f48204b91e022a8de3e3b378288a14644c2a1d9abd8a",
+      "source_bytes": 7997,
+      "repository_working_copy_sha256": "17a3817ef84d97b92fb5f48204b91e022a8de3e3b378288a14644c2a1d9abd8a",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\jlc-manufacturing-versioning.md",
+      "repository_path": "skills/pcb-simulation/references/jlc-manufacturing-versioning.md",
+      "source_sha256": "35beb8e685fcbde45cce4f21f8cd16cabf9208e6231f012e01ec520800245f20",
+      "source_bytes": 5838,
+      "repository_working_copy_sha256": "35beb8e685fcbde45cce4f21f8cd16cabf9208e6231f012e01ec520800245f20",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\local-matching-coupon-lessons.md",
+      "repository_path": "skills/pcb-simulation/references/local-matching-coupon-lessons.md",
+      "source_sha256": "cdaf89067b3dec441bc93e615a4ecffed3a2080af91e1e00e5358eb2be784d32",
+      "source_bytes": 14569,
+      "repository_working_copy_sha256": "cdaf89067b3dec441bc93e615a4ecffed3a2080af91e1e00e5358eb2be784d32",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\lumped-port-contact-validation.md",
+      "repository_path": "skills/pcb-simulation/references/lumped-port-contact-validation.md",
+      "source_sha256": "4235b1c5d9b8b6bd3d14658468d0c5c0d8fc235bed341dfca99567ecdccdec73",
+      "source_bytes": 5664,
+      "repository_working_copy_sha256": "4235b1c5d9b8b6bd3d14658468d0c5c0d8fc235bed341dfca99567ecdccdec73",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\manufacturer-snapshots\\jlc\\2026-10-05\\jlch061211y2-2116a.observed.json",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/jlch061211y2-2116a.observed.json",
+      "source_sha256": "54e79e7831a69a01f62bdbbe8e99dc4b853845436efcd0714fdb7a7904abd6d7",
+      "source_bytes": 3162,
+      "repository_working_copy_sha256": "54e79e7831a69a01f62bdbbe8e99dc4b853845436efcd0714fdb7a7904abd6d7",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\manufacturer-snapshots\\jlc\\2026-10-05\\manifest.json",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/manifest.json",
+      "source_sha256": "ea80451cbc55ae57301327af1f7e8591087a6fe8124f7cc57ddcaf23fd97bde3",
+      "source_bytes": 3453,
+      "repository_working_copy_sha256": "ea80451cbc55ae57301327af1f7e8591087a6fe8124f7cc57ddcaf23fd97bde3",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\manufacturer-snapshots\\jlc\\2026-10-05\\pcb_capabilities.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+      "source_sha256": "2a0dda6f842fb29cb9680cd28d2a21e3dc745d57d39dba6bf7c446c9dcccd930",
+      "source_bytes": 158765,
+      "repository_working_copy_sha256": "2a0dda6f842fb29cb9680cd28d2a21e3dc745d57d39dba6bf7c446c9dcccd930",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\manufacturer-snapshots\\jlc\\2026-10-05\\stackup_guide.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+      "source_sha256": "50ffbd25bfec2c66238556a426711299069764b5c28dd469a5094a8e9713441b",
+      "source_bytes": 117915,
+      "repository_working_copy_sha256": "50ffbd25bfec2c66238556a426711299069764b5c28dd469a5094a8e9713441b",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\manufacturer-snapshots\\jlc\\2026-10-05\\vippo_announcement.source.html",
+      "repository_path": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+      "source_sha256": "31ab70c77239d47fa07d4cbe358f50ae147aa6487762696593ac3ee54d0d8d71",
+      "source_bytes": 179644,
+      "repository_working_copy_sha256": "31ab70c77239d47fa07d4cbe358f50ae147aa6487762696593ac3ee54d0d8d71",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\material-snapshots\\solder\\2026-10-05\\SAC305_default_r1.json",
+      "repository_path": "skills/pcb-simulation/references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+      "source_sha256": "587fbafc2b52164a3798c4097843b46cbd9747dcd9ba7616941ecccae0152bbf",
+      "source_bytes": 2478,
+      "repository_working_copy_sha256": "587fbafc2b52164a3798c4097843b46cbd9747dcd9ba7616941ecccae0152bbf",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\model-and-solver.md",
+      "repository_path": "skills/pcb-simulation/references/model-and-solver.md",
+      "source_sha256": "c249f025d6cdf59309bd84264aca0faf26452a82fdf2bc447c85862339606d02",
+      "source_bytes": 22423,
+      "repository_working_copy_sha256": "c249f025d6cdf59309bd84264aca0faf26452a82fdf2bc447c85862339606d02",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\native-surface-mesh-export.md",
+      "repository_path": "skills/pcb-simulation/references/native-surface-mesh-export.md",
+      "source_sha256": "3c0430a97e1d66b84b906b3a7127bdac84a4faaa5e5ef7e23b61938a0f3a320b",
+      "source_bytes": 3655,
+      "repository_working_copy_sha256": "3c0430a97e1d66b84b906b3a7127bdac84a4faaa5e5ef7e23b61938a0f3a320b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\odb-import-and-export.md",
+      "repository_path": "skills/pcb-simulation/references/odb-import-and-export.md",
+      "source_sha256": "d01fec98becd87491381148d7052f41cc7647192b1ee9db65a373f3e181295f3",
+      "source_bytes": 17307,
+      "repository_working_copy_sha256": "d01fec98becd87491381148d7052f41cc7647192b1ee9db65a373f3e181295f3",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\official-rf-models.md",
+      "repository_path": "skills/pcb-simulation/references/official-rf-models.md",
+      "source_sha256": "67994b85549210a80579429ac2652779a4547d6dcb26253aed0d7e3fbdb683e5",
+      "source_bytes": 3649,
+      "repository_working_copy_sha256": "67994b85549210a80579429ac2652779a4547d6dcb26253aed0d7e3fbdb683e5",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\rf-antenna-validation.md",
+      "repository_path": "skills/pcb-simulation/references/rf-antenna-validation.md",
+      "source_sha256": "3ca564205a4f4afb466842191e55a2b782fcd2074f9cad02cddfdc709caa0722",
+      "source_bytes": 26879,
+      "repository_working_copy_sha256": "3ca564205a4f4afb466842191e55a2b782fcd2074f9cad02cddfdc709caa0722",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\signal-analysis.md",
+      "repository_path": "skills/pcb-simulation/references/signal-analysis.md",
+      "source_sha256": "24f6ea62be638fcdd99a9803e18daa1c89a303640b47350e50b2dc043eaf481b",
+      "source_bytes": 3515,
+      "repository_working_copy_sha256": "24f6ea62be638fcdd99a9803e18daa1c89a303640b47350e50b2dc043eaf481b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\aedt_preflight_audit.py",
+      "repository_path": "skills/pcb-simulation/scripts/aedt_preflight_audit.py",
+      "source_sha256": "98c0f7b47e8cb6bdd175e4bdbc60840970c5644a8c0d1868f709f4b9e6b160e9",
+      "source_bytes": 22526,
+      "repository_working_copy_sha256": "98c0f7b47e8cb6bdd175e4bdbc60840970c5644a8c0d1868f709f4b9e6b160e9",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\aedt_sliver_check.py",
+      "repository_path": "skills/pcb-simulation/scripts/aedt_sliver_check.py",
+      "source_sha256": "cc33d66b6cdda544bed924db44cea61b6ff66cfde64625a7aa87dbfa166b3167",
+      "source_bytes": 7489,
+      "repository_working_copy_sha256": "cc33d66b6cdda544bed924db44cea61b6ff66cfde64625a7aa87dbfa166b3167",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\tests\\test_preflight.py",
+      "repository_path": "skills/pcb-simulation/scripts/tests/test_preflight.py",
+      "source_sha256": "cc9412e897512edb860fef17d4f02787872c53f36a4e54e1ff84c74238199706",
+      "source_bytes": 14463,
+      "repository_working_copy_sha256": "cc9412e897512edb860fef17d4f02787872c53f36a4e54e1ff84c74238199706",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\tests\\test_sliver_check.py",
+      "repository_path": "skills/pcb-simulation/scripts/tests/test_sliver_check.py",
+      "source_sha256": "30123146a866492e2eb48200b6c8cf70978637ae1728b25a2e0a18d540d11eb8",
+      "source_bytes": 4766,
+      "repository_working_copy_sha256": "30123146a866492e2eb48200b6c8cf70978637ae1728b25a2e0a18d540d11eb8",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\SKILL.md",
+      "repository_path": "skills/pcb-simulation/SKILL.md",
+      "source_sha256": "e2daf7ed383f4179bca4023a9cae7d27359f996fdc87abb235d33f7ef5ee22ba",
+      "source_bytes": 18980,
+      "repository_working_copy_sha256": "e2daf7ed383f4179bca4023a9cae7d27359f996fdc87abb235d33f7ef5ee22ba",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\references\\complex-diagnosis-communication.md",
+      "repository_path": "skills/readable-engineering-reports/references/complex-diagnosis-communication.md",
+      "source_sha256": "8eb22fd0c99eba196271d32d09be974895c3d10f525ecb163e1793bad9ee9740",
+      "source_bytes": 4694,
+      "repository_working_copy_sha256": "8eb22fd0c99eba196271d32d09be974895c3d10f525ecb163e1793bad9ee9740",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\references\\document-architecture.md",
+      "repository_path": "skills/readable-engineering-reports/references/document-architecture.md",
+      "source_sha256": "f94e1496f442f7a0550b9c6cd4c8c61453729c61c90c361c49e9ccdd938932a2",
+      "source_bytes": 5827,
+      "repository_working_copy_sha256": "f94e1496f442f7a0550b9c6cd4c8c61453729c61c90c361c49e9ccdd938932a2",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\references\\engineering-figures.md",
+      "repository_path": "skills/readable-engineering-reports/references/engineering-figures.md",
+      "source_sha256": "c728983eab84f38a79d81670ed64a955d00677bb965466c17f72a71a0f737263",
+      "source_bytes": 8977,
+      "repository_working_copy_sha256": "c728983eab84f38a79d81670ed64a955d00677bb965466c17f72a71a0f737263",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\references\\hardware-firmware-reports.md",
+      "repository_path": "skills/readable-engineering-reports/references/hardware-firmware-reports.md",
+      "source_sha256": "2801459700644aff5c0fbb7ed7bd5a0325c0512b074188ab0836c738197bdeb1",
+      "source_bytes": 1152,
+      "repository_working_copy_sha256": "2801459700644aff5c0fbb7ed7bd5a0325c0512b074188ab0836c738197bdeb1",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\references\\writing-quality.md",
+      "repository_path": "skills/readable-engineering-reports/references/writing-quality.md",
+      "source_sha256": "c343e2ebf6e623f5306bbd4c88e80350e4fb399cdd01c5789bc956f9a2c3dc2d",
+      "source_bytes": 5997,
+      "repository_working_copy_sha256": "c343e2ebf6e623f5306bbd4c88e80350e4fb399cdd01c5789bc956f9a2c3dc2d",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\scripts\\lint_engineering_docs.mjs",
+      "repository_path": "skills/readable-engineering-reports/scripts/lint_engineering_docs.mjs",
+      "source_sha256": "74ad63cb21bebd86e1a4f164f538404d84d9c1b88911736545d08fff6b4f03db",
+      "source_bytes": 17152,
+      "repository_working_copy_sha256": "74ad63cb21bebd86e1a4f164f538404d84d9c1b88911736545d08fff6b4f03db",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\scripts\\test_lint_engineering_docs.mjs",
+      "repository_path": "skills/readable-engineering-reports/scripts/test_lint_engineering_docs.mjs",
+      "source_sha256": "d03fbd18863ff62391feec010292528674da65373621eea99a3a83cb3f3cc43b",
+      "source_bytes": 3409,
+      "repository_working_copy_sha256": "d03fbd18863ff62391feec010292528674da65373621eea99a3a83cb3f3cc43b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\SKILL.md",
+      "repository_path": "skills/readable-engineering-reports/SKILL.md",
+      "source_sha256": "cf83dcac007b26b9f87bdaa8ee12c69736e76948368f6d7dcd6ffc27e373c36f",
+      "source_bytes": 8657,
+      "repository_working_copy_sha256": "cf83dcac007b26b9f87bdaa8ee12c69736e76948368f6d7dcd6ffc27e373c36f",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\readable-engineering-reports\\发给AI_可读性与证据规则.md",
+      "repository_path": "skills/readable-engineering-reports/发给AI_可读性与证据规则.md",
+      "source_sha256": "cf132d2ad825806f7e8e053ddcaf71581ca8c5a1ef8bfb0bd2f014181bf6e84a",
+      "source_bytes": 6773,
+      "repository_working_copy_sha256": "cf132d2ad825806f7e8e053ddcaf71581ca8c5a1ef8bfb0bd2f014181bf6e84a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\repo-native-docs-as-code\\agents\\openai.yaml",
+      "repository_path": "skills/repo-native-docs-as-code/agents/openai.yaml",
+      "source_sha256": "39dce0677c06b23d97551048679167c66cd1324a7cb184bd17b2d675aa53d976",
+      "source_bytes": 307,
+      "repository_working_copy_sha256": "39dce0677c06b23d97551048679167c66cd1324a7cb184bd17b2d675aa53d976",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\repo-native-docs-as-code\\references\\toolchain.md",
+      "repository_path": "skills/repo-native-docs-as-code/references/toolchain.md",
+      "source_sha256": "51a7d3af14ccecd3b3a480e101d094479986f1daa0be45f5478f0e4ccb744812",
+      "source_bytes": 2829,
+      "repository_working_copy_sha256": "51a7d3af14ccecd3b3a480e101d094479986f1daa0be45f5478f0e4ccb744812",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\repo-native-docs-as-code\\SKILL.md",
+      "repository_path": "skills/repo-native-docs-as-code/SKILL.md",
+      "source_sha256": "feaf7c354388413078ddc41ba0c5f5daddc2233fbd47ca3571309996ca01620f",
+      "source_bytes": 3240,
+      "repository_working_copy_sha256": "feaf7c354388413078ddc41ba0c5f5daddc2233fbd47ca3571309996ca01620f",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\review-agent\\agents\\openai.yaml",
+      "repository_path": "skills/review-agent/agents/openai.yaml",
+      "source_sha256": "579774dde24f21ee57d5cb63f69c2fce0da04b81538c636a0e0dd37dc836c811",
+      "source_bytes": 258,
+      "repository_working_copy_sha256": "579774dde24f21ee57d5cb63f69c2fce0da04b81538c636a0e0dd37dc836c811",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\review-agent\\SKILL.md",
+      "repository_path": "skills/review-agent/SKILL.md",
+      "source_sha256": "bb46315f6bc4b7051c05f807d19b1689b20418ac6c42590406d805c10fa2fd1a",
+      "source_bytes": 2718,
+      "repository_working_copy_sha256": "bb46315f6bc4b7051c05f807d19b1689b20418ac6c42590406d805c10fa2fd1a",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\simulation-rules\\SKILL.md",
+      "repository_path": "skills/simulation-rules/SKILL.md",
+      "source_sha256": "699666f8633422fef58fab6f77f565a8d593959f99040450bc3128321085d7cf",
+      "source_bytes": 2981,
+      "repository_working_copy_sha256": "699666f8633422fef58fab6f77f565a8d593959f99040450bc3128321085d7cf",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-cubeide-workflow\\agents\\openai.yaml",
+      "repository_path": "skills/stm32-cubeide-workflow/agents/openai.yaml",
+      "source_sha256": "d24cb9b7f3a974252b5db7d4a3bded98e8fbb8f3ee4cd710442bc709ba6e4448",
+      "source_bytes": 322,
+      "repository_working_copy_sha256": "d24cb9b7f3a974252b5db7d4a3bded98e8fbb8f3ee4cd710442bc709ba6e4448",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-cubeide-workflow\\references\\cubemx-regeneration-and-copies.md",
+      "repository_path": "skills/stm32-cubeide-workflow/references/cubemx-regeneration-and-copies.md",
+      "source_sha256": "24f6be6b085a4ae4c73ef14df16daf2a3ef24d8c98ce9104cae107370fc469f4",
+      "source_bytes": 4002,
+      "repository_working_copy_sha256": "24f6be6b085a4ae4c73ef14df16daf2a3ef24d8c98ce9104cae107370fc469f4",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-cubeide-workflow\\references\\serial-host-validation.md",
+      "repository_path": "skills/stm32-cubeide-workflow/references/serial-host-validation.md",
+      "source_sha256": "c0ffb8d7327e19a96b50704a4d94f3e9a9a6780556d37f7c379fe96270829331",
+      "source_bytes": 7890,
+      "repository_working_copy_sha256": "c0ffb8d7327e19a96b50704a4d94f3e9a9a6780556d37f7c379fe96270829331",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-cubeide-workflow\\references\\stm32-interrupt-handlers.md",
+      "repository_path": "skills/stm32-cubeide-workflow/references/stm32-interrupt-handlers.md",
+      "source_sha256": "df876b5f4005164ee4c5dae37178f15cb0cff6a43183b02484016d056a87bc4d",
+      "source_bytes": 4829,
+      "repository_working_copy_sha256": "df876b5f4005164ee4c5dae37178f15cb0cff6a43183b02484016d056a87bc4d",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-cubeide-workflow\\SKILL.md",
+      "repository_path": "skills/stm32-cubeide-workflow/SKILL.md",
+      "source_sha256": "6aae79fe2bbe3155bbc39f8fc75f6e944b966eb53ccea5ebf26b3a5164c4e4bf",
+      "source_bytes": 7019,
+      "repository_working_copy_sha256": "6aae79fe2bbe3155bbc39f8fc75f6e944b966eb53ccea5ebf26b3a5164c4e4bf",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\agents\\openai.yaml",
+      "repository_path": "skills/stm32-stlink-live-debug/agents/openai.yaml",
+      "source_sha256": "34d5a99cfe2f2fb7561f1c21183879ffec0e0580a354d3ae1cf876d922ee1574",
+      "source_bytes": 326,
+      "repository_working_copy_sha256": "34d5a99cfe2f2fb7561f1c21183879ffec0e0580a354d3ae1cf876d922ee1574",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\current-loop-validation.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/current-loop-validation.md",
+      "source_sha256": "a39acef273249b43c215d7c7da737d78046740f92140d89bd7f45d321a50f104",
+      "source_bytes": 8928,
+      "repository_working_copy_sha256": "a39acef273249b43c215d7c7da737d78046740f92140d89bd7f45d321a50f104",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\debug-halt-sampling-case.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/debug-halt-sampling-case.md",
+      "source_sha256": "51ae179dfea105726d7e3a044804bcaf7bae948fcd82d7d376e992c5f5619996",
+      "source_bytes": 2180,
+      "repository_working_copy_sha256": "51ae179dfea105726d7e3a044804bcaf7bae948fcd82d7d376e992c5f5619996",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\electrical-identification-validation.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/electrical-identification-validation.md",
+      "source_sha256": "0ac3718dbd9e1e86fd399d9aefcbe54d4a6ec95fc687e9938f9fbe626d8cf09a",
+      "source_bytes": 10809,
+      "repository_working_copy_sha256": "0ac3718dbd9e1e86fd399d9aefcbe54d4a6ec95fc687e9938f9fbe626d8cf09a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\hard-realtime-fast-loop.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/hard-realtime-fast-loop.md",
+      "source_sha256": "cbb7c34d85bbd04821df3872723601a6eca2d1dccafdcd075ae706107b2261ae",
+      "source_bytes": 5121,
+      "repository_working_copy_sha256": "cbb7c34d85bbd04821df3872723601a6eca2d1dccafdcd075ae706107b2261ae",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\motor-performance-batch-tests.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/motor-performance-batch-tests.md",
+      "source_sha256": "e5af72cd4bd5d2cd179498474b4e2be176fefa2b68b7495c1975f6a5fae93a5a",
+      "source_bytes": 28229,
+      "repository_working_copy_sha256": "e5af72cd4bd5d2cd179498474b4e2be176fefa2b68b7495c1975f6a5fae93a5a",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\references\\motor-sincos-calibration.md",
+      "repository_path": "skills/stm32-stlink-live-debug/references/motor-sincos-calibration.md",
+      "source_sha256": "c835b3b901fd3890c51eb1a7764ed5172b92f154fa011bc9a67c1848280f4f79",
+      "source_bytes": 26743,
+      "repository_working_copy_sha256": "c835b3b901fd3890c51eb1a7764ed5172b92f154fa011bc9a67c1848280f4f79",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-stlink-live-debug\\SKILL.md",
+      "repository_path": "skills/stm32-stlink-live-debug/SKILL.md",
+      "source_sha256": "815c00361b21ebffb17a9801afeacee58454395a3850ee90306c6e7987cff4b1",
+      "source_bytes": 9127,
+      "repository_working_copy_sha256": "815c00361b21ebffb17a9801afeacee58454395a3850ee90306c6e7987cff4b1",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-zed-clangd\\scripts\\generate_compile_commands.ps1",
+      "repository_path": "skills/stm32-zed-clangd/scripts/generate_compile_commands.ps1",
+      "source_sha256": "7f31f3d6cb816e8868c98b18735ab9e790849bbfa63dc4d264708963546de969",
+      "source_bytes": 1888,
+      "repository_working_copy_sha256": "7f31f3d6cb816e8868c98b18735ab9e790849bbfa63dc4d264708963546de969",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\stm32-zed-clangd\\SKILL.md",
+      "repository_path": "skills/stm32-zed-clangd/SKILL.md",
+      "source_sha256": "3fba2670dfa7b8cf56c8b8b94fda110f9ec21fa5cc11319a77bfcdced4b89f56",
+      "source_bytes": 3280,
+      "repository_working_copy_sha256": "3fba2670dfa7b8cf56c8b8b94fda110f9ec21fa5cc11319a77bfcdced4b89f56",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\task-context-first\\agents\\openai.yaml",
+      "repository_path": "skills/task-context-first/agents/openai.yaml",
+      "source_sha256": "1a53f27e22266760b522a20eab0a6091991562f71ca186de6d3860cfaf68f0bd",
+      "source_bytes": 401,
+      "repository_working_copy_sha256": "1a53f27e22266760b522a20eab0a6091991562f71ca186de6d3860cfaf68f0bd",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\task-context-first\\SKILL.md",
+      "repository_path": "skills/task-context-first/SKILL.md",
+      "source_sha256": "0b6005eea1c0938cdcbc53f5a38d85b1351c4913c9618061e8a4712e8ed7747d",
+      "source_bytes": 5925,
+      "repository_working_copy_sha256": "0b6005eea1c0938cdcbc53f5a38d85b1351c4913c9618061e8a4712e8ed7747d",
+      "changed": true
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\thermal-simulation\\SKILL.md",
+      "repository_path": "skills/thermal-simulation/SKILL.md",
+      "source_sha256": "5038e0df8c05abbfef17a7a943901a095f668544f772fb03ddb326bf733be30b",
+      "source_bytes": 7812,
+      "repository_working_copy_sha256": "5038e0df8c05abbfef17a7a943901a095f668544f772fb03ddb326bf733be30b",
+      "changed": false
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.claude\\skills\\hfss-preflight-review\\SKILL.md",
+      "repository_path": "claude-skills/hfss-preflight-review/SKILL.md",
+      "source_sha256": "1c25dd99a8a203355d926403fd23b6104f1603365fcbf231ecd8a9eb84dd5fba",
+      "source_bytes": 6959,
+      "repository_working_copy_sha256": "1c25dd99a8a203355d926403fd23b6104f1603365fcbf231ecd8a9eb84dd5fba",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\RF匹配与天线经验库.md",
+      "repository_path": "knowledge/rf/RF匹配与天线经验库.md",
+      "source_sha256": "dd881ccc419f4cdb0c466aceb93ec08a8d8db76c4117fc79de76fc716bc023c3",
+      "source_bytes": 50117,
+      "repository_working_copy_sha256": "dd881ccc419f4cdb0c466aceb93ec08a8d8db76c4117fc79de76fc716bc023c3",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\ANT1_核验摘要.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/ANT1_核验摘要.json",
+      "source_sha256": "b7c8ba4a472e0953b3326d19026988321eead0dc619f3aa1c747d31c9732c670",
+      "source_bytes": 20576,
+      "repository_working_copy_sha256": "b7c8ba4a472e0953b3326d19026988321eead0dc619f3aa1c747d31c9732c670",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\ANT3_下载批次01.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_下载批次01.json",
+      "source_sha256": "c0c2e95772dfd1f6721e59cb36367aeaa8cc24bb4099e139d98708ded85816cc",
+      "source_bytes": 2074,
+      "repository_working_copy_sha256": "c0c2e95772dfd1f6721e59cb36367aeaa8cc24bb4099e139d98708ded85816cc",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\ANT3_交付验收.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_交付验收.json",
+      "source_sha256": "c196c4d93703ad4c1580f74ef0f9aa6cd5d0319ff3f4e54e2ae65964ac3656c2",
+      "source_bytes": 884,
+      "repository_working_copy_sha256": "c196c4d93703ad4c1580f74ef0f9aa6cd5d0319ff3f4e54e2ae65964ac3656c2",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\ANT3_最终验收.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_最终验收.json",
+      "source_sha256": "67b3b1698ab91e493b9abab1cac07fb0607bf75eb2290bcb060494258691d869",
+      "source_bytes": 829,
+      "repository_working_copy_sha256": "67b3b1698ab91e493b9abab1cac07fb0607bf75eb2290bcb060494258691d869",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\ANT3_核验摘要.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_核验摘要.json",
+      "source_sha256": "70cd402afab93523246a2e96001c0faf34575ad7871b8756fc152ccca0acedcd",
+      "source_bytes": 23722,
+      "repository_working_copy_sha256": "70cd402afab93523246a2e96001c0faf34575ad7871b8756fc152ccca0acedcd",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\ANT3_离线验收.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_离线验收.json",
+      "source_sha256": "c8f701fd4097dc54065362e9df81c73404e8a2e36382e492c10c55d1d1e42db9",
+      "source_bytes": 484,
+      "repository_working_copy_sha256": "c8f701fd4097dc54065362e9df81c73404e8a2e36382e492c10c55d1d1e42db9",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\专利PDF批次.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json",
+      "source_sha256": "c775521c8edf851af5c35b47354685c69ae492d355986a5688a5ae1821a02852",
+      "source_bytes": 305,
+      "repository_working_copy_sha256": "c775521c8edf851af5c35b47354685c69ae492d355986a5688a5ae1821a02852",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\专利PDF批次.json.结果.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json.结果.json",
+      "source_sha256": "b9c1d7d14bff567b975afbdc249fe0f42a5ed99adcdae5cd52bc04061d42de2c",
+      "source_bytes": 1146,
+      "repository_working_copy_sha256": "b9c1d7d14bff567b975afbdc249fe0f42a5ed99adcdae5cd52bc04061d42de2c",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\专利批次.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json",
+      "source_sha256": "d684df659223b4ac07df8c78c897dd6c4d6dddcc6dbb8fa67391eac0c4c0f698",
+      "source_bytes": 1387,
+      "repository_working_copy_sha256": "d684df659223b4ac07df8c78c897dd6c4d6dddcc6dbb8fa67391eac0c4c0f698",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\专利批次.json.结果.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json.结果.json",
+      "source_sha256": "7c935534ced47f494c28b250bc273c6d80a97292e6598c758d3feaf01c4df314",
+      "source_bytes": 3235,
+      "repository_working_copy_sha256": "7c935534ced47f494c28b250bc273c6d80a97292e6598c758d3feaf01c4df314",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\经验库追加内容.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/经验库追加内容.md",
+      "source_sha256": "89207b449962d2e6270476bca77ba36207049e55088e68fec80d1ecc98e36e7c",
+      "source_bytes": 3039,
+      "repository_working_copy_sha256": "89207b449962d2e6270476bca77ba36207049e55088e68fec80d1ecc98e36e7c",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\追加前校验.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/追加前校验.json",
+      "source_sha256": "5cabf126b025a39bb299e267a64f1b63fd8f14dc45689c49de50f3928d1829d2",
+      "source_bytes": 575,
+      "repository_working_copy_sha256": "5cabf126b025a39bb299e267a64f1b63fd8f14dc45689c49de50f3928d1829d2",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\验收记录.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/验收记录.json",
+      "source_sha256": "64b9e41648e8d8ab5b94d1bede006908110a93f3a8fd56afd06f6e3f7ea128dc",
+      "source_bytes": 3090,
+      "repository_working_copy_sha256": "64b9e41648e8d8ab5b94d1bede006908110a93f3a8fd56afd06f6e3f7ea128dc",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\索引.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/索引.md",
+      "source_sha256": "78f93e2a8b14c6e8ce73ded18b097bdfc4a61ea595a2027c3b1a3ce498a276e4",
+      "source_bytes": 36856,
+      "repository_working_copy_sha256": "78f93e2a8b14c6e8ce73ded18b097bdfc4a61ea595a2027c3b1a3ce498a276e4",
+      "changed": true
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\资料清单.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/资料清单.json",
+      "source_sha256": "8aeef6d4a70dae1559a5c5f888b6b9bd0b8315554e044951fcad4737c1cfd905",
+      "source_bytes": 62061,
+      "repository_working_copy_sha256": "8aeef6d4a70dae1559a5c5f888b6b9bd0b8315554e044951fcad4737c1cfd905",
+      "changed": true
+    },
+    {
+      "source_path": "D:\\skill_sync\\codex-skills\\README.md",
+      "source_kind": "本任务在仓库副本生成，原件备份在本地报告目录",
+      "repository_path": "README.md",
+      "source_sha256": "1a5c0fd16ea13c8da7ff34805a56741ef9d28d7ed9b133be6dee70ea0ffd61ae",
+      "source_bytes": 7041,
+      "repository_working_copy_sha256": "1a5c0fd16ea13c8da7ff34805a56741ef9d28d7ed9b133be6dee70ea0ffd61ae",
+      "changed": true
+    }
+  ],
+  "not_uploaded": [
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\.codex-system-skills.marker",
+      "repository_path": "skills/.system/.codex-system-skills.marker",
+      "source_bytes": 17,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\agents\\openai.yaml",
+      "repository_path": "skills/.system/imagegen/agents/openai.yaml",
+      "source_bytes": 281,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\assets\\imagegen-small.svg",
+      "repository_path": "skills/.system/imagegen/assets/imagegen-small.svg",
+      "source_bytes": 2894,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\assets\\imagegen.png",
+      "repository_path": "skills/.system/imagegen/assets/imagegen.png",
+      "source_bytes": 1711,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\LICENSE.txt",
+      "repository_path": "skills/.system/imagegen/LICENSE.txt",
+      "source_bytes": 10977,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\references\\cli.md",
+      "repository_path": "skills/.system/imagegen/references/cli.md",
+      "source_bytes": 9897,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\references\\codex-network.md",
+      "repository_path": "skills/.system/imagegen/references/codex-network.md",
+      "source_bytes": 1812,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\references\\image-api.md",
+      "repository_path": "skills/.system/imagegen/references/image-api.md",
+      "source_bytes": 6162,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\references\\prompting.md",
+      "repository_path": "skills/.system/imagegen/references/prompting.md",
+      "source_bytes": 8394,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\references\\sample-prompts.md",
+      "repository_path": "skills/.system/imagegen/references/sample-prompts.md",
+      "source_bytes": 18039,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\scripts\\image_gen.py",
+      "repository_path": "skills/.system/imagegen/scripts/image_gen.py",
+      "source_bytes": 35697,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\scripts\\remove_chroma_key.py",
+      "repository_path": "skills/.system/imagegen/scripts/remove_chroma_key.py",
+      "source_bytes": 14354,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\imagegen\\SKILL.md",
+      "repository_path": "skills/.system/imagegen/SKILL.md",
+      "source_bytes": 19516,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\agents\\openai.yaml",
+      "repository_path": "skills/.system/openai-docs/agents/openai.yaml",
+      "source_bytes": 376,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\assets\\openai-small.svg",
+      "repository_path": "skills/.system/openai-docs/assets/openai-small.svg",
+      "source_bytes": 1094,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\assets\\openai.png",
+      "repository_path": "skills/.system/openai-docs/assets/openai.png",
+      "source_bytes": 1429,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\LICENSE.txt",
+      "repository_path": "skills/.system/openai-docs/LICENSE.txt",
+      "source_bytes": 10977,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\codex-self-knowledge.md",
+      "repository_path": "skills/.system/openai-docs/references/codex-self-knowledge.md",
+      "source_bytes": 7488,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\latest-model.md",
+      "repository_path": "skills/.system/openai-docs/references/latest-model.md",
+      "source_bytes": 1354,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\mcp-diagnostics.md",
+      "repository_path": "skills/.system/openai-docs/references/mcp-diagnostics.md",
+      "source_bytes": 2345,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\model-migration.md",
+      "repository_path": "skills/.system/openai-docs/references/model-migration.md",
+      "source_bytes": 5976,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\model-selection.md",
+      "repository_path": "skills/.system/openai-docs/references/model-selection.md",
+      "source_bytes": 1356,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\official-docs.md",
+      "repository_path": "skills/.system/openai-docs/references/official-docs.md",
+      "source_bytes": 3362,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\prompting-guide.md",
+      "repository_path": "skills/.system/openai-docs/references/prompting-guide.md",
+      "source_bytes": 10243,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\upgrade-guide.md",
+      "repository_path": "skills/.system/openai-docs/references/upgrade-guide.md",
+      "source_bytes": 1526,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\references\\upgrading-to-gpt-6-astra.md",
+      "repository_path": "skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md",
+      "source_bytes": 19912,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\scripts\\fetch-codex-manual.mjs",
+      "repository_path": "skills/.system/openai-docs/scripts/fetch-codex-manual.mjs",
+      "source_bytes": 16248,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\scripts\\resolve-latest-model-info",
+      "repository_path": "skills/.system/openai-docs/scripts/resolve-latest-model-info",
+      "source_bytes": 1077,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\scripts\\resolve-latest-model-info.cjs",
+      "repository_path": "skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs",
+      "source_bytes": 4079,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\openai-docs\\SKILL.md",
+      "repository_path": "skills/.system/openai-docs/SKILL.md",
+      "source_bytes": 5475,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\review-agent\\agents\\openai.yaml",
+      "repository_path": "skills/.system/review-agent/agents/openai.yaml",
+      "source_bytes": 258,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\review-agent\\SKILL.md",
+      "repository_path": "skills/.system/review-agent/SKILL.md",
+      "source_bytes": 2718,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\agents\\openai.yaml",
+      "repository_path": "skills/.system/skill-creator/agents/openai.yaml",
+      "source_bytes": 188,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\assets\\skill-creator-small.svg",
+      "repository_path": "skills/.system/skill-creator/assets/skill-creator-small.svg",
+      "source_bytes": 1322,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\assets\\skill-creator.png",
+      "repository_path": "skills/.system/skill-creator/assets/skill-creator.png",
+      "source_bytes": 1563,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\license.txt",
+      "repository_path": "skills/.system/skill-creator/license.txt",
+      "source_bytes": 11560,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\references\\openai_yaml.md",
+      "repository_path": "skills/.system/skill-creator/references/openai_yaml.md",
+      "source_bytes": 2405,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\scripts\\generate_openai_yaml.py",
+      "repository_path": "skills/.system/skill-creator/scripts/generate_openai_yaml.py",
+      "source_bytes": 6900,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\scripts\\init_skill.py",
+      "repository_path": "skills/.system/skill-creator/scripts/init_skill.py",
+      "source_bytes": 10622,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "repository_path": "skills/.system/skill-creator/scripts/quick_validate.py",
+      "source_bytes": 4376,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\SKILL.md",
+      "repository_path": "skills/.system/skill-creator/SKILL.md",
+      "source_bytes": 15540,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\agents\\openai.yaml",
+      "repository_path": "skills/.system/skill-installer/agents/openai.yaml",
+      "source_bytes": 226,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\assets\\skill-installer-small.svg",
+      "repository_path": "skills/.system/skill-installer/assets/skill-installer-small.svg",
+      "source_bytes": 926,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\assets\\skill-installer.png",
+      "repository_path": "skills/.system/skill-installer/assets/skill-installer.png",
+      "source_bytes": 1086,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\LICENSE.txt",
+      "repository_path": "skills/.system/skill-installer/LICENSE.txt",
+      "source_bytes": 11560,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\scripts\\github_utils.py",
+      "repository_path": "skills/.system/skill-installer/scripts/github_utils.py",
+      "source_bytes": 680,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\scripts\\install-skill-from-github.py",
+      "repository_path": "skills/.system/skill-installer/scripts/install-skill-from-github.py",
+      "source_bytes": 12272,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\scripts\\list-skills.py",
+      "repository_path": "skills/.system/skill-installer/scripts/list-skills.py",
+      "source_bytes": 3054,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-installer\\SKILL.md",
+      "repository_path": "skills/.system/skill-installer/SKILL.md",
+      "source_bytes": 3425,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\references\\cat-collar-pitfalls.md.before_gf_20261116.bak",
+      "repository_path": "skills/pcb-simulation/references/cat-collar-pitfalls.md.before_gf_20261116.bak",
+      "source_bytes": 20775,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\__pycache__\\aedt_preflight_audit.cpython-310.pyc",
+      "repository_path": "skills/pcb-simulation/scripts/__pycache__/aedt_preflight_audit.cpython-310.pyc",
+      "source_bytes": 18701,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\__pycache__\\aedt_sliver_check.cpython-310.pyc",
+      "repository_path": "skills/pcb-simulation/scripts/__pycache__/aedt_sliver_check.cpython-310.pyc",
+      "source_bytes": 8643,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\tests\\__pycache__\\test_preflight.cpython-312.pyc",
+      "repository_path": "skills/pcb-simulation/scripts/tests/__pycache__/test_preflight.cpython-312.pyc",
+      "source_bytes": 16871,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\scripts\\tests\\__pycache__\\test_sliver_check.cpython-312.pyc",
+      "repository_path": "skills/pcb-simulation/scripts/tests/__pycache__/test_sliver_check.cpython-312.pyc",
+      "source_bytes": 5691,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\SKILL.md.before_gf_20261116.bak",
+      "repository_path": "skills/pcb-simulation/SKILL.md.before_gf_20261116.bak",
+      "source_bytes": 18703,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "C:\\Users\\Administrator\\.codex\\skills\\pcb-simulation\\SKILL.md.before_wholecat_20261112_013725.bak",
+      "repository_path": "skills/pcb-simulation/SKILL.md.before_wholecat_20261112_013725.bak",
+      "source_bytes": 16544,
+      "status": "未上传",
+      "reason": "系统技能、缓存或备份，按同步范围排除"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\01_贴身设备实测\\2016_Ruaro_Hearing_Aid_Antennas_Thesis.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/01_贴身设备实测/2016_Ruaro_Hearing_Aid_Antennas_Thesis.pdf",
+      "source_bytes": 20849589,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\01_贴身设备实测\\2021_Zhekov_Commercial_Earbuds_OTA.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/01_贴身设备实测/2021_Zhekov_Commercial_Earbuds_OTA.pdf",
+      "source_bytes": 3074226,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\02_组织吸收与隔离\\2022_Seo_On_Film_AMC_Earbuds.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/02_组织吸收与隔离/2022_Seo_On_Film_AMC_Earbuds.pdf",
+      "source_bytes": 4296658,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\02_组织吸收与隔离\\2023_Ejaz_Textile_EBG_Wristband.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/02_组织吸收与隔离/2023_Ejaz_Textile_EBG_Wristband.pdf",
+      "source_bytes": 3803372,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\02_组织吸收与隔离\\2023_Jocque_Wearable_SIW_Energy_Harvesting.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/02_组织吸收与隔离/2023_Jocque_Wearable_SIW_Energy_Harvesting.pdf",
+      "source_bytes": 4091034,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\02_组织吸收与隔离\\2025_Chung_DGS_Common_Mode_Filter.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/02_组织吸收与隔离/2025_Chung_DGS_Common_Mode_Filter.pdf",
+      "source_bytes": 6715520,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\03_小地板与天线增强器\\2021_Ignion_RUN_Smartwatch.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/03_小地板与天线增强器/2021_Ignion_RUN_Smartwatch.pdf",
+      "source_bytes": 1032065,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\03_小地板与天线增强器\\年份未知_Ignion_Ground_Plane_FAQ.html",
+      "repository_path": "knowledge/rf/穿戴天线资料库/03_小地板与天线增强器/年份未知_Ignion_Ground_Plane_FAQ.html",
+      "source_bytes": 108230,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\04_射频扼流与GHz磁珠\\年份未知_Coilcraft_RF_Inductor_Fundamentals.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/04_射频扼流与GHz磁珠/年份未知_Coilcraft_RF_Inductor_Fundamentals.pdf",
+      "source_bytes": 1946410,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\04_射频扼流与GHz磁珠\\年份未知_Murata_LTE_Noise_Filter_Selection.html",
+      "repository_path": "knowledge/rf/穿戴天线资料库/04_射频扼流与GHz磁珠/年份未知_Murata_LTE_Noise_Filter_Selection.html",
+      "source_bytes": 69806,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\05_Nordic与Ignion布局指南\\2025_Ignion_NN02_101_User_Manual.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/05_Nordic与Ignion布局指南/2025_Ignion_NN02_101_User_Manual.pdf",
+      "source_bytes": 1223252,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2004_Karlsson_Lossy_Medium.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2004_Karlsson_Lossy_Medium.pdf",
+      "source_bytes": 1945521,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2010_Kim_Magnetic_Dipole_Q.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2010_Kim_Magnetic_Dipole_Q.pdf",
+      "source_bytes": 576217,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2016_Benaissa_Cow_Body.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2016_Benaissa_Cow_Body.pdf",
+      "source_bytes": 1164403,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2016_Dumanli_Wearable_Challenges.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2016_Dumanli_Wearable_Challenges.pdf",
+      "source_bytes": 321450,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2018_Kammersgaard_Thesis.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2018_Kammersgaard_Thesis.pdf",
+      "source_bytes": 16707853,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2020_Naranjo_On_Body_Lessons.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2020_Naranjo_On_Body_Lessons.pdf",
+      "source_bytes": 10861025,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2021_Chung_Cow_Collar.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2021_Chung_Cow_Collar.pdf",
+      "source_bytes": 3844367,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2022_Gao_Reactive_Near_Field.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2022_Gao_Reactive_Near_Field.pdf",
+      "source_bytes": 1512928,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2023_Gao_In_Body_Path_Loss.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2023_Gao_In_Body_Path_Loss.pdf",
+      "source_bytes": 2618928,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2024_Gao_Free_Space_Path_Loss.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2024_Gao_Free_Space_Path_Loss.pdf",
+      "source_bytes": 2808670,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\2024_Liska_Efficiency_Bounds.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/2024_Liska_Efficiency_Bounds.pdf",
+      "source_bytes": 6178384,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\fitz\\__init__.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/fitz/__init__.py",
+      "source_bytes": 589,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\fitz\\table.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/fitz/table.py",
+      "source_bytes": 85,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\fitz\\utils.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/fitz/utils.py",
+      "source_bytes": 85,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\__init__.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/__init__.py",
+      "source_bytes": 924164,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\__main__.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/__main__.py",
+      "source_bytes": 41358,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_apply_pages.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_apply_pages.py",
+      "source_bytes": 7716,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_build.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_build.py",
+      "source_bytes": 471,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_extra.pyd",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_extra.pyd",
+      "source_bytes": 190976,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_mupdf.pyd",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_mupdf.pyd",
+      "source_bytes": 13063168,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_table_headers.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_table_headers.py",
+      "source_bytes": 38558,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_table_refine.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_table_refine.py",
+      "source_bytes": 31792,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_table_spans.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_table_spans.py",
+      "source_bytes": 23067,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_table_union.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_table_union.py",
+      "source_bytes": 15322,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\_wxcolors.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/_wxcolors.py",
+      "source_bytes": 20533,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\extra.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/extra.py",
+      "source_bytes": 6882,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\classes.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/classes.h",
+      "source_bytes": 770545,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\classes2.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/classes2.h",
+      "source_bytes": 525997,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\exceptions.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/exceptions.h",
+      "source_bytes": 2197,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\extra.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/extra.h",
+      "source_bytes": 8513,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\archive.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/archive.h",
+      "source_bytes": 12458,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\band-writer.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/band-writer.h",
+      "source_bytes": 3759,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\barcode.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/barcode.h",
+      "source_bytes": 4245,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\bidi.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/bidi.h",
+      "source_bytes": 2530,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\bitmap.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/bitmap.h",
+      "source_bytes": 5350,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\buffer.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/buffer.h",
+      "source_bytes": 8089,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\color.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/color.h",
+      "source_bytes": 13251,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\compress.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/compress.h",
+      "source_bytes": 5188,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\compressed-buffer.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/compressed-buffer.h",
+      "source_bytes": 4643,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\config.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/config.h",
+      "source_bytes": 8245,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\context.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/context.h",
+      "source_bytes": 31974,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\crypt.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/crypt.h",
+      "source_bytes": 6750,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\deskew.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/deskew.h",
+      "source_bytes": 1442,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\device.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/device.h",
+      "source_bytes": 25696,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\display-list.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/display-list.h",
+      "source_bytes": 4954,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\document.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/document.h",
+      "source_bytes": 35716,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\export.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/export.h",
+      "source_bytes": 1689,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\filter.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/filter.h",
+      "source_bytes": 8104,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\font.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/font.h",
+      "source_bytes": 25042,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\geometry.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/geometry.h",
+      "source_bytes": 24294,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\getopt.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/getopt.h",
+      "source_bytes": 4934,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\glyph-cache.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/glyph-cache.h",
+      "source_bytes": 3417,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\glyph.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/glyph.h",
+      "source_bytes": 2397,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\hash.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/hash.h",
+      "source_bytes": 4107,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\heap-imp.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/heap-imp.h",
+      "source_bytes": 4514,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\heap.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/heap.h",
+      "source_bytes": 5171,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\hyphen.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/hyphen.h",
+      "source_bytes": 2018,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\image.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/image.h",
+      "source_bytes": 15513,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\json.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/json.h",
+      "source_bytes": 3263,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\link.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/link.h",
+      "source_bytes": 4129,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\log.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/log.h",
+      "source_bytes": 1961,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\options.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/options.h",
+      "source_bytes": 6705,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\outline.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/outline.h",
+      "source_bytes": 8148,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\output-svg.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/output-svg.h",
+      "source_bytes": 2947,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\output.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/output.h",
+      "source_bytes": 13780,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\path.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/path.h",
+      "source_bytes": 14146,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\pixmap.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/pixmap.h",
+      "source_bytes": 16252,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\pool.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/pool.h",
+      "source_bytes": 3302,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\separation.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/separation.h",
+      "source_bytes": 4603,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\shade.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/shade.h",
+      "source_bytes": 6211,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\store.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/store.h",
+      "source_bytes": 14139,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\story-writer.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/story-writer.h",
+      "source_bytes": 6916,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\story.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/story.h",
+      "source_bytes": 7681,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\stream.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/stream.h",
+      "source_bytes": 16683,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\string-util.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/string-util.h",
+      "source_bytes": 12673,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\structured-text.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/structured-text.h",
+      "source_bytes": 44671,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\system.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/system.h",
+      "source_bytes": 15316,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\text.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/text.h",
+      "source_bytes": 6456,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\track-usage.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/track-usage.h",
+      "source_bytes": 1707,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\transition.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/transition.h",
+      "source_bytes": 2188,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\tree.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/tree.h",
+      "source_bytes": 1983,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\types.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/types.h",
+      "source_bytes": 1470,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\util.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/util.h",
+      "source_bytes": 12276,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\version.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/version.h",
+      "source_bytes": 1200,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\write-pixmap.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/write-pixmap.h",
+      "source_bytes": 16876,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\writer.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/writer.h",
+      "source_bytes": 10455,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz\\xml.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz/xml.h",
+      "source_bytes": 12937,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\fitz.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/fitz.h",
+      "source_bytes": 2877,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\functions.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/functions.h",
+      "source_bytes": 579432,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\helpers\\mu-office-lib.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/helpers/mu-office-lib.h",
+      "source_bytes": 22192,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\helpers\\mu-threads.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/helpers/mu-threads.h",
+      "source_bytes": 5774,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\helpers\\pkcs7-openssl.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/helpers/pkcs7-openssl.h",
+      "source_bytes": 2427,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\html.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/html.h",
+      "source_bytes": 2074,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\internal.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/internal.h",
+      "source_bytes": 1391,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\memento.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/memento.h",
+      "source_bytes": 17041,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\annot.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/annot.h",
+      "source_bytes": 35759,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\clean.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/clean.h",
+      "source_bytes": 2872,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\cmap.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/cmap.h",
+      "source_bytes": 3954,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\crypt.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/crypt.h",
+      "source_bytes": 4548,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\document.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/document.h",
+      "source_bytes": 33002,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\event.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/event.h",
+      "source_bytes": 4777,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\font.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/font.h",
+      "source_bytes": 5391,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\form.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/form.h",
+      "source_bytes": 15059,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\image-rewriter.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/image-rewriter.h",
+      "source_bytes": 3565,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\interpret.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/interpret.h",
+      "source_bytes": 20664,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\javascript.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/javascript.h",
+      "source_bytes": 1823,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\name-table.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/name-table.h",
+      "source_bytes": 20990,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\object.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/object.h",
+      "source_bytes": 20933,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\page.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/page.h",
+      "source_bytes": 12356,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\parse.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/parse.h",
+      "source_bytes": 2596,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\recolor.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/recolor.h",
+      "source_bytes": 1563,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\resource.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/resource.h",
+      "source_bytes": 6902,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\xref.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/xref.h",
+      "source_bytes": 12131,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf\\zugferd.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf/zugferd.h",
+      "source_bytes": 1616,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\pdf.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/pdf.h",
+      "source_bytes": 1692,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\include\\mupdf\\ucdn.h",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/include/mupdf/ucdn.h",
+      "source_bytes": 14378,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\lib\\libmuthreads.lib",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/lib/libmuthreads.lib",
+      "source_bytes": 24968,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf-devel\\lib\\mupdfcpp64.lib",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf-devel/lib/mupdfcpp64.lib",
+      "source_bytes": 4032678,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdf.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdf.py",
+      "source_bytes": 2747394,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\mupdfcpp64.dll",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/mupdfcpp64.dll",
+      "source_bytes": 26295808,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\py.typed",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/py.typed",
+      "source_bytes": 0,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\pymupdf.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/pymupdf.py",
+      "source_bytes": 64,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\table.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/table.py",
+      "source_bytes": 109087,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\_pdf_runtime\\pymupdf\\utils.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/_pdf_runtime/pymupdf/utils.py",
+      "source_bytes": 39718,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\Abracon_AANI_NI_0245.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/Abracon_AANI_NI_0245.pdf",
+      "source_bytes": 1135081,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\Taoglas_LDS_Smartwatch.html",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/Taoglas_LDS_Smartwatch.html",
+      "source_bytes": 326932,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\下载核验记录.jsonl.ANT1_before.bak",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/下载核验记录.jsonl.ANT1_before.bak",
+      "source_bytes": 11669,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2004_Karlsson_Lossy_Medium_p3.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2004_Karlsson_Lossy_Medium_p3.png",
+      "source_bytes": 318885,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2004_Karlsson_Lossy_Medium_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2004_Karlsson_Lossy_Medium_p5.png",
+      "source_bytes": 269640,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2004_Karlsson_Lossy_Medium_p6.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2004_Karlsson_Lossy_Medium_p6.png",
+      "source_bytes": 284683,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2010_Kim_Magnetic_Dipole_Q_p2.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2010_Kim_Magnetic_Dipole_Q_p2.png",
+      "source_bytes": 418764,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2016_Benaissa_Cow_Body_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2016_Benaissa_Cow_Body_p5.png",
+      "source_bytes": 377917,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2018_Kammersgaard_Thesis_p49.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2018_Kammersgaard_Thesis_p49.png",
+      "source_bytes": 111496,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2018_Kammersgaard_Thesis_p50.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2018_Kammersgaard_Thesis_p50.png",
+      "source_bytes": 108415,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2018_Kammersgaard_Thesis_p55.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2018_Kammersgaard_Thesis_p55.png",
+      "source_bytes": 180286,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2021_Chung_p6.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2021_Chung_p6.png",
+      "source_bytes": 467888,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2021_Chung_p7.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2021_Chung_p7.png",
+      "source_bytes": 261052,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2022_Gao_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2022_Gao_p5.png",
+      "source_bytes": 194878,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2023_Gao_In_Body_Path_Loss_p4.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2023_Gao_In_Body_Path_Loss_p4.png",
+      "source_bytes": 349079,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2024_Liska_Efficiency_Bounds_p3.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2024_Liska_Efficiency_Bounds_p3.png",
+      "source_bytes": 379060,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\2024_Liska_Efficiency_Bounds_p6.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/2024_Liska_Efficiency_Bounds_p6.png",
+      "source_bytes": 322664,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\Abracon_p2.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/Abracon_p2.png",
+      "source_bytes": 150447,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\Ignion_p10.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/Ignion_p10.png",
+      "source_bytes": 87260,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\Ignion_p11.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/Ignion_p11.png",
+      "source_bytes": 169724,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\Ignion_p9.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/Ignion_p9.png",
+      "source_bytes": 427276,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\核验\\Naranjo_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/核验/Naranjo_p5.png",
+      "source_bytes": 89794,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\索引.md.ANT1_before.bak",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/索引.md.ANT1_before.bak",
+      "source_bytes": 20818,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\06_天线类型对比\\资料清单.json.ANT1_before.bak",
+      "repository_path": "knowledge/rf/穿戴天线资料库/06_天线类型对比/资料清单.json.ANT1_before.bak",
+      "source_bytes": 18071,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\2016_Kammersgaard_Balanced_Inverted_A.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/2016_Kammersgaard_Balanced_Inverted_A.pdf",
+      "source_bytes": 2227019,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\2022_Seo_Chip_Earphone.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/2022_Seo_Chip_Earphone.pdf",
+      "source_bytes": 7288255,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\2025_Kishi_In_Ear_Dipole.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/2025_Kishi_In_Ear_Dipole.pdf",
+      "source_bytes": 1127781,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\2025_Liu_Dual_Feed.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/2025_Liu_Dual_Feed.pdf",
+      "source_bytes": 998032,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\US11784396_Goertek_Metal.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/US11784396_Goertek_Metal.pdf",
+      "source_bytes": 651751,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\WO2021104336_Huawei_Slot.pdf",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/WO2021104336_Huawei_Slot.pdf",
+      "source_bytes": 2427638,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\下载原文.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/下载原文.py",
+      "source_bytes": 2393,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\交付初稿备份.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/交付初稿备份.md",
+      "source_bytes": 25008,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\交付图表等级修订前备份.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/交付图表等级修订前备份.md",
+      "source_bytes": 25399,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\交付换行修订前备份.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/交付换行修订前备份.md",
+      "source_bytes": 25746,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\最终验收修订前备份.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/最终验收修订前备份.json",
+      "source_bytes": 1151,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2016_Kammersgaard_Balanced_Inverted_A.pdf.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2016_Kammersgaard_Balanced_Inverted_A.pdf.txt",
+      "source_bytes": 21986,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2016_Ruaro_Hearing_Aid_Antennas_Thesis_p115.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2016_Ruaro_Hearing_Aid_Antennas_Thesis_p115.png",
+      "source_bytes": 264208,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2016_Ruaro_Hearing_Aid_Antennas_Thesis_p123.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2016_Ruaro_Hearing_Aid_Antennas_Thesis_p123.png",
+      "source_bytes": 319626,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2016_Ruaro_Hearing_Aid_Antennas_Thesis_p136.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2016_Ruaro_Hearing_Aid_Antennas_Thesis_p136.png",
+      "source_bytes": 377368,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2016_Ruaro_Hearing_Aid_Antennas_Thesis_p137.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2016_Ruaro_Hearing_Aid_Antennas_Thesis_p137.png",
+      "source_bytes": 326104,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2018_Kammersgaard_Thesis_p55.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2018_Kammersgaard_Thesis_p55.png",
+      "source_bytes": 212832,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2021_Zhekov_Commercial_Earbuds_OTA_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2021_Zhekov_Commercial_Earbuds_OTA_p5.png",
+      "source_bytes": 595165,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2021_Zhekov_Commercial_Earbuds_OTA_p6.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2021_Zhekov_Commercial_Earbuds_OTA_p6.png",
+      "source_bytes": 613704,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2021_Zhekov_Commercial_Earbuds_OTA_p8.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2021_Zhekov_Commercial_Earbuds_OTA_p8.png",
+      "source_bytes": 182862,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2021_Zhekov_Commercial_Earbuds_OTA_p9.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2021_Zhekov_Commercial_Earbuds_OTA_p9.png",
+      "source_bytes": 209552,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2022_Seo_Chip_Earphone.pdf.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2022_Seo_Chip_Earphone.pdf.txt",
+      "source_bytes": 69597,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2022_Seo_On_Film_AMC_Earbuds_p11.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2022_Seo_On_Film_AMC_Earbuds_p11.png",
+      "source_bytes": 207046,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2022_Seo_On_Film_AMC_Earbuds_p12.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2022_Seo_On_Film_AMC_Earbuds_p12.png",
+      "source_bytes": 319324,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2022_Seo_On_Film_AMC_Earbuds_p13.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2022_Seo_On_Film_AMC_Earbuds_p13.png",
+      "source_bytes": 367686,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2022_Seo_On_Film_AMC_Earbuds_p8.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2022_Seo_On_Film_AMC_Earbuds_p8.png",
+      "source_bytes": 397834,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Kishi_In_Ear_Dipole.pdf.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Kishi_In_Ear_Dipole.pdf.txt",
+      "source_bytes": 16469,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Kishi_In_Ear_Dipole_p2.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Kishi_In_Ear_Dipole_p2.png",
+      "source_bytes": 378145,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Kishi_In_Ear_Dipole_p3.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Kishi_In_Ear_Dipole_p3.png",
+      "source_bytes": 469863,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Kishi_In_Ear_Dipole_p4.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Kishi_In_Ear_Dipole_p4.png",
+      "source_bytes": 555071,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Liu_Dual_Feed.pdf.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Liu_Dual_Feed.pdf.txt",
+      "source_bytes": 24457,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Liu_Dual_Feed_p2.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Liu_Dual_Feed_p2.png",
+      "source_bytes": 629244,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Liu_Dual_Feed_p4.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Liu_Dual_Feed_p4.png",
+      "source_bytes": 730356,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\2025_Liu_Dual_Feed_p5.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/2025_Liu_Dual_Feed_p5.png",
+      "source_bytes": 578766,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\A1_原文提取.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/A1_原文提取.txt",
+      "source_bytes": 41688,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\A3_原文提取.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/A3_原文提取.txt",
+      "source_bytes": 333731,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\ANT1-08_原文提取.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/ANT1-08_原文提取.txt",
+      "source_bytes": 306670,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\B1_原文提取.txt",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/B1_原文提取.txt",
+      "source_bytes": 74967,
+      "status": "未上传",
+      "reason": "第三方版权：论文原文提取，不属于自写笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\US11784396_Goertek_Metal_p6.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/US11784396_Goertek_Metal_p6.png",
+      "source_bytes": 90727,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p27.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p27.png",
+      "source_bytes": 899276,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p28.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p28.png",
+      "source_bytes": 2755427,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p29.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p29.png",
+      "source_bytes": 3420085,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p39.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p39.png",
+      "source_bytes": 1183419,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p40.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p40.png",
+      "source_bytes": 548427,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验\\WO2021104336_Huawei_Slot_p41.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验/WO2021104336_Huawei_Slot_p41.png",
+      "source_bytes": 2872391,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\核验工具.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/核验工具.py",
+      "source_bytes": 662,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\登记与验收.py",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/登记与验收.py",
+      "source_bytes": 14216,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\追加前备份_下载核验记录.jsonl",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/追加前备份_下载核验记录.jsonl",
+      "source_bytes": 27639,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\追加前备份_索引.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/追加前备份_索引.md",
+      "source_bytes": 30296,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\07_TWS耳机天线\\追加前备份_资料清单.json",
+      "repository_path": "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/追加前备份_资料清单.json",
+      "source_bytes": 42488,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\下载核验记录.jsonl",
+      "repository_path": "knowledge/rf/穿戴天线资料库/下载核验记录.jsonl",
+      "source_bytes": 40299,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\A3_p136.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/A3_p136.png",
+      "source_bytes": 348198,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\B1_p13.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/B1_p13.png",
+      "source_bytes": 343502,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\B2_p8.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/B2_p8.png",
+      "source_bytes": 448698,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\C1_p11.png",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/C1_p11.png",
+      "source_bytes": 213836,
+      "status": "未上传",
+      "reason": "第三方版权或体积大；非本次允许的自写 .md/.json/.txt 笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\原件备份\\00_专家与Codex对话_S3k1追加前.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/原件备份/00_专家与Codex对话_S3k1追加前.md",
+      "source_bytes": 189345,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    },
+    {
+      "source_path": "E:\\ANSYS_Project\\RF\\NRF54_FRONTEND_LOCAL_R1\\KNOWLEDGE\\穿戴天线资料库\\核验\\原件备份\\RF匹配与天线经验库_S3k1追加前.md",
+      "repository_path": "knowledge/rf/穿戴天线资料库/核验/原件备份/RF匹配与天线经验库_S3k1追加前.md",
+      "source_bytes": 29818,
+      "status": "未上传",
+      "reason": "历史备份，不属于本次现用笔记"
+    }
+  ],
+  "hash_note": "源与工作副本哈希按原始字节；Git 提交应用既有 text/eol 属性。",
+  "status": "reviewed_allowed_pending_commit_and_push",
+  "validation": {
+    "sensitive_scan": {
+      "status": "reviewed_allowed",
+      "scanned_files": 77,
+      "hits": [
+        {
+          "file": "skills/pcb-simulation/references/cat-collar-pitfalls.md",
+          "line": 57,
+          "type": "环境文件引用",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：仅为规则文字中的环境文件名称引用，未上传该文件或其内容；仓库为私有。"
+        },
+        {
+          "file": "skills/pcb-simulation/references/cat-collar-pitfalls.md",
+          "line": 57,
+          "type": "环境文件引用",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：仅为规则文字中的环境文件名称引用，未上传该文件或其内容；仓库为私有。"
+        },
+        {
+          "file": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+          "line": 119,
+          "type": "邮箱地址",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：厂商网页公开客服邮箱；快照已于 2026-11-03 存在于仓库，本次没有新增暴露；仓库为私有。"
+        },
+        {
+          "file": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+          "line": 35,
+          "type": "邮箱地址",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：厂商网页公开客服邮箱；快照已于 2026-11-03 存在于仓库，本次没有新增暴露；仓库为私有。"
+        },
+        {
+          "file": "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+          "line": 35,
+          "type": "邮箱地址",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：厂商网页公开客服邮箱；快照已于 2026-11-03 存在于仓库，本次没有新增暴露；仓库为私有。"
+        },
+        {
+          "file": "knowledge/rf/RF匹配与天线经验库.md",
+          "line": 249,
+          "type": "环境文件引用",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：仅为规则文字中的环境文件名称引用，未上传该文件或其内容；仓库为私有。"
+        },
+        {
+          "file": "knowledge/rf/RF匹配与天线经验库.md",
+          "line": 249,
+          "type": "环境文件引用",
+          "status": "reviewed_allowed",
+          "review_reason": "专家审查并经用户批准：仅为规则文字中的环境文件名称引用，未上传该文件或其内容；仓库为私有。"
+        }
+      ],
+      "changed_files": [
+        "skills/component-selection-rules/SKILL.md",
+        "skills/embedded-firmware-rules/SKILL.md",
+        "skills/engineering-progress-communication/SKILL.md",
+        "skills/frontend-readability-first/references/user-style-preferences.md",
+        "skills/frontend-readability-first/SKILL.md",
+        "skills/guizang-product-video-skill/.gitignore",
+        "skills/guizang-product-video-skill/assets/audio/manifest.json",
+        "skills/guizang-product-video-skill/assets/audio/sfx/SOURCE.txt",
+        "skills/guizang-product-video-skill/assets/fallback/LICENSE.CodePilot",
+        "skills/guizang-product-video-skill/assets/fallback/primitives.jsx",
+        "skills/guizang-product-video-skill/assets/fallback/provenance.json",
+        "skills/guizang-product-video-skill/assets/fallback/tokens.css",
+        "skills/guizang-product-video-skill/assets/starter/LICENSE",
+        "skills/guizang-product-video-skill/assets/starter/package.json",
+        "skills/guizang-product-video-skill/assets/starter/src/film.jsx",
+        "skills/guizang-product-video-skill/assets/starter/src/layout.css",
+        "skills/guizang-product-video-skill/assets/starter/src/presentations.jsx",
+        "skills/guizang-product-video-skill/assets/starter/src/timeline.js",
+        "skills/guizang-product-video-skill/LICENSE",
+        "skills/maxwell-simulation/references/experience-log.md",
+        "skills/maxwell-simulation/references/field-plot-style.md",
+        "skills/maxwell-simulation/references/operations.md",
+        "skills/maxwell-simulation/references/paging-and-ssd.md",
+        "skills/maxwell-simulation/SKILL.md",
+        "skills/pcb-design-rules/SKILL.md",
+        "skills/pcb-simulation/agents/openai.yaml",
+        "skills/pcb-simulation/references/archive/case-records.md",
+        "skills/pcb-simulation/references/cat-collar-pitfalls.md",
+        "skills/pcb-simulation/references/evidence-and-maintenance.md",
+        "skills/pcb-simulation/references/frontend-local-audit.md",
+        "skills/pcb-simulation/references/geometry-cleanliness-gate.md",
+        "skills/pcb-simulation/references/hfss-experience-log.md",
+        "skills/pcb-simulation/references/hfss-meshing-cost-and-stall.md",
+        "skills/pcb-simulation/references/hfss-preflight-and-warning-gates.md",
+        "skills/pcb-simulation/references/jlc-manufacturing-versioning.md",
+        "skills/pcb-simulation/references/lumped-port-contact-validation.md",
+        "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/pcb_capabilities.source.html",
+        "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/stackup_guide.source.html",
+        "skills/pcb-simulation/references/manufacturer-snapshots/jlc/2026-10-05/vippo_announcement.source.html",
+        "skills/pcb-simulation/references/material-snapshots/solder/2026-10-05/SAC305_default_r1.json",
+        "skills/pcb-simulation/scripts/aedt_preflight_audit.py",
+        "skills/pcb-simulation/scripts/aedt_sliver_check.py",
+        "skills/pcb-simulation/scripts/tests/test_preflight.py",
+        "skills/pcb-simulation/scripts/tests/test_sliver_check.py",
+        "skills/pcb-simulation/SKILL.md",
+        "skills/readable-engineering-reports/references/complex-diagnosis-communication.md",
+        "skills/readable-engineering-reports/references/hardware-firmware-reports.md",
+        "skills/readable-engineering-reports/SKILL.md",
+        "skills/review-agent/agents/openai.yaml",
+        "skills/review-agent/SKILL.md",
+        "skills/simulation-rules/SKILL.md",
+        "skills/stm32-cubeide-workflow/references/stm32-interrupt-handlers.md",
+        "skills/stm32-cubeide-workflow/SKILL.md",
+        "skills/stm32-stlink-live-debug/references/current-loop-validation.md",
+        "skills/stm32-stlink-live-debug/references/hard-realtime-fast-loop.md",
+        "skills/stm32-stlink-live-debug/references/motor-sincos-calibration.md",
+        "skills/stm32-stlink-live-debug/SKILL.md",
+        "skills/task-context-first/SKILL.md",
+        "claude-skills/hfss-preflight-review/SKILL.md",
+        "knowledge/rf/RF匹配与天线经验库.md",
+        "knowledge/rf/穿戴天线资料库/06_天线类型对比/ANT1_核验摘要.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_下载批次01.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_交付验收.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_最终验收.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_核验摘要.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/ANT3_离线验收.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利PDF批次.json.结果.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json",
+        "knowledge/rf/穿戴天线资料库/07_TWS耳机天线/专利批次.json.结果.json",
+        "knowledge/rf/穿戴天线资料库/核验/经验库追加内容.md",
+        "knowledge/rf/穿戴天线资料库/核验/追加前校验.json",
+        "knowledge/rf/穿戴天线资料库/核验/验收记录.json",
+        "knowledge/rf/穿戴天线资料库/索引.md",
+        "knowledge/rf/穿戴天线资料库/资料清单.json",
+        "README.md",
+        "maintenance/skill-sync-20261116.json"
+      ],
+      "changed_skills": [
+        "component-selection-rules",
+        "embedded-firmware-rules",
+        "engineering-progress-communication",
+        "frontend-readability-first",
+        "guizang-product-video-skill",
+        "maxwell-simulation",
+        "pcb-design-rules",
+        "pcb-simulation",
+        "readable-engineering-reports",
+        "review-agent",
+        "simulation-rules",
+        "stm32-cubeide-workflow",
+        "stm32-stlink-live-debug",
+        "task-context-first"
+      ],
+      "not_uploaded_count": 272,
+      "preserved_count": 3
+    },
+    "append_only_verified": true,
+    "original_backups_suffix": ".before_gf_20261116.bak",
+    "simulation_started": false,
+    "quick_validate": "未完成：解释器缺少 PyYAML；未安装依赖",
+    "commit": null,
+    "push": false
+  },
+  "manifest_self_note": "本清单不含自身递归哈希；其最终 SHA-256 与字节数登记在本地报告。"
+}
