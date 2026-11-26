@@ -1,0 +1,6 @@
+interface:
+  display_name: "嘉立创原理图排版与复核"
+  short_description: "参考现有工程分区排版，用图页和逐引脚网表复核改动结果"
+  default_prompt: "用 $lceda-pro-schematic-optimizer 参照我认可的工程整理嘉立创原理图，检查图面并对比改前、改后网表。"
+policy:
+  allow_implicit_invocation: true

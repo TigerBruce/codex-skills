@@ -7,6 +7,10 @@ description: Use when creating or reviewing schematics, PCB layout, footprints, 
 
 适用于原理图和 Layout 设计。仿真按 `pcb-simulation`，料号的生命周期、价格、二供按 `component-selection-rules`。
 
+删减器件以节省板面时，按[删件并网与已有走线保护](references/lceda-pro-routing.md#删件并网与已有走线保护)核对实际移除的焊盘、保留的网络约束和受影响的铜。
+
+嘉立创 EDA 专业版的 PCB 摆件、局部改线、自动布线或制造输出审查，按任务阶段读取[布局布线与验证](references/lceda-pro-routing.md)。仅摆件时做到关键路径可布性检查；有布线或投板任务时再进入相应阶段。
+
 ## 1. 引脚兼容不等于可以直接替换
 
 建议替代料前，逐项核对电气参数：
