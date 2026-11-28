@@ -60,6 +60,7 @@
 ## Claude 技能与射频经验
 
 - [`claude-skills/hfss-preflight-review`](claude-skills/hfss-preflight-review/)：Claude 侧 HFSS 预检与专家审查经验。
+- [`claude-skills/pcb-layout-review`](claude-skills/pcb-layout-review/)：嘉立创 EDA 专业版 PCB 布线审查：阻抗、射频场求解、回流、载流、一致性。附二维有限差分场求解器 `fd2d.py` 与 RF 实际挖空扫描脚本；射频线宽按焊盘宽度定，用挖层和共面间隙调到 50 Ω。
 - [`knowledge/rf/RF匹配与天线经验库.md`](knowledge/rf/RF匹配与天线经验库.md)：射频匹配与天线历史经验，包含 GF 第 5 轮结果及适用范围。
 - [`knowledge/rf/穿戴天线资料库`](knowledge/rf/穿戴天线资料库/)：自写索引、核验摘要和验收笔记；第三方 PDF、原文提取、图片和二进制依赖不上传，原文链接和本地证据路径可能只在来源电脑有效。
 

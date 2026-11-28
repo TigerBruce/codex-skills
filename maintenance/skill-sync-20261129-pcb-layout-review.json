@@ -1,0 +1,74 @@
+{
+    "date":  "2026-11-29",
+    "skill":  "pcb-layout-review",
+    "source":  "C:/Users/Administrator/.claude/skills/pcb-layout-review",
+    "target":  "claude-skills/pcb-layout-review",
+    "note":  "Claude 侧新技能首次上传；脚本按当前 Catoo 工程 UUID 编写，换工程需改 pcb_dump.js / netlist.js 中的文档 UUID。仅上传技能与脚本，不含 PCB 导出数据。",
+    "files":  [
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/analyze.py",
+                      "bytes":  1534,
+                      "sha256":  "7550022b79772d3b15b3eda49c084a9bcdfbf37a9680ae19ccdcb059ec20f6cc"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/fd2d.py",
+                      "bytes":  5857,
+                      "sha256":  "f22e8368eed0406800fc5c182114c21801519fea55a324233276b988b6e340b9"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/netlist.js",
+                      "bytes":  291,
+                      "sha256":  "c7dcd79e39e9ae39b041f46384fb00c99d046c1f004f0b29d64cce154df34f57"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_audit.js",
+                      "bytes":  1510,
+                      "sha256":  "086eac656075541de17419a7391b875a03cffd4e24228420a1a9668c9c941412"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_compare.py",
+                      "bytes":  1695,
+                      "sha256":  "60d78481992333f57e6552291743efef5d811bdcf417227ec9371cb207bcd2b4"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_dump.js",
+                      "bytes":  2548,
+                      "sha256":  "3952b41741fe435e866ea2c1a6ee382c449167ca6cb9f4a63d2495966dbfc762"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_poured.js",
+                      "bytes":  830,
+                      "sha256":  "ef2c38655296c236dd33018ad8fb823915f1e7698d298c258ab7a3d271fb86f5"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_si.py",
+                      "bytes":  11217,
+                      "sha256":  "1acfa7eb9e1aec4799fc439438946cb73ad3bd22c21b0aa4ece6e355e5debd0b"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_si2.py",
+                      "bytes":  5710,
+                      "sha256":  "138df525f5c318ee31dc4165da2b9cb36789af405207ee350245c82eb5a057d1"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_si3.py",
+                      "bytes":  3030,
+                      "sha256":  "07134fba35a18e242188eac6a9a0e1d90a41a397cbaf53f41e4c55b5d014edac"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/pcb_stats.py",
+                      "bytes":  1702,
+                      "sha256":  "a25e61eae14f816dbb6cdb6778784cf8462781a9c7cd4cc590aa16a6bf43a6bd"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/scripts/rf_profile.py",
+                      "bytes":  2011,
+                      "sha256":  "3e6cd6dc82041b6e75e5815cebd71669b5af56bb69e4afa7a316507763e7d191"
+                  },
+                  {
+                      "path":  "C:/Users/Administrator/AppData/Local/Temp/claude/C--Users-Administrator--claude-spares-spare-gUfBGf/e8410e59-7a28-45e6-9458-4caf369b916c/scratchpad/git_push/codex-skills/claude-skills/pcb-layout-review/SKILL.md",
+                      "bytes":  8575,
+                      "sha256":  "7fa438ace6a6af02d501a762dd86a517c16142eaafe54de6cbcde2fc99b28f94"
+                  }
+              ]
+}
